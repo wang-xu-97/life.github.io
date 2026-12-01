@@ -51,16 +51,16 @@
 }
 
 /* 地形与线要素 */
-.battle-figure .bf-ridge { fill: rgba(140, 114, 62, 0.18); }
-.battle-figure .bf-forest { fill: rgba(74, 102, 62, 0.16); }
-.battle-figure .bf-front {
+.bf-svg .bf-ridge { fill: rgba(140, 114, 62, 0.18); }
+.bf-svg .bf-forest { fill: rgba(74, 102, 62, 0.16); }
+.bf-svg .bf-front {
   fill: none;
   stroke: #6d6353;
   stroke-width: 1.6;
   stroke-dasharray: 9 6;
   opacity: 0.6;
 }
-.battle-figure .bf-road {
+.bf-svg .bf-road {
   fill: none;
   stroke: #7d7361;
   stroke-width: 2;
@@ -68,40 +68,40 @@
   stroke-linecap: round;
   stroke-opacity: 0.5;
 }
-.battle-figure .bf-lbl { fill: #6d6353; font-size: 22px; }
-.battle-figure .bf-lbl-strong { fill: #2a241b; font-size: 22px; letter-spacing: 0.03em; }
-.battle-figure .bf-point { fill: rgba(42,36,27,.25); stroke: #6d6353; stroke-width: 1.5; }
-.battle-figure .bf-grid line { stroke: rgba(42, 36, 27, 0.07); stroke-width: 1; }
+.bf-svg .bf-lbl { fill: #6d6353; font-size: 22px; }
+.bf-svg .bf-lbl-strong { fill: #2a241b; font-size: 22px; letter-spacing: 0.03em; }
+.bf-svg .bf-point { fill: rgba(42,36,27,.25); stroke: #6d6353; stroke-width: 1.5; }
+.bf-svg .bf-grid line { stroke: rgba(42, 36, 27, 0.07); stroke-width: 1; }
 
 /* 部队方块 */
-.battle-figure .bf-unit rect { stroke-width: 1.4; }
-.battle-figure .bf-unit text { font-size: 24px; fill: #2a241b; }
-.battle-figure .bf-unit .bf-badge { font-size: 19px; fill: #6d6353; }
-.battle-figure .bf-unit-a rect { fill: rgba(47, 95, 168, 0.12); stroke: #2f5fa8; }
-.battle-figure .bf-unit-a .bf-stripe { fill: #2f5fa8; }
-.battle-figure .bf-unit-b rect { fill: rgba(178, 58, 47, 0.12); stroke: #b23a2f; }
-.battle-figure .bf-unit-b .bf-stripe { fill: #b23a2f; }
+.bf-svg .bf-unit rect { stroke-width: 1.4; }
+.bf-svg .bf-unit text { font-size: 24px; fill: #2a241b; }
+.bf-svg .bf-unit .bf-badge { font-size: 19px; fill: #6d6353; }
+.bf-svg .bf-unit-a rect { fill: rgba(47, 95, 168, 0.12); stroke: #2f5fa8; }
+.bf-svg .bf-unit-a .bf-stripe { fill: #2f5fa8; }
+.bf-svg .bf-unit-b rect { fill: rgba(178, 58, 47, 0.12); stroke: #b23a2f; }
+.bf-svg .bf-unit-b .bf-stripe { fill: #b23a2f; }
 
 /* 箭头 */
-.battle-figure .bf-arrow-attack {
+.bf-svg .bf-arrow-attack {
   fill: none;
   stroke: #b23a2f;
   stroke-width: 2.4;
   stroke-linecap: round;
 }
-.battle-figure .bf-arrow-a {
+.bf-svg .bf-arrow-a {
   fill: none;
   stroke: #2f5fa8;
   stroke-width: 2.4;
   stroke-linecap: round;
 }
-.battle-figure .bf-arrow-b {
+.bf-svg .bf-arrow-b {
   fill: none;
   stroke: #b23a2f;
   stroke-width: 2.4;
   stroke-linecap: round;
 }
-.battle-figure .bf-arrow-retreat {
+.bf-svg .bf-arrow-retreat {
   fill: none;
   stroke: #7d7361;
   stroke-width: 2;
@@ -109,10 +109,10 @@
   stroke-linecap: round;
   opacity: 0.85;
 }
-.battle-figure .bf-fill-a { fill: #2f5fa8; }
-.battle-figure .bf-fill-b { fill: #b23a2f; }
-.battle-figure .bf-fill-n { fill: #7d7361; }
-.battle-figure .bf-arrow-label { fill: #2a241b; font-size: 22px; }
+.bf-svg .bf-fill-a { fill: #2f5fa8; }
+.bf-svg .bf-fill-b { fill: #b23a2f; }
+.bf-svg .bf-fill-n { fill: #7d7361; }
+.bf-svg .bf-arrow-label { fill: #2a241b; font-size: 22px; }
 
 /* 图注 */
 .battle-figure .battle-foot {
@@ -170,3 +170,21 @@
   .battle-figure { break-inside: avoid; }
 }
 
+
+/* 表格单元格里的缩略版：无文字、无图例，跟随单元格宽度 */
+.battle-inline {
+  display: inline-block;
+  width: 100%;
+  max-width: 15rem;
+  vertical-align: middle;
+  line-height: 0;
+}
+.battle-inline svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(42, 36, 27, 0.2);
+  border-radius: 6px;
+  background: #f7f1e2;
+}
+.battle-inline svg text { display: none; }
