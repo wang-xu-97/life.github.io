@@ -2,6 +2,8 @@
 {{- $d := .d -}}
 {{- $uid := .uid -}}
 {{- $mini := .mini -}}
+{{- $labels := .labels | default false -}}
+{{- $showText := or (not $mini) $labels -}}
 {{- $W := 1000.0 -}}
 {{- $H := 560.0 -}}
 {{- $kw := div $W 100.0 -}}
@@ -32,7 +34,7 @@
 
   {{- with $d.shapes }}
     {{- range . }}
-      {{- if and (eq .kind "text") $mini }}{{ continue }}{{ end }}
+      {{- if and (eq .kind "text") (not $showText) }}{{ continue }}{{ end }}
       {{- $pts := slice }}
       {{- range .points }}
         {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
@@ -58,7 +60,7 @@
   <g class="bf-unit bf-unit-{{ $side }}">
     <rect x="{{ $x }}" y="{{ $y }}" width="{{ $w }}" height="48" rx="3"/>
     <rect class="bf-stripe" x="{{ $x }}" y="{{ $y }}" width="5" height="48"/>
-      {{- if not $mini }}
+      {{- if $showText }}
     <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
         {{- with .sub }}
     <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
@@ -93,7 +95,7 @@
       {{- if eq $type "fr" }}{{ $cls = "bf-arrow-a" }}{{ $tip = "a" }}{{ end }}
       {{- if eq $type "co" }}{{ $cls = "bf-arrow-b" }}{{ $tip = "b" }}{{ end }}
   <path class="{{ $cls }}" marker-end="url(#{{ $uid }}-tip-{{ $tip }})" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
-      {{- if and .label (not $mini) }}
+      {{- if and .label $showText }}
         {{- $lx := add $cx 6 }}
         {{- $ly := sub $cy 8 }}
         {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}

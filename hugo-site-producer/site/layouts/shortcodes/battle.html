@@ -31,14 +31,16 @@
 {{- $note := .Get "note" | default $d.note -}}
 {{- $legendA := .Get "legendA" | default ($d.legendA | default "法军") -}}
 {{- $legendB := .Get "legendB" | default ($d.legendB | default "敌军") -}}
+{{- $labels := ne (.Get "labels") "off" -}}
 {{- $hasRetreat := false -}}
 {{- $hasAttack := false -}}
 {{- range $d.arrows -}}
   {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
 {{- end -}}
 {{- if eq $layout "inline" -}}
-<span class="battle-inline" title="{{ $title }}{{ with $date }} · {{ . }}{{ end }}">
-  {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" true) -}}
+<span class="battle-inline{{ if $labels }} bf-labels{{ end }}" title="{{ $title }}{{ with $date }} · {{ . }}{{ end }}">
+  {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" true "labels" $labels) -}}
+  {{- if ne (.Get "caption") "off" }}<span class="bf-inline-cap">{{ $title }}{{ with $date }} · {{ . }}{{ end }}</span>{{ end -}}
 </span>
 {{- else -}}
 <figure class="battle-figure">
@@ -48,7 +50,7 @@
     {{ with $place }}<span class="battle-place">{{ . }}</span>{{ end }}
   </div>
   <div class="battle-canvas">
-    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false) -}}
+    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false "labels" true) -}}
   </div>
   <div class="battle-foot">
     <div class="battle-legend">

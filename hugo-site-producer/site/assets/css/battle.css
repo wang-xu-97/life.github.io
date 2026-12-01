@@ -187,4 +187,21 @@
   border-radius: 6px;
   background: #f7f1e2;
 }
-.battle-inline svg text { display: none; }
+.battle-inline:not(.bf-labels) svg text { display: none; }
+/* 缩略版下方的文字（战役名 · 日期） */
+.battle-inline .bf-inline-cap {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: #6d6353;
+  text-align: center;
+}
+.battle-inline { line-height: normal; }
+/* 想在缩略图里也看标注时（labels="on"）：图略放大，字略缩，避免挤在一起 */
+.battle-inline.bf-labels { max-width: 22rem; }
+.battle-inline.bf-labels .bf-unit text { font-size: 21px; }
+.battle-inline.bf-labels .bf-unit .bf-badge { font-size: 15px; }
+.battle-inline.bf-labels .bf-lbl,
+.battle-inline.bf-labels .bf-lbl-strong,
+.battle-inline.bf-labels .bf-arrow-label { font-size: 19px; }
