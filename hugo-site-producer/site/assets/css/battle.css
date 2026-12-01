@@ -1,0 +1,172 @@
+/* ------------------------------------------------------------------
+   作战示意图（battle 短代码）—— 纯 CSS + 内联 SVG，无 JS
+   整张图是一张「羊皮纸地图」，在明暗主题下都保持同一套配色。
+   ------------------------------------------------------------------ */
+
+.battle-figure {
+  margin: 2rem 0;
+  border: 1px solid rgba(42, 36, 27, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #f7f1e2;
+  color: #2a241b;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.battle-figure .battle-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em 1em;
+  align-items: baseline;
+  padding: 0.8em 1.1em;
+  border-bottom: 1px solid rgba(42, 36, 27, 0.16);
+}
+
+.battle-figure .battle-title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.battle-figure .battle-date {
+  color: #6d6353;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.battle-figure .battle-place {
+  margin-left: auto;
+  color: #6d6353;
+  font-size: 0.9em;
+}
+
+.battle-figure .battle-canvas {
+  background: #f7f1e2;
+}
+
+.battle-figure .battle-canvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 地形与线要素 */
+.battle-figure .bf-ridge { fill: rgba(140, 114, 62, 0.18); }
+.battle-figure .bf-forest { fill: rgba(74, 102, 62, 0.16); }
+.battle-figure .bf-front {
+  fill: none;
+  stroke: #6d6353;
+  stroke-width: 1.6;
+  stroke-dasharray: 9 6;
+  opacity: 0.6;
+}
+.battle-figure .bf-road {
+  fill: none;
+  stroke: #7d7361;
+  stroke-width: 2;
+  stroke-dasharray: 1 7;
+  stroke-linecap: round;
+  stroke-opacity: 0.5;
+}
+.battle-figure .bf-lbl { fill: #6d6353; font-size: 22px; }
+.battle-figure .bf-lbl-strong { fill: #2a241b; font-size: 22px; letter-spacing: 0.03em; }
+.battle-figure .bf-point { fill: rgba(42,36,27,.25); stroke: #6d6353; stroke-width: 1.5; }
+.battle-figure .bf-grid line { stroke: rgba(42, 36, 27, 0.07); stroke-width: 1; }
+
+/* 部队方块 */
+.battle-figure .bf-unit rect { stroke-width: 1.4; }
+.battle-figure .bf-unit text { font-size: 24px; fill: #2a241b; }
+.battle-figure .bf-unit .bf-badge { font-size: 19px; fill: #6d6353; }
+.battle-figure .bf-unit-a rect { fill: rgba(47, 95, 168, 0.12); stroke: #2f5fa8; }
+.battle-figure .bf-unit-a .bf-stripe { fill: #2f5fa8; }
+.battle-figure .bf-unit-b rect { fill: rgba(178, 58, 47, 0.12); stroke: #b23a2f; }
+.battle-figure .bf-unit-b .bf-stripe { fill: #b23a2f; }
+
+/* 箭头 */
+.battle-figure .bf-arrow-attack {
+  fill: none;
+  stroke: #b23a2f;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.battle-figure .bf-arrow-a {
+  fill: none;
+  stroke: #2f5fa8;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.battle-figure .bf-arrow-b {
+  fill: none;
+  stroke: #b23a2f;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+.battle-figure .bf-arrow-retreat {
+  fill: none;
+  stroke: #7d7361;
+  stroke-width: 2;
+  stroke-dasharray: 6 6;
+  stroke-linecap: round;
+  opacity: 0.85;
+}
+.battle-figure .bf-fill-a { fill: #2f5fa8; }
+.battle-figure .bf-fill-b { fill: #b23a2f; }
+.battle-figure .bf-fill-n { fill: #7d7361; }
+.battle-figure .bf-arrow-label { fill: #2a241b; font-size: 22px; }
+
+/* 图注 */
+.battle-figure .battle-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1.4em;
+  align-items: center;
+  padding: 0.7em 1.1em;
+  border-top: 1px solid rgba(42, 36, 27, 0.16);
+  font-size: 0.82rem;
+  color: #6d6353;
+}
+.battle-figure .battle-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.1em;
+  align-items: center;
+}
+.battle-figure .bf-key { display: inline-flex; align-items: center; gap: 0.4em; }
+.battle-figure .bf-swatch {
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1.4px solid;
+}
+.battle-figure .bf-swatch-a { background: rgba(47, 95, 168, 0.12); border-color: #2f5fa8; }
+.battle-figure .bf-swatch-b { background: rgba(178, 58, 47, 0.12); border-color: #b23a2f; }
+.battle-figure .bf-linekey { width: 22px; height: 0; border-top: 2.4px solid #b23a2f; }
+.battle-figure .bf-linekey-retreat { border-top: 2px dashed #7d7361; }
+.battle-figure .battle-verdict { margin-left: auto; color: #2a241b; }
+
+.battle-figure .battle-note {
+  padding: 0.7em 1.1em 1em;
+  border-top: 1px dashed rgba(42, 36, 27, 0.16);
+  font-size: 0.8rem;
+  color: #6d6353;
+}
+.battle-figure .battle-note p { margin: 0; }
+
+/* 窄屏：字号略缩，避免标签挤在一起 */
+@media (max-width: 640px) {
+  .battle-figure .battle-head,
+  .battle-figure .battle-foot,
+  .battle-figure .battle-note { padding-left: 0.8em; padding-right: 0.8em; }
+  .battle-figure .battle-place { margin-left: 0; }
+}
+
+
+
+/* 含示意图的文章：桌面端放宽正文栏，让 SVG 有足够显示宽度 */
+@media (min-width: 1024px) {
+  .article-content:has(.battle-figure) { width: 46rem !important; max-width: none !important; }
+}
+@media print {
+  .battle-figure { break-inside: avoid; }
+}
+
