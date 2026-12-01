@@ -1,6 +1,6 @@
 baseURL: "https://wang-xu-97.github.io/life.github.io/"
 title: "nayun life blog"
-languageCode: "zh-cn"
+locale: "zh-cn"
 defaultContentLanguage: "zh-cn"
 theme: "blowfish"
 

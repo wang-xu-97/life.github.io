@@ -1,0 +1,8 @@
+{{/* 站点自定义页脚脚本：从 Blowfish v2 的 footer.html 覆盖迁移而来 */}}
+<script src="https://unpkg.com/panzoom@9.4.0/dist/panzoom.min.js"></script>
+{{ with resources.Get "js/custom_mermaid.js" | minify | fingerprint }}
+  <script src="{{ .Permalink }}"></script>
+{{ end }}
+{{ with resources.Get "js/custom_code-header.js" | minify | fingerprint }}
+  <script src="{{ .Permalink }}"></script>
+{{ end }}

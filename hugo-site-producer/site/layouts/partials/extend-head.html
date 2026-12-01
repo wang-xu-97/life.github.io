@@ -1,0 +1,9 @@
+{{/* 站点自定义 head 资源：从 Blowfish v2 的 head.html 覆盖迁移而来 */}}
+{{ with resources.Get "css/TagCloudbtn.css" }}
+  <link type="text/css" rel="stylesheet" href="{{ .RelPermalink }}">
+{{ end }}
+{{ with resources.Get "css/_custom-markdown.css" }}
+  <link type="text/css" rel="stylesheet" href="{{ .RelPermalink }}">
+{{ end }}
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code&family=Inter&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">

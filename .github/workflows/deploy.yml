@@ -19,7 +19,7 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
-          hugo-version: '0.147.8'   # Blowfish 主题支持的最后一个 Hugo 版本（theme.toml: max 0.147.8）
+          hugo-version: '0.170.1'   # Blowfish v3 支持窗口 0.167.0-0.170.1
           extended: true
 
       - name: Build

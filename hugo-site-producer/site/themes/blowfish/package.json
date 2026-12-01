@@ -1,6 +1,6 @@
 {
   "name": "hugo-blowfish-theme",
-  "version": "2.87.0",
+  "version": "3.11.0",
   "description": "Blowfish theme for Hugo.",
   "scripts": {
     "postinstall": "vendor-copy",
@@ -36,24 +36,21 @@
   },
   "homepage": "https://github.com/nunocoracao/blowfish#readme",
   "devDependencies": {
-    "@awmottaz/prettier-plugin-void-html": "^1.8.0",
-    "@tailwindcss/cli": "^4.1.8",
-    "@tailwindcss/typography": "^0.5.16",
-    "chart.js": "^4.4.9",
-    "fuse.js": "^7.1.0",
-    "jquery": "^3.7.1",
-    "katex": "^0.16.22",
-    "lite-youtube-embed": "^0.3.3",
-    "medium-zoom": "^1.1.0",
-    "mermaid": "^11.6.0",
+    "@tailwindcss/cli": "^4.3.5",
+    "@tailwindcss/typography": "^0.5.20",
+    "chart.js": "^4.6.1",
+    "fuse.js": "~7.5.0",
+    "katex": "^0.19.1",
+    "lite-youtube-embed": "^0.3.4",
+    "medium-zoom": "^1.1.2",
+    "mermaid": "^12.3.0",
     "packery": "^3.0.0",
-    "prettier": "^3.5.3",
+    "prettier": "^3.10.1",
     "prettier-plugin-go-template": "^0.0.15",
-    "prettier-plugin-tailwindcss": "^0.6.12",
-    "puppeteer": "^24.10.0",
-    "rimraf": "^6.0.1",
+    "puppeteer": "^25.17.0",
+    "rimraf": "^6.1.4",
     "tailwind-scrollbar": "^4.0.2",
-    "tailwindcss": "^4.1.8",
+    "tailwindcss": "^4.3.5",
     "tw-elements": "2.0.0",
     "typeit": "^8.8.7",
     "vendor-copy": "^3.0.1"
@@ -85,16 +82,12 @@
       "to": "assets/lib/katex/fonts/"
     },
     {
-      "from": "node_modules/fuse.js/dist/fuse.min.js",
-      "to": "assets/lib/fuse/fuse.min.js"
+      "from": "node_modules/fuse.js/dist/fuse.min.cjs",
+      "to": "assets/lib/fuse/fuse.min.cjs"
     },
     {
       "from": "node_modules/typeit/dist/index.umd.js",
       "to": "assets/lib/typeit/typeit.umd.js"
-    },
-    {
-      "from": "node_modules/jquery/dist/jquery.slim.min.js",
-      "to": "assets/lib/jquery/jquery.slim.min.js"
     },
     {
       "from": "node_modules/packery/dist/packery.pkgd.min.js",
@@ -113,15 +106,26 @@
       "to": "assets/lib/lite-youtube-embed/lite-yt-embed.css"
     },
     {
-      "from": "node_modules/medium-zoom/dist/medium-zoom.min.js",
-      "to": "assets/lib/zoom/zoom.min.js"
+      "from": "node_modules/medium-zoom/dist/pure/medium-zoom.min.umd.js",
+      "to": "assets/lib/zoom/zoom.min.umd.js"
+    },
+    {
+      "from": "node_modules/medium-zoom/dist/style.css",
+      "to": "assets/lib/zoom/style.css"
     }
   ],
   "dependencies": {
-    "@headlessui/react": "^2.2.4",
+    "@headlessui/react": "^2.2.10",
     "@heroicons/react": "^2.2.0",
-    "@iamtraction/google-translate": "^2.0.1",
-    "@tailwindcss/forms": "^0.5.10",
-    "commander": "^14.0.0"
+    "@tailwindcss/forms": "^0.5.11",
+    "commander": "^15.1.0"
+  },
+  "overrides": {
+    "mermaid": {
+      "katex": "$katex"
+    },
+    "@tailwindcss/typography": {
+      "postcss-selector-parser": "^7.1.6"
+    }
   }
 }
