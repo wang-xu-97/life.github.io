@@ -205,3 +205,49 @@
 .battle-inline.bf-labels .bf-lbl,
 .battle-inline.bf-labels .bf-lbl-strong,
 .battle-inline.bf-labels .bf-arrow-label { font-size: 19px; }
+/* 双击放大 */
+.bf-zoomable { cursor: zoom-in; }
+html.bf-zoom-open,
+html.bf-zoom-open body { overflow: hidden; }
+
+.bf-zoom-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3vmin;
+  background: rgba(18, 16, 12, 0.88);
+}
+.bf-zoom-overlay .bf-zoom-box { line-height: 0; }
+.bf-zoom-overlay svg {
+  width: min(94vw, 150vh);
+  height: auto;
+  background: #f7f1e2;
+  border-radius: 10px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  cursor: zoom-out;
+}
+.bf-zoom-overlay .bf-zoom-close {
+  position: absolute;
+  top: 1.4vmin;
+  right: 1.6vmin;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(247, 241, 226, 0.14);
+  color: #f7f1e2;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+.bf-zoom-overlay .bf-zoom-close:hover { background: rgba(247, 241, 226, 0.26); }
+.bf-zoom-overlay .bf-zoom-close:focus-visible { outline: 2px solid #f7f1e2; outline-offset: 2px; }
+
+.battle-figure .bf-zoomhint {
+  font-size: 0.72rem;
+  color: #8a7f6c;
+  letter-spacing: 0.02em;
+}
