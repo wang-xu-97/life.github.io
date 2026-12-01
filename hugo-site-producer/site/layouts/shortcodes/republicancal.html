@@ -1,0 +1,144 @@
+{{- /*
+    republicancal.html — 法国共和历 / 公历 对照（只列每月起止日）
+  
+    用法：
+      {{< republicancal >}}                                  默认 共和二年（1793–1794），网格视图
+      {{< republicancal year="4" >}}                         指定纪年（1–14）
+      {{< republicancal year="2" layout="inline" >}}         紧凑视图，适合放进 markdown 表格的「备注」单元格
+      {{< republicancal year="2" layout="inline" title="..." >}}  自定义标题（可选）
+  
+    说明：
+    1. 每月固定 30 日；年末 5 或 6 个「补充日 / 无套裤汉日」（Sansculottides），
+       按 Romme 规则，凡 (year+1) 能被 4 整除者为「闰年」，补 6 日。
+    2. 岁首为秋分日（按巴黎天文台子午线），故每年元旦落在 9 月 22–24 日之间。
+       下表为历史纪年 An I–XIV 的实际元旦公历日期，其余年份缺省回落到 An II。
+  */ -}}
+  
+  {{- $starts := dict
+    "1"  "1792-09-22"
+    "2"  "1793-09-22"
+    "3"  "1794-09-22"
+    "4"  "1795-09-23"
+    "5"  "1796-09-22"
+    "6"  "1797-09-22"
+    "7"  "1798-09-22"
+    "8"  "1799-09-23"
+    "9"  "1800-09-23"
+    "10" "1801-09-23"
+    "11" "1802-09-23"
+    "12" "1803-09-24"
+    "13" "1804-09-23"
+    "14" "1805-09-23"
+  -}}
+  
+  {{- $y := int (.Get "year" | default 2) -}}
+  {{- if or (lt $y 1) (gt $y 14) -}}{{- $y = 2 -}}{{- end -}}
+  {{- $startStr := index $starts (printf "%d" $y) -}}
+  {{- $start := time.AsTime $startStr -}}
+  
+  {{- $layout := .Get "layout" | default "grid" -}}
+  {{- $cnNums := slice "" "一" "二" "三" "四" "五" "六" "七" "八" "九" "十" "十一" "十二" "十三" "十四" -}}
+  {{- $cn := index $cnNums $y -}}
+  
+  {{- $months := slice
+    (dict "fr" "Vendémiaire" "zh" "葡月" "sea" "秋")
+    (dict "fr" "Brumaire"    "zh" "雾月" "sea" "秋")
+    (dict "fr" "Frimaire"    "zh" "霜月" "sea" "秋")
+    (dict "fr" "Nivôse"      "zh" "雪月" "sea" "冬")
+    (dict "fr" "Pluviôse"    "zh" "雨月" "sea" "冬")
+    (dict "fr" "Ventôse"     "zh" "风月" "sea" "冬")
+    (dict "fr" "Germinal"    "zh" "芽月" "sea" "春")
+    (dict "fr" "Floréal"     "zh" "花月" "sea" "春")
+    (dict "fr" "Prairial"    "zh" "牧月" "sea" "春")
+    (dict "fr" "Messidor"    "zh" "获月" "sea" "夏")
+    (dict "fr" "Thermidor"   "zh" "热月" "sea" "夏")
+    (dict "fr" "Fructidor"   "zh" "果月" "sea" "夏")
+  -}}
+  
+  {{- $colors := dict "秋" "#d97706" "冬" "#2563eb" "春" "#16a34a" "夏" "#dc2626" "杂" "#7c3aed" -}}
+  
+  {{- $items := slice -}}
+  {{- range $i, $m := $months -}}
+    {{- $s := $start.AddDate 0 0 (int (mul $i 30)) -}}
+    {{- $e := $start.AddDate 0 0 (int (add (mul $i 30) 29)) -}}
+    {{- $items = $items | append (merge $m (dict
+        "n"   (add $i 1)
+        "s"   ($s.Format "1月2日")
+        "e"   ($e.Format "1月2日")
+        "col" (index $colors $m.sea))) -}}
+  {{- end -}}
+  
+  {{- $sextile := eq (mod (add $y 1) 4) 0 -}}
+  {{- $scDays := cond $sextile 6 5 -}}
+  {{- $scS := $start.AddDate 0 0 360 -}}
+  {{- $scE := $start.AddDate 0 0 (int (add 359 $scDays)) -}}
+  {{- $scItem := dict
+        "n"   13
+        "zh"  "补充日"
+        "fr"  "Sansculottides"
+        "s"   ($scS.Format "1月2日")
+        "e"   ($scE.Format "1月2日")
+        "col" (index $colors "杂")
+        "sea" "杂" -}}
+  
+  {{- $title := .Get "title" | default "法国共和历 · 公历对照" -}}
+  
+  <div class="repcal" data-layout="{{ $layout }}">
+  <style>
+  .repcal{--rc-line:rgba(127,127,127,.28);--rc-bg:rgba(127,127,127,.06);--rc-muted:#6b7280;
+    font-size:.86rem;line-height:1.45;border:1px solid var(--rc-line);border-radius:12px;
+    padding:12px 14px;margin:1em 0;background:var(--rc-bg);max-width:100%}
+  .repcal .repcal-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin-bottom:10px}
+  .repcal .repcal-title{font-weight:700;font-size:.95rem}
+  .repcal .repcal-sub{color:var(--rc-muted);font-size:.76rem}
+  .repcal .repcal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:8px}
+  .repcal .repcal-item{position:relative;border:1px solid var(--rc-line);border-radius:9px;
+    padding:7px 9px 7px 12px;background:rgba(127,127,127,.05);overflow:hidden}
+  .repcal .repcal-item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--c)}
+  .repcal .rc-no{position:absolute;right:7px;top:4px;font-size:.66rem;color:var(--rc-muted);font-variant-numeric:tabular-nums}
+  .repcal .rc-zh{font-weight:700;font-size:.95rem;letter-spacing:.02em}
+  .repcal .rc-fr{display:block;color:var(--rc-muted);font-size:.68rem;letter-spacing:.02em}
+  .repcal .rc-date{margin-top:3px;font-size:.8rem;font-variant-numeric:tabular-nums}
+  .repcal .rc-date .dash{color:var(--rc-muted);margin:0 2px}
+  .repcal .repcal-foot{margin-top:10px;padding-top:7px;border-top:1px dashed var(--rc-line);
+    color:var(--rc-muted);font-size:.73rem}
+  .repcal[data-layout="inline"]{padding:8px 10px;margin:.2em 0;border-radius:9px;font-size:.78rem}
+  .repcal[data-layout="inline"] .repcal-head{margin-bottom:6px}
+  .repcal[data-layout="inline"] .repcal-title{font-size:.82rem}
+  .repcal[data-layout="inline"] .repcal-sub{font-size:.7rem}
+  .repcal[data-layout="inline"] .repcal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 12px}
+  .repcal[data-layout="inline"] .repcal-item{display:flex;align-items:baseline;gap:6px;
+    border:0;border-radius:0;padding:1px 0 1px 8px;background:none}
+  .repcal[data-layout="inline"] .repcal-item::before{width:3px;border-radius:2px;top:3px;bottom:3px}
+  .repcal[data-layout="inline"] .rc-no,
+  .repcal[data-layout="inline"] .rc-fr{display:none}
+  .repcal[data-layout="inline"] .rc-zh{font-size:.78rem;min-width:2.6em}
+  .repcal[data-layout="inline"] .rc-date{margin:0;font-size:.75rem;color:var(--rc-muted)}
+  .repcal[data-layout="inline"] .repcal-foot{display:none}
+  @media (max-width:520px){.repcal[data-layout="inline"] .repcal-grid{grid-template-columns:1fr}}
+  </style>
+  
+    <div class="repcal-head">
+      <span class="repcal-title">{{ $title }}</span>
+      <span class="repcal-sub">共和{{ $cn }}年 An {{ $y }} · 元年元旦 {{ $start.Format "2006年1月2日" }}（秋分）</span>
+    </div>
+  
+    <div class="repcal-grid">
+      {{- range $items }}
+      <div class="repcal-item" style="--c:{{ .col }}">
+        <span class="rc-no">{{ .n }}</span>
+        <span class="rc-zh">{{ .zh }}</span>
+        <span class="rc-fr">{{ .fr }}</span>
+        <div class="rc-date">{{ .s }}<span class="dash">–</span>{{ .e }}</div>
+      </div>
+      {{- end }}
+      <div class="repcal-item" style="--c:{{ $scItem.col }}">
+        <span class="rc-no">13</span>
+        <span class="rc-zh">{{ $scItem.zh }}</span>
+        <span class="rc-fr">{{ $scItem.fr }}</span>
+        <div class="rc-date">{{ $scItem.s }}<span class="dash">–</span>{{ $scItem.e }}</div>
+      </div>
+    </div>
+  
+    <div class="repcal-foot">每月固定 30 日 → 4 个 10 日旬（décade）；岁末{{ $scDays }}个补充日（无套裤汉日）。岁首定于秋分，故每年元旦浮动于 9 月 22–24 日。</div>
+  </div>
