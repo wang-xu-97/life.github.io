@@ -1,0 +1,105 @@
+{{- /* 渲染示意图的 SVG 本体；被 battle.html 调用（block / inline 两种模式共用） */ -}}
+{{- $d := .d -}}
+{{- $uid := .uid -}}
+{{- $mini := .mini -}}
+{{- $W := 1000.0 -}}
+{{- $H := 560.0 -}}
+{{- $kw := div $W 100.0 -}}
+{{- $kh := div $H 100.0 -}}
+<svg class="bf-svg{{ if $mini }} bf-inline-svg{{ end }}" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $d.title }}">
+  <defs>
+    <marker id="{{ $uid }}-tip-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="bf-fill-a"/>
+    </marker>
+    <marker id="{{ $uid }}-tip-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="bf-fill-b"/>
+    </marker>
+    <marker id="{{ $uid }}-tip-retreat" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="bf-fill-n"/>
+    </marker>
+  </defs>
+
+  {{- if not $mini }}
+  <g class="bf-grid">
+    <line x1="0" y1="140" x2="{{ $W }}" y2="140"/>
+    <line x1="0" y1="280" x2="{{ $W }}" y2="280"/>
+    <line x1="0" y1="420" x2="{{ $W }}" y2="420"/>
+    <line x1="250" y1="0" x2="250" y2="{{ $H }}"/>
+    <line x1="500" y1="0" x2="500" y2="{{ $H }}"/>
+    <line x1="750" y1="0" x2="750" y2="{{ $H }}"/>
+  </g>
+  {{- end }}
+
+  {{- with $d.shapes }}
+    {{- range . }}
+      {{- if and (eq .kind "text") $mini }}{{ continue }}{{ end }}
+      {{- $pts := slice }}
+      {{- range .points }}
+        {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
+      {{- end }}
+      {{- if eq .kind "polygon" }}
+  <polygon class="{{ .class | default "bf-ridge" }}" points="{{ delimit $pts " " }}"/>
+      {{- else if eq .kind "polyline" }}
+  <path class="{{ .class | default "bf-front" }}" d="M{{ delimit $pts " L" }}"/>
+      {{- else if eq .kind "circle" }}
+  <circle class="{{ .class | default "bf-point" }}" cx="{{ mul (float (.x | default 0)) $kw }}" cy="{{ mul (float (.y | default 0)) $kh }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
+      {{- else if eq .kind "text" }}
+  <text class="{{ .class | default "bf-lbl" }}" x="{{ mul (float (.x | default 0)) $kw }}" y="{{ mul (float (.y | default 0)) $kh }}">{{ .label }}</text>
+      {{- end }}
+    {{- end }}
+  {{- end }}
+
+  {{- with $d.units }}
+    {{- range . }}
+      {{- $x := mul (float .x) $kw }}
+      {{- $y := mul (float .y) $kh }}
+      {{- $w := mul (float (.w | default 12)) $kw }}
+      {{- $side := cond (eq (.side | default "A") "A") "a" "b" }}
+  <g class="bf-unit bf-unit-{{ $side }}">
+    <rect x="{{ $x }}" y="{{ $y }}" width="{{ $w }}" height="48" rx="3"/>
+    <rect class="bf-stripe" x="{{ $x }}" y="{{ $y }}" width="5" height="48"/>
+      {{- if not $mini }}
+    <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
+        {{- with .sub }}
+    <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
+        {{- end }}
+      {{- end }}
+  </g>
+    {{- end }}
+  {{- end }}
+
+  {{- with $d.arrows }}
+    {{- range . }}
+      {{- $x1 := mul (float (index .from 0)) $kw }}
+      {{- $y1 := mul (float (index .from 1)) $kh }}
+      {{- $x2 := mul (float (index .to 0)) $kw }}
+      {{- $y2 := mul (float (index .to 1)) $kh }}
+      {{- $dx := sub $x2 $x1 }}
+      {{- $dy := sub $y2 $y1 }}
+      {{- $len := math.Sqrt (add (mul $dx $dx) (mul $dy $dy)) }}
+      {{- $mx := div (add $x1 $x2) 2 }}
+      {{- $my := div (add $y1 $y2) 2 }}
+      {{- $bend := 24.0 }}
+      {{- $cx := $mx }}
+      {{- $cy := $my }}
+      {{- if gt $len 1.0 }}
+        {{- $cx = add $mx (mul (div (mul -1.0 $dy) $len) $bend) }}
+        {{- $cy = add $my (mul (div $dx $len) $bend) }}
+      {{- end }}
+      {{- $type := .type | default "attack" }}
+      {{- $cls := "bf-arrow-attack" }}
+      {{- $tip := "a" }}
+      {{- if eq $type "retreat" }}{{ $cls = "bf-arrow-retreat" }}{{ $tip = "retreat" }}{{ end }}
+      {{- if eq $type "fr" }}{{ $cls = "bf-arrow-a" }}{{ $tip = "a" }}{{ end }}
+      {{- if eq $type "co" }}{{ $cls = "bf-arrow-b" }}{{ $tip = "b" }}{{ end }}
+  <path class="{{ $cls }}" marker-end="url(#{{ $uid }}-tip-{{ $tip }})" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
+      {{- if and .label (not $mini) }}
+        {{- $lx := add $cx 6 }}
+        {{- $ly := sub $cy 8 }}
+        {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}
+        {{- with .ly }}{{ $ly = mul (float .) $kh }}{{ end }}
+  <text class="bf-arrow-label" x="{{ $lx }}" y="{{ $ly }}">{{ .label }}</text>
+      {{- end }}
+    {{- end }}
+  {{- end }}
+</svg>

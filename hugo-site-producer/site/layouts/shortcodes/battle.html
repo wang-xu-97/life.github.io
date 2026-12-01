@@ -1,40 +1,46 @@
 {{- /*
   作战示意图短代码（纯 SVG，无 JS）
+  战役数据放在 data/battles.yaml，本短代码按 preset 取数据。
 
-  用法：
-  {{< battle title="瓦尔米会战" date="1792-09-20" place="法国·马恩省瓦尔米"
-             legendA="法军" legendB="普奥联军" verdict="法军战略胜利"
-             note="9 月 20 日的炮战持续数小时……" >}}
-  units:
-    - { side: A, x: 12, y: 79, w: 12, label: 法军 左翼, sub: 迪穆里埃 }
-  arrows:
-    - { from: [73, 25], to: [58, 53], type: attack, label: ① 联军推进 }
-  shapes:
-    - { kind: polygon, class: bf-ridge, points: [[9, 97], [70, 54], [77, 60], [15, 100]] }
-    - { kind: polyline, class: bf-front, points: [[14, 84], [36, 71], [47, 64]] }
-    - { kind: text, class: bf-lbl, x: 30, y: 84, label: 瓦尔米高地 }
-  {{< /battle >}}
+  一、正文整幅
+  {{< battle preset="valmy" >}}
 
-  坐标一律用 0–100 的画布百分比；x/y 是左上角，w 是宽度百分比。
+  二、塞进 markdown 表格单元格的缩略版（无文字、无图例、宽度自适应）
+  | 1792-09-20 | {{< battle preset="valmy" layout="inline" >}} | 法军战略胜利 |
+
+  可选参数（不写就用 data/battles.yaml 里的值）：
+    title / date / place / verdict / note / legendA / legendB / layout
+
+  坐标一律用 0–100 的画布百分比：x/y 为左上角，w 为宽度，箭头 from/to 为点坐标。
+  新增战役：在 data/battles.yaml 里加一段，key 就是 preset 名。
 */ -}}
+{{- $preset := .Get "preset" -}}
+{{- if not $preset -}}
+  {{- errorf "battle: 缺少 preset 参数（战役数据写在 data/battles.yaml，例如 preset=\"valmy\"）" -}}
+{{- end -}}
+{{- $d := index hugo.Data.battles $preset -}}
+{{- if not $d -}}
+  {{- errorf "battle: data/battles.yaml 里没有名为 %q 的战役" $preset -}}
+{{- end -}}
 {{- $uid := printf "bf%d" .Ordinal -}}
-{{- $title := .Get "title" | default "" -}}
-{{- $date := .Get "date" | default "" -}}
-{{- $place := .Get "place" | default "" -}}
-{{- $verdict := .Get "verdict" | default "" -}}
-{{- $note := .Get "note" | default "" -}}
-{{- $legendA := .Get "legendA" | default "法军" -}}
-{{- $legendB := .Get "legendB" | default "敌军" -}}
-{{- $d := .Inner | transform.Unmarshal -}}
-{{- $W := 1000.0 -}}
-{{- $H := 560.0 -}}
-{{- $kw := div $W 100.0 -}}
-{{- $kh := div $H 100.0 -}}
+{{- $layout := .Get "layout" | default "block" -}}
+{{- $title := .Get "title" | default $d.title -}}
+{{- $date := .Get "date" | default $d.date -}}
+{{- $place := .Get "place" | default $d.place -}}
+{{- $verdict := .Get "verdict" | default $d.verdict -}}
+{{- $note := .Get "note" | default $d.note -}}
+{{- $legendA := .Get "legendA" | default ($d.legendA | default "法军") -}}
+{{- $legendB := .Get "legendB" | default ($d.legendB | default "敌军") -}}
 {{- $hasRetreat := false -}}
 {{- $hasAttack := false -}}
 {{- range $d.arrows -}}
   {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
 {{- end -}}
+{{- if eq $layout "inline" -}}
+<span class="battle-inline" title="{{ $title }}{{ with $date }} · {{ . }}{{ end }}">
+  {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" true) -}}
+</span>
+{{- else -}}
 <figure class="battle-figure">
   <div class="battle-head">
     {{ with $title }}<span class="battle-title">{{ . }}</span>{{ end }}
@@ -42,98 +48,7 @@
     {{ with $place }}<span class="battle-place">{{ . }}</span>{{ end }}
   </div>
   <div class="battle-canvas">
-    <svg viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $title }}">
-      <defs>
-        <marker id="{{ $uid }}-tip-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-          <path d="M0,0 L10,5 L0,10 z" class="bf-fill-a"/>
-        </marker>
-        <marker id="{{ $uid }}-tip-b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-          <path d="M0,0 L10,5 L0,10 z" class="bf-fill-b"/>
-        </marker>
-        <marker id="{{ $uid }}-tip-retreat" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-          <path d="M0,0 L10,5 L0,10 z" class="bf-fill-n"/>
-        </marker>
-      </defs>
-
-      <g class="bf-grid">
-        <line x1="0" y1="140" x2="{{ $W }}" y2="140"/>
-        <line x1="0" y1="280" x2="{{ $W }}" y2="280"/>
-        <line x1="0" y1="420" x2="{{ $W }}" y2="420"/>
-        <line x1="250" y1="0" x2="250" y2="{{ $H }}"/>
-        <line x1="500" y1="0" x2="500" y2="{{ $H }}"/>
-        <line x1="750" y1="0" x2="750" y2="{{ $H }}"/>
-      </g>
-
-      {{- with $d.shapes }}
-        {{- range . }}
-          {{- $pts := slice }}
-          {{- range .points }}
-            {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
-          {{- end }}
-          {{- if eq .kind "polygon" }}
-      <polygon class="{{ .class | default "bf-ridge" }}" points="{{ delimit $pts " " }}"/>
-          {{- else if eq .kind "polyline" }}
-      <path class="{{ .class | default "bf-front" }}" d="M{{ delimit $pts " L" }}"/>
-          {{- else if eq .kind "circle" }}
-      <circle class="{{ .class | default "bf-point" }}" cx="{{ mul (float (.x | default 0)) $kw }}" cy="{{ mul (float (.y | default 0)) $kh }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
-          {{- else if eq .kind "text" }}
-      <text class="{{ .class | default "bf-lbl" }}" x="{{ mul (float (.x | default 0)) $kw }}" y="{{ mul (float (.y | default 0)) $kh }}">{{ .label }}</text>
-          {{- end }}
-        {{- end }}
-      {{- end }}
-
-      {{- with $d.units }}
-        {{- range . }}
-          {{- $x := mul (float .x) $kw }}
-          {{- $y := mul (float .y) $kh }}
-          {{- $w := mul (float (.w | default 12)) $kw }}
-          {{- $side := cond (eq (.side | default "A") "A") "a" "b" }}
-      <g class="bf-unit bf-unit-{{ $side }}">
-        <rect x="{{ $x }}" y="{{ $y }}" width="{{ $w }}" height="48" rx="3"/>
-        <rect class="bf-stripe" x="{{ $x }}" y="{{ $y }}" width="5" height="48"/>
-        <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
-        {{- with .sub }}
-        <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
-        {{- end }}
-      </g>
-        {{- end }}
-      {{- end }}
-
-      {{- with $d.arrows }}
-        {{- range . }}
-          {{- $x1 := mul (float (index .from 0)) $kw }}
-          {{- $y1 := mul (float (index .from 1)) $kh }}
-          {{- $x2 := mul (float (index .to 0)) $kw }}
-          {{- $y2 := mul (float (index .to 1)) $kh }}
-          {{- $dx := sub $x2 $x1 }}
-          {{- $dy := sub $y2 $y1 }}
-          {{- $len := math.Sqrt (add (mul $dx $dx) (mul $dy $dy)) }}
-          {{- $mx := div (add $x1 $x2) 2 }}
-          {{- $my := div (add $y1 $y2) 2 }}
-          {{- $bend := 24.0 }}
-          {{- $cx := $mx }}
-          {{- $cy := $my }}
-          {{- if gt $len 1.0 }}
-            {{- $cx = add $mx (mul (div (mul -1.0 $dy) $len) $bend) }}
-            {{- $cy = add $my (mul (div $dx $len) $bend) }}
-          {{- end }}
-          {{- $type := .type | default "attack" }}
-          {{- $cls := "bf-arrow-attack" }}
-          {{- $tip := "a" }}
-          {{- if eq $type "retreat" }}{{ $cls = "bf-arrow-retreat" }}{{ $tip = "retreat" }}{{ end }}
-          {{- if eq $type "fr" }}{{ $cls = "bf-arrow-a" }}{{ $tip = "a" }}{{ end }}
-          {{- if eq $type "co" }}{{ $cls = "bf-arrow-b" }}{{ $tip = "b" }}{{ end }}
-      <path class="{{ $cls }}" marker-end="url(#{{ $uid }}-tip-{{ $tip }})" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
-          {{- $lx := add $cx 6 }}
-          {{- $ly := sub $cy 8 }}
-          {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}
-          {{- with .ly }}{{ $ly = mul (float .) $kh }}{{ end }}
-          {{- with .label }}
-      <text class="bf-arrow-label" x="{{ $lx }}" y="{{ $ly }}">{{ . }}</text>
-          {{- end }}
-        {{- end }}
-      {{- end }}
-    </svg>
+    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false) -}}
   </div>
   <div class="battle-foot">
     <div class="battle-legend">
@@ -152,3 +67,4 @@
   <div class="battle-note">{{ . | markdownify }}</div>
   {{- end }}
 </figure>
+{{- end -}}

@@ -1,0 +1,60 @@
+# 作战示意图数据（battle 短代码用）
+# 坐标是 0–100 的画布百分比：x/y 左上角、w 宽度；箭头 from/to 为点坐标。
+# kind 支持 polygon / polyline / circle / text；class 可用 bf-ridge、bf-forest、bf-front、bf-road、bf-lbl、bf-lbl-strong。
+# 新增战役：复制一段，改 key（preset 名）即可。
+
+valmy:
+  title: 瓦尔米会战
+  date: "1792-09-20"
+  place: 法国 · 马恩省瓦尔米
+  legendA: 法军
+  legendB: 普奥联军
+  verdict: 法军战略胜利
+  note: 9 月 20 日的炮战持续数小时，联军未实施总攻；10 天后普军开始撤退。此役后共和国得以存续。
+  shapes:
+    - { kind: polygon, class: bf-forest, points: [[0,0],[20,0],[17,30],[12,59],[6,84],[0,96]] }
+    - { kind: polygon, class: bf-ridge, points: [[9,97],[70,54],[77,60],[15,100]] }
+    - { kind: polyline, class: bf-road, points: [[98,14],[88,25],[79,37],[72,49]] }
+    - { kind: polyline, class: bf-front, points: [[14,84],[26,77],[36,71],[47,65],[53,61],[57,60],[61,58]] }
+    - { kind: circle, class: bf-point, x: 63, y: 45, r: 1.1 }
+    - { kind: text, class: bf-lbl, x: 3, y: 52, label: "阿戈讷林区" }
+    - { kind: text, class: bf-lbl, x: 30, y: 88, label: "瓦尔米高地" }
+    - { kind: text, class: bf-lbl-strong, x: 57, y: 70, label: "瓦尔米村" }
+    - { kind: text, class: bf-lbl-strong, x: 66, y: 48, label: "瓦尔米磨坊" }
+  units:
+    - { side: A, x: 10, y: 76, w: 15, label: "法军 左翼", sub: "迪穆里埃" }
+    - { side: A, x: 28, y: 67, w: 15, label: "法军 中军", sub: "凯勒曼" }
+    - { side: A, x: 46, y: 59, w: 15, label: "法军 右翼", sub: "圣芒桑" }
+    - { side: B, x: 66, y: 15, w: 17, label: "联军 主力", sub: "布伦瑞克" }
+    - { side: B, x: 78, y: 32, w: 16, label: "奥军 分队", sub: "炮兵掩护" }
+  arrows:
+    - { from: [71,24], to: [61,52], type: attack, label: "① 联军推进", lx: 52, ly: 28 }
+    - { from: [85,37], to: [62,57], type: attack }
+    - { from: [66,57], to: [92,36], type: retreat }
+
+jemappes:
+  title: 热马普会战
+  date: "1792-11-06"
+  place: 比利时 · 热马普
+  legendA: 法军
+  legendB: 奥军
+  verdict: 法军胜利，随后占领比利时
+  note: 迪穆里埃趁奥军分散，以三路纵队强攻热马普村一线；奥军不支，向蒙斯方向撤退。
+  shapes:
+    - { kind: polygon, class: bf-ridge, points: [[10,46],[88,20],[94,28],[16,56]] }
+    - { kind: polyline, class: bf-front, points: [[18,42],[38,35],[58,30],[78,25]] }
+    - { kind: circle, class: bf-point, x: 52, y: 46, r: 1.1 }
+    - { kind: text, class: bf-lbl-strong, x: 55, y: 47, label: "热马普村" }
+    - { kind: text, class: bf-lbl, x: 24, y: 13, label: "奥军 克莱法特" }
+  units:
+    - { side: A, x: 12, y: 76, w: 15, label: "法军 左翼", sub: "贝阿尔诺" }
+    - { side: A, x: 34, y: 72, w: 15, label: "法军 中军", sub: "迪穆里埃" }
+    - { side: A, x: 56, y: 76, w: 15, label: "法军 右翼", sub: "瓦朗斯" }
+    - { side: B, x: 20, y: 26, w: 15, label: "奥军 左翼" }
+    - { side: B, x: 44, y: 20, w: 15, label: "奥军 中军" }
+    - { side: B, x: 68, y: 26, w: 15, label: "奥军 右翼" }
+  arrows:
+    - { from: [19,74], to: [27,38], type: attack, label: "① 法军三路突击" }
+    - { from: [41,70], to: [49,32], type: attack }
+    - { from: [63,74], to: [71,38], type: attack }
+    - { from: [81,26], to: [94,15], type: retreat, label: "② 奥军撤退", lx: 68, ly: 13 }
