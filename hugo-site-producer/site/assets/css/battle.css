@@ -207,8 +207,6 @@
 .battle-inline.bf-labels .bf-arrow-label { font-size: 19px; }
 /* 双击放大 */
 .bf-zoomable { cursor: zoom-in; }
-html.bf-zoom-open,
-html.bf-zoom-open body { overflow: hidden; }
 
 .bf-zoom-overlay {
   position: fixed;

@@ -1,6 +1,11 @@
-/* 作战示意图：双击放大（无依赖，约 1.5KB）
+/* 作战示意图：双击放大（无依赖，约 2KB）
    作用对象：.battle-figure svg 与 .battle-inline svg
    打开：双击图；关闭：点击任意处 / ESC / 右上角 ×
+
+   滚动处理：
+   - 打开时记录当前滚动位置（window / documentElement / body 三者兼容）
+   - 不修改 html/body 的 overflow，避免某些浏览器把滚动位置重置到顶部
+   - 关闭时按记录的位置还原
 */
 (function () {
   'use strict';
@@ -8,9 +13,42 @@
   var SELECTOR = '.battle-figure svg, .battle-inline svg';
   var overlay = null;
   var lastFocus = null;
+  var savedY = 0;
+
+  function getScroll() {
+    return window.scrollY || window.pageYOffset ||
+      document.documentElement.scrollTop || document.body.scrollTop || 0;
+  }
+
+  function setScroll(y) {
+    window.scrollTo(0, y);
+    document.documentElement.scrollTop = y;
+    document.body.scrollTop = y;
+  }
+
+  function focusQuiet(el) {
+    if (!el || !el.focus) return;
+    try {
+      el.focus({ preventScroll: true });
+    } catch (e) {
+      el.focus();
+    }
+  }
+
+  function blockScroll(e) {
+    e.preventDefault();
+  }
 
   function onKey(e) {
-    if (e.key === 'Escape') close();
+    if (e.key === 'Escape') {
+      close();
+      return;
+    }
+    if (e.key === ' ' || e.key === 'PageDown' || e.key === 'PageUp' ||
+        e.key === 'ArrowDown' || e.key === 'ArrowUp' ||
+        e.key === 'Home' || e.key === 'End') {
+      e.preventDefault();
+    }
   }
 
   function close() {
@@ -19,12 +57,24 @@
     overlay = null;
     document.documentElement.classList.remove('bf-zoom-open');
     document.removeEventListener('keydown', onKey);
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    window.removeEventListener('wheel', blockScroll);
+    window.removeEventListener('touchmove', blockScroll);
+
+    var y = savedY;
+    focusQuiet(lastFocus);
     lastFocus = null;
+
+    if (y > 0) {
+      setScroll(y);
+      window.requestAnimationFrame(function () {
+        if (Math.abs(getScroll() - y) > 1) setScroll(y);
+      });
+    }
   }
 
   function open(svg) {
     close();
+    savedY = getScroll();
     lastFocus = document.activeElement;
 
     overlay = document.createElement('div');
@@ -54,7 +104,9 @@
     document.body.appendChild(overlay);
     document.documentElement.classList.add('bf-zoom-open');
     document.addEventListener('keydown', onKey);
-    btn.focus();
+    window.addEventListener('wheel', blockScroll, { passive: false });
+    window.addEventListener('touchmove', blockScroll, { passive: false });
+    focusQuiet(btn);
   }
 
   document.addEventListener('dblclick', function (e) {
@@ -71,7 +123,6 @@
       list[i].classList.add('bf-zoomable');
     }
   }
-
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', mark);
