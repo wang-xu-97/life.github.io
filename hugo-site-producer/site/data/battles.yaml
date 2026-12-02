@@ -4,7 +4,7 @@
 # 新增战役：复制一段，改 key（preset 名）即可。
 
 valmy:
-  title: 瓦尔米会战
+  title: 瓦尔米战役
   date: "1792-09-20"
   place: 法国 · 马恩省瓦尔米
   legendA: 法军
@@ -33,7 +33,7 @@ valmy:
     - { from: [66,57], to: [92,36], type: retreat }
 
 jemappes:
-  title: 热马普会战
+  title: 热马普战役
   date: "1792-11-06"
   place: 比利时 · 热马普
   legendA: 法军
