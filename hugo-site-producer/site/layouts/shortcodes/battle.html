@@ -1,18 +1,33 @@
 {{- /*
   作战示意图短代码（纯 SVG，无 JS）
   战役数据放在 data/battles.yaml，本短代码按 preset 取数据。
+  通用样式由 battle.css 提供；本模板只输出每张图专属的「帧切换」规则。
 
-  一、正文整幅
+  一、正文整幅（单帧战役）
   {{< battle preset="valmy" >}}
 
-  二、塞进 markdown 表格单元格的缩略版（无文字、无图例、宽度自适应）
-  | 1792-09-20 | {{< battle preset="valmy" layout="inline" >}} | 法军战略胜利 |
+  二、正文整幅（多日战役，自动渲染日期标签页）
+  {{< battle preset="tourcoing" >}}
 
-  可选参数（不写就用 data/battles.yaml 里的值）：
-    title / date / place / verdict / note / legendA / legendB / layout
+  三、塞进 markdown 表格单元格的缩略版
+  | 1794-05-18 | {{< battle preset="tourcoing" layout="inline" phase="1" >}} | 法军反击得手 |
 
-  坐标一律用 0–100 的画布百分比：x/y 为左上角，w 为宽度，箭头 from/to 为点坐标。
-  新增战役：在 data/battles.yaml 里加一段，key 就是 preset 名。
+  可选参数：
+    title / date / place / verdict / note / legendA / legendB
+    layout="inline"  缩略版
+    phase="n"        inline 时取第 n 帧（默认 0，越界回落到 0）
+    labels="off"     inline 时隐藏文字
+    caption="off"    inline 时隐藏图下小字
+
+  多日战役数据格式（底图放顶层共享，帧内只写差异）：
+    tourcoing:
+      shapes: [...]          # 共享底图，各帧都会画
+      phases:
+        - date: "5月17日"
+          label: 联军合围
+          shapes: [...]      # 追加到共享底图之上，不覆盖
+          units: [...]
+          arrows: [...]
 */ -}}
 {{- $preset := .Get "preset" -}}
 {{- if not $preset -}}
@@ -32,14 +47,49 @@
 {{- $legendA := .Get "legendA" | default ($d.legendA | default "法军") -}}
 {{- $legendB := .Get "legendB" | default ($d.legendB | default "敌军") -}}
 {{- $labels := ne (.Get "labels") "off" -}}
+
+{{- /* 图例箭头类型：跨帧聚合 */ -}}
 {{- $hasRetreat := false -}}
 {{- $hasAttack := false -}}
-{{- range $d.arrows -}}
-  {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
+{{- if $d.phases -}}
+  {{- range $d.phases -}}
+    {{- with .arrows -}}
+      {{- range . -}}
+        {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- else -}}
+  {{- with $d.arrows -}}
+    {{- range . -}}
+      {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
 {{- end -}}
+
+{{- /* ---------- 合并工具：顶层 + 帧，shapes 追加而不是覆盖 ---------- */ -}}
+{{- define "battle-merge-frame" -}}
+  {{- $d := .d -}}
+  {{- $p := .p -}}
+  {{- $frame := merge $d $p -}}
+  {{- $merged := slice -}}
+  {{- with $d.shapes }}{{ $merged = . }}{{ end -}}
+  {{- with $p.shapes }}{{ $merged = $merged | append . }}{{ end -}}
+  {{- $frame = merge $frame (dict "shapes" $merged) -}}
+  {{- $frame -}}
+{{- end -}}
+
 {{- if eq $layout "inline" -}}
+  {{- /* 缩略版：多帧时默认第 0 帧，可用 phase="n" 指定；越界回落到 0 */ -}}
+  {{- $frame := $d -}}
+  {{- with $d.phases -}}
+    {{- $idx := 0 -}}
+    {{- with $.Get "phase" }}{{ $idx = int . }}{{ end -}}
+    {{- if or (lt $idx 0) (ge $idx (len .)) }}{{ $idx = 0 }}{{ end -}}
+    {{- $frame = partial "battle-merge-frame.html" (dict "d" $d "p" (index . $idx)) -}}
+  {{- end -}}
 <span class="battle-inline{{ if $labels }} bf-labels{{ end }}" title="{{ $title }}{{ with $date }} · {{ . }}{{ end }}">
-  {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" true "labels" $labels) -}}
+  {{- partial "battle-svg.html" (dict "d" $frame "uid" $uid "mini" true "labels" $labels) -}}
   {{- if ne (.Get "caption") "off" }}<span class="bf-inline-cap">{{ $title }}{{ with $date }} · {{ . }}{{ end }}</span>{{ end -}}
 </span>
 {{- else -}}
@@ -49,9 +99,44 @@
     {{ with $date }}<span class="battle-date">{{ . }}</span>{{ end }}
     {{ with $place }}<span class="battle-place">{{ . }}</span>{{ end }}
   </div>
+  {{- if $d.phases -}}
+  <div class="battle-canvas">
+    <div class="bf-phases">
+      {{- range $i, $p := $d.phases }}
+      <input class="bf-radio" type="radio" name="{{ $uid }}" id="{{ $uid }}-p{{ $i }}"{{ if eq $i 0 }} checked{{ end }}>
+      {{- end }}
+      <nav class="bf-tabs" aria-label="战役阶段">
+        {{- range $i, $p := $d.phases }}
+        <label for="{{ $uid }}-p{{ $i }}">
+          {{- with $p.date }}<span class="bf-tab-date">{{ . }}</span>{{ end -}}
+          {{- with $p.label }}{{ . }}{{ end -}}
+        </label>
+        {{- end }}
+      </nav>
+      <div class="bf-panes">
+        {{- range $i, $p := $d.phases }}
+        {{- $frame := partial "battle-merge-frame.html" (dict "d" $d "p" $p) -}}
+        <div class="bf-pane bf-pane-{{ $uid }}-{{ $i }}">
+          {{- partial "battle-svg.html" (dict "d" $frame "uid" (printf "%sp%d" $uid $i) "mini" false "labels" true) -}}
+          {{- with $p.note }}<div class="bf-pane-note">{{ . | markdownify }}</div>{{ end -}}
+        </div>
+        {{- end }}
+      </div>
+    </div>
+  </div>
+  {{- /* 本图专属：帧切换 + 当前标签高亮 */ -}}
+  <style>
+    {{- range $i, $p := $d.phases }}
+    .bf-pane-{{ $uid }}-{{ $i }} { display: none; }
+    #{{ $uid }}-p{{ $i }}:checked ~ .bf-panes .bf-pane-{{ $uid }}-{{ $i }} { display: block; }
+    #{{ $uid }}-p{{ $i }}:checked ~ .bf-tabs label[for="{{ $uid }}-p{{ $i }}"] { opacity: 1; }
+    {{- end }}
+  </style>
+  {{- else -}}
   <div class="battle-canvas">
     {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false "labels" true) -}}
   </div>
+  {{- end -}}
   <div class="battle-foot">
     <div class="battle-legend">
       <span class="bf-key"><span class="bf-swatch bf-swatch-a"></span>{{ $legendA }}</span>

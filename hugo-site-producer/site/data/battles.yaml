@@ -58,3 +58,98 @@ jemappes:
     - { from: [41,70], to: [49,32], type: attack }
     - { from: [63,74], to: [71,38], type: attack }
     - { from: [81,26], to: [94,15], type: retreat, label: "② 奥军撤退", lx: 68, ly: 13 }
+
+tourcoing:
+  title: 图尔宽战役
+  date: "1794-05-17/18"
+  place: 法国 · 北部省图尔宽
+  legendA: 法军
+  legendB: 反法联军
+  verdict: 法军胜利，联军中央纵队被击退
+  note: 联军以六路纵队企图合围梅嫩与科特赖克之间的法军突出部，但纵队间距过大、协同失灵。苏昂临时代理指挥，集中内线兵力反击约克与奥托的中央纵队，将其击退。
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[2,14],[18,18],[36,16],[54,13],[70,12],[86,9],[96,8]] }
+    - { kind: text, class: bf-lbl-river, x: 30, y: 12, label: "利斯河 Lys" }
+    - { kind: polyline, class: bf-river, points: [[20,22],[26,34],[30,46],[34,58]] }
+    - { kind: text, class: bf-lbl-river, x: 24, y: 30, label: "鲁贝河" }
+    - { kind: polyline, class: bf-river, points: [[56,94],[64,82],[70,70],[72,58],[68,46]] }
+    - { kind: text, class: bf-lbl-river, x: 72, y: 78, label: "马尔克河" }
+    # 桥
+    - { kind: circle, class: bf-bridge, x: 54, y: 13, r: 0.7 }
+    - { kind: circle, class: bf-bridge, x: 70, y: 12, r: 0.7 }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[10,90],[24,78],[36,64],[48,54],[58,40],[68,26],[76,18]] }
+    - { kind: polyline, class: bf-road, points: [[48,54],[62,50],[74,46],[88,44]] }
+    - { kind: polyline, class: bf-road, points: [[30,46],[42,40],[54,36]] }
+    # ===== 核心点位 =====
+    - { kind: circle, class: bf-point, x: 50, y: 50, r: 1.8 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 50, y: 46.5, label: "图尔宽" }
+    - { kind: circle, class: bf-point, x: 10, y: 90, r: 1.3 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 12, y: 91, label: "里尔" }
+    - { kind: circle, class: bf-point, x: 76, y: 18, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 78, y: 19, label: "科特赖克" }
+    - { kind: circle, class: bf-point, x: 70, y: 12, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 70, y: 9.5, label: "梅嫩" }
+    - { kind: circle, class: bf-point, x: 42, y: 36, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 40, y: 35, label: "龙克" }
+    - { kind: circle, class: bf-point, x: 36, y: 64, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 34, y: 65, label: "朗努瓦" }
+    - { kind: circle, class: bf-point, x: 46, y: 60, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 46, y: 62.5, label: "特雷桑" }
+    - { kind: circle, class: bf-point, x: 24, y: 78, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 22, y: 79, label: "桑甘" }
+    - { kind: circle, class: bf-point, x: 62, y: 50, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 62, y: 52.5, label: "穆斯克龙" }
+    - { kind: circle, class: bf-point, x: 30, y: 46, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 28, y: 47, label: "瓦特勒洛" }
+    # ===== 图廓注记 =====
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 5, label: "N ↑" }
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 82, y: 94, label: "0    5 km" }
+    - { kind: polyline, class: bf-road, points: [[82,92],[90,92]] }
+  phases:
+    - date: "5月17日"
+      label: 联军合围
+      note: 联军六路纵队向图尔宽合拢，克莱法特、金斯基与查理大公进展迟缓；法军先击退布舍的小纵队。
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[40,58],[46,54],[52,50],[60,46],[68,42]] }
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 4, y: 24, label: "05:00 联军开始推进" }
+      units:
+        - { side: A, x: 50, y: 34, w: 11, label: "苏昂师", sub: "苏昂 · 28,000" }
+        - { side: A, x: 36, y: 46, w: 11, label: "莫罗师", sub: "莫罗 · 22,000" }
+        - { side: A, x: 26, y: 64, w: 11, label: "博诺师", sub: "博诺 · 20,000" }
+        - { side: A, x: 12, y: 76, w: 11, label: "奥斯坦师", sub: "奥斯坦 · 10,000" }
+        - { side: B, x: 58, y: 22, w: 11, label: "布舍纵队", sub: "布舍 · 被击退" }
+        - { side: B, x: 66, y: 36, w: 11, label: "约克纵队", sub: "约克公爵" }
+        - { side: B, x: 76, y: 46, w: 11, label: "奥托纵队", sub: "奥托" }
+        - { side: B, x: 84, y: 30, w: 11, label: "克莱法特", sub: "克莱法特" }
+        - { side: B, x: 82, y: 60, w: 11, label: "金斯基", sub: "金斯基 · 11,000" }
+        - { side: B, x: 72, y: 70, w: 11, label: "查理大公", sub: "查理大公" }
+      arrows:
+        - { from: [66,40], to: [56,48], type: attack, label: "①", lx: 62, ly: 42 }
+        - { from: [76,50], to: [60,51], type: attack, label: "②", lx: 68, ly: 54 }
+        - { from: [84,34], to: [80,42], type: attack, label: "③", lx: 87, ly: 38 }
+        - { from: [82,64], to: [70,58], type: attack, label: "④", lx: 78, ly: 66 }
+        - { from: [72,74], to: [60,66], type: attack, label: "⑤", lx: 64, ly: 74 }
+        - { from: [58,26], to: [50,30], type: attack, label: "⑥ 击退布舍", lx: 44, ly: 26 }
+    - date: "5月18日"
+      label: 法军反击
+      note: 苏昂集中内线兵力，猛击约克与奥托的中央纵队；联军中央被切断，约克公爵险些被俘。
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[44,56],[50,52],[58,50],[66,50]] }
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 4, y: 24, label: "09:00 法军全线反击" }
+      units:
+        - { side: A, x: 48, y: 38, w: 11, label: "苏昂师", sub: "主攻 · 28,000" }
+        - { side: A, x: 34, y: 50, w: 11, label: "莫罗师", sub: "协同" }
+        - { side: A, x: 24, y: 68, w: 11, label: "博诺师", sub: "牵制" }
+        - { side: A, x: 12, y: 80, w: 11, label: "奥斯坦师", sub: "预备" }
+        - { side: B, x: 66, y: 34, w: 11, label: "约克纵队", sub: "被切断" }
+        - { side: B, x: 76, y: 44, w: 11, label: "奥托纵队", sub: "被击退" }
+        - { side: B, x: 84, y: 28, w: 11, label: "克莱法特", sub: "进展迟缓" }
+        - { side: B, x: 82, y: 58, w: 11, label: "金斯基", sub: "受阻" }
+        - { side: B, x: 72, y: 70, w: 11, label: "查理大公", sub: "退却" }
+      arrows:
+        - { from: [50,42], to: [62,38], type: attack, label: "①", lx: 54, ly: 34 }
+        - { from: [38,52], to: [56,48], type: attack, label: "②", lx: 42, ly: 44 }
+        - { from: [64,38], to: [84,22], type: retreat, label: "③ 联军中央退却", lx: 70, ly: 28 }
+        - { from: [80,62], to: [90,50], type: retreat, label: "④", lx: 84, ly: 66 }

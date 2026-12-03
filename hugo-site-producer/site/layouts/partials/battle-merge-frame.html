@@ -1,0 +1,14 @@
+{{- /*
+    合并「顶层战役数据」与「某一帧数据」：
+    - 标量/映射字段：帧覆盖顶层（merge 语义）
+    - shapes：顶层 + 帧内追加，不覆盖
+    入参：dict "d" 顶层数据 "p" 帧数据
+  */ -}}
+  {{- $d := .d -}}
+  {{- $p := .p -}}
+  {{- $frame := merge $d $p -}}
+  {{- $merged := slice -}}
+  {{- with $d.shapes }}{{ $merged = . }}{{ end -}}
+  {{- with $p.shapes }}{{ $merged = $merged | append . }}{{ end -}}
+  {{- $frame = merge $frame (dict "shapes" $merged) -}}
+  {{- return $frame -}}

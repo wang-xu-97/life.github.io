@@ -1,0 +1,39 @@
+{{- $d := .d -}}
+{{- $uid := .uid -}}
+{{- $phases := $d.phases -}}
+{{- /* 每页只输出一次样式 */ -}}
+{{- if not (.ctx.Page.Scratch.Get "bf-phases-css") -}}
+{{- .ctx.Page.Scratch.Set "bf-phases-css" true -}}
+<style>
+  .bf-phases { margin: .4rem 0; }
+  .bf-tabs { display: flex; flex-wrap: wrap; gap: .35rem; margin-bottom: .4rem; }
+  .bf-tabs label { cursor: pointer; padding: .15rem .55rem; border: 1px solid currentColor;
+                   border-radius: 999px; font-size: .8em; opacity: .55; }
+  .bf-tabs label .bf-tab-date { font-weight: 600; margin-right: .25rem; }
+  .bf-phases:has(input:checked) .bf-tabs label { opacity: .55; }
+  .bf-radio { position: absolute; opacity: 0; pointer-events: none; }
+  .bf-pane { display: none; }
+  .bf-pane-note { font-size: .8em; opacity: .8; margin-top: .25rem; }
+  .bf-panes > input:checked + .bf-pane { display: block; }
+</style>
+{{- end -}}
+<div class="bf-phases">
+  <nav class="bf-tabs">
+    {{- range $i, $p := $phases }}
+    <label for="{{ $uid }}-p{{ $i }}">
+      {{- with $p.date }}<span class="bf-tab-date">{{ . }}</span>{{ end -}}
+      {{- with $p.label }}{{ . }}{{ end -}}
+    </label>
+    {{- end }}
+  </nav>
+  <div class="bf-panes">
+    {{- range $i, $p := $phases }}
+    {{- $frame := merge $d $p -}}
+    <input class="bf-radio" type="radio" name="{{ $uid }}" id="{{ $uid }}-p{{ $i }}"{{ if eq $i 0 }} checked{{ end }}>
+    <div class="bf-pane">
+      {{- partial "battle-svg.html" (dict "d" $frame "uid" (printf "%sp%d" $uid $i) "mini" false "labels" true) -}}
+      {{- with $p.note }}<div class="bf-pane-note">{{ . | markdownify }}</div>{{ end -}}
+    </div>
+    {{- end }}
+  </div>
+</div>

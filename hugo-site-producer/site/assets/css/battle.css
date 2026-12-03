@@ -1,7 +1,19 @@
 /* ------------------------------------------------------------------
    作战示意图（battle 短代码）—— 纯 CSS + 内联 SVG，无 JS
    整张图是一张「羊皮纸地图」，在明暗主题下都保持同一套配色。
+
+   本文件结构：
+     1. 外层图框、头、脚、注记
+     2. 地形 / 水系 / 道路
+     3. 文字标签（含方向类，避免压点）
+     4. 部队方块
+     5. 箭头
+     6. 多日战役日期标签页（phases）
+     7. 表格内缩略版（inline）
+     8. 双击放大浮层
    ------------------------------------------------------------------ */
+
+/* ===================== 1. 外层图框 ===================== */
 
 .battle-figure {
   margin: 2rem 0;
@@ -23,35 +35,24 @@
   border-bottom: 1px solid rgba(42, 36, 27, 0.16);
 }
 
-.battle-figure .battle-title {
-  font-weight: 700;
-  letter-spacing: 0.02em;
-}
-
+.battle-figure .battle-title { font-weight: 700; letter-spacing: 0.02em; }
 .battle-figure .battle-date {
   color: #6d6353;
   font-size: 0.9em;
   font-variant-numeric: tabular-nums;
 }
-
 .battle-figure .battle-place {
   margin-left: auto;
   color: #6d6353;
   font-size: 0.9em;
 }
 
-.battle-figure .battle-canvas {
-  background: #f7f1e2;
-}
+.battle-figure .battle-canvas { background: #f7f1e2; }
+.battle-figure .battle-canvas svg { display: block; width: 100%; height: auto; }
 
-.battle-figure .battle-canvas svg {
-  display: block;
-  width: 100%;
-  height: auto;
-}
+/* ===================== 2. 地形 / 水系 / 道路 ===================== */
 
-/* 地形与线要素 */
-.bf-svg .bf-ridge { fill: rgba(140, 114, 62, 0.18); }
+.bf-svg .bf-ridge  { fill: rgba(140, 114, 62, 0.18); }
 .bf-svg .bf-forest { fill: rgba(74, 102, 62, 0.16); }
 .bf-svg .bf-front {
   fill: none;
@@ -68,39 +69,70 @@
   stroke-linecap: round;
   stroke-opacity: 0.5;
 }
-.bf-svg .bf-lbl { fill: #6d6353; font-size: 22px; }
-.bf-svg .bf-lbl-strong { fill: #2a241b; font-size: 22px; letter-spacing: 0.03em; }
-.bf-svg .bf-point { fill: rgba(42,36,27,.25); stroke: #6d6353; stroke-width: 1.5; }
-.bf-svg .bf-grid line { stroke: rgba(42, 36, 27, 0.07); stroke-width: 1; }
 
-/* 部队方块 */
+/* 河流：蓝灰细线，与道路的虚线区分 */
+.bf-svg .bf-river {
+  fill: none;
+  stroke: #6ba3c4;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-opacity: 0.85;
+}
+
+/* 桥梁：河道上的小方点 */
+.bf-svg .bf-bridge { fill: #8a6d3b; }
+
+/* ===================== 3. 文字标签 ===================== */
+
+/* 字号（原来 22px 体系，整体缩约 23%） */
+.bf-svg .bf-lbl        { fill: #6d6353; font-size: 17px; }
+.bf-svg .bf-lbl-strong { fill: #2a241b; font-size: 18px; letter-spacing: 0.03em; font-weight: 600; }
+.bf-svg .bf-lbl-sm     { fill: #6d6353; font-size: 14px; opacity: 0.85; }
+.bf-svg .bf-lbl-river  { fill: #5b8fa8; font-size: 15px; font-style: italic; text-anchor: middle; }
+
+/* 方向类：让文字只朝点位一侧延伸，避免压住点位或部队框。
+   用 !important 覆盖 SVG 里内联的 text-anchor 属性（无论它是 presentation
+   attribute 还是 style 属性）。 */
+.bf-svg .bf-lbl-r,
+.bf-svg .bf-lbl-strong.bf-lbl-r,
+.bf-svg .bf-lbl-sm.bf-lbl-r     { text-anchor: start !important; }
+
+.bf-svg .bf-lbl-l,
+.bf-svg .bf-lbl-strong.bf-lbl-l,
+.bf-svg .bf-lbl-sm.bf-lbl-l     { text-anchor: end !important; }
+
+.bf-svg .bf-lbl-t,
+.bf-svg .bf-lbl-strong.bf-lbl-t,
+.bf-svg .bf-lbl-sm.bf-lbl-t     { text-anchor: middle !important; dominant-baseline: auto !important; }
+
+.bf-svg .bf-lbl-b,
+.bf-svg .bf-lbl-strong.bf-lbl-b,
+.bf-svg .bf-lbl-sm.bf-lbl-b     { text-anchor: middle !important; dominant-baseline: hanging !important; }
+
+/* ===================== 4. 部队方块 ===================== */
+
 .bf-svg .bf-unit rect { stroke-width: 1.4; }
-.bf-svg .bf-unit text { font-size: 24px; fill: #2a241b; }
-.bf-svg .bf-unit .bf-badge { font-size: 19px; fill: #6d6353; }
+.bf-svg .bf-unit text { font-size: 19px; fill: #2a241b; }
+.bf-svg .bf-unit .bf-badge { font-size: 15px; fill: #6d6353; }
+
 .bf-svg .bf-unit-a rect { fill: rgba(47, 95, 168, 0.12); stroke: #2f5fa8; }
 .bf-svg .bf-unit-a .bf-stripe { fill: #2f5fa8; }
 .bf-svg .bf-unit-b rect { fill: rgba(178, 58, 47, 0.12); stroke: #b23a2f; }
 .bf-svg .bf-unit-b .bf-stripe { fill: #b23a2f; }
 
-/* 箭头 */
-.bf-svg .bf-arrow-attack {
-  fill: none;
-  stroke: #b23a2f;
-  stroke-width: 2.4;
-  stroke-linecap: round;
-}
-.bf-svg .bf-arrow-a {
-  fill: none;
-  stroke: #2f5fa8;
-  stroke-width: 2.4;
-  stroke-linecap: round;
-}
+/* ===================== 5. 箭头 ===================== */
+
+.bf-svg .bf-arrow-attack,
+.bf-svg .bf-arrow-a,
 .bf-svg .bf-arrow-b {
   fill: none;
-  stroke: #b23a2f;
   stroke-width: 2.4;
   stroke-linecap: round;
 }
+.bf-svg .bf-arrow-attack { stroke: #b23a2f; }
+.bf-svg .bf-arrow-a      { stroke: #2f5fa8; }
+.bf-svg .bf-arrow-b      { stroke: #b23a2f; }
+
 .bf-svg .bf-arrow-retreat {
   fill: none;
   stroke: #7d7361;
@@ -109,12 +141,59 @@
   stroke-linecap: round;
   opacity: 0.85;
 }
+
 .bf-svg .bf-fill-a { fill: #2f5fa8; }
 .bf-svg .bf-fill-b { fill: #b23a2f; }
 .bf-svg .bf-fill-n { fill: #7d7361; }
-.bf-svg .bf-arrow-label { fill: #2a241b; font-size: 22px; }
 
-/* 图注 */
+.bf-svg .bf-arrow-label { fill: #2a241b; font-size: 17px; }
+
+/* ===================== 6. 多日战役：日期标签页 ===================== */
+
+.bf-phases { margin: 0.5rem 0; }
+
+.bf-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.55rem;
+  padding: 0;
+  list-style: none;
+}
+.bf-tabs label {
+  cursor: pointer;
+  padding: 0.18rem 0.65rem;
+  border: 1px solid rgba(42, 36, 27, 0.25);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: #6d6353;
+  background: rgba(255, 255, 255, 0.35);
+  opacity: 0.7;
+  transition: opacity 0.15s, border-color 0.15s, color 0.15s;
+}
+.bf-tabs label:hover { opacity: 1; color: #2a241b; }
+.bf-tabs .bf-tab-date { font-weight: 600; margin-right: 0.3em; }
+
+.bf-radio {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.bf-panes .bf-pane { display: none; }
+
+.bf-pane-note {
+  font-size: 0.78rem;
+  color: #6d6353;
+  margin-top: 0.35rem;
+  line-height: 1.5;
+}
+.bf-pane-note p { margin: 0; }
+
+/* ===================== 7. 图注 ===================== */
+
 .battle-figure .battle-foot {
   display: flex;
   flex-wrap: wrap;
@@ -160,24 +239,20 @@
   .battle-figure .battle-place { margin-left: 0; }
 }
 
-
-
 /* 含示意图的文章：桌面端放宽正文栏，让 SVG 有足够显示宽度 */
 @media (min-width: 1024px) {
   .article-content:has(.battle-figure) { width: 46rem !important; max-width: none !important; }
 }
-@media print {
-  .battle-figure { break-inside: avoid; }
-}
+@media print { .battle-figure { break-inside: avoid; } }
 
+/* ===================== 8. 表格内缩略版（inline） ===================== */
 
-/* 表格单元格里的缩略版：无文字、无图例，跟随单元格宽度 */
 .battle-inline {
   display: inline-block;
   width: 100%;
   max-width: 15rem;
   vertical-align: middle;
-  line-height: 0;
+  line-height: normal;
 }
 .battle-inline svg {
   display: block;
@@ -188,7 +263,6 @@
   background: #f7f1e2;
 }
 .battle-inline:not(.bf-labels) svg text { display: none; }
-/* 缩略版下方的文字（战役名 · 日期） */
 .battle-inline .bf-inline-cap {
   display: block;
   margin-top: 3px;
@@ -197,15 +271,18 @@
   color: #6d6353;
   text-align: center;
 }
-.battle-inline { line-height: normal; }
 /* 想在缩略图里也看标注时（labels="on"）：图略放大，字略缩，避免挤在一起 */
 .battle-inline.bf-labels { max-width: 22rem; }
-.battle-inline.bf-labels .bf-unit text { font-size: 21px; }
-.battle-inline.bf-labels .bf-unit .bf-badge { font-size: 15px; }
+.battle-inline.bf-labels .bf-unit text { font-size: 17px; }
+.battle-inline.bf-labels .bf-unit .bf-badge { font-size: 13px; }
 .battle-inline.bf-labels .bf-lbl,
 .battle-inline.bf-labels .bf-lbl-strong,
-.battle-inline.bf-labels .bf-arrow-label { font-size: 19px; }
-/* 双击放大 */
+.battle-inline.bf-labels .bf-arrow-label,
+.battle-inline.bf-labels .bf-lbl-sm,
+.battle-inline.bf-labels .bf-lbl-river { font-size: 16px; }
+
+/* ===================== 9. 双击放大浮层 ===================== */
+
 .bf-zoomable { cursor: zoom-in; }
 
 .bf-zoom-overlay {

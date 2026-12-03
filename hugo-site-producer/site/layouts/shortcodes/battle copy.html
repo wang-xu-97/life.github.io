@@ -1,0 +1,73 @@
+{{- /*
+  作战示意图短代码（纯 SVG，无 JS）
+  战役数据放在 data/battles.yaml，本短代码按 preset 取数据。
+
+  一、正文整幅
+  {{< battle preset="valmy" >}}
+
+  二、塞进 markdown 表格单元格的缩略版（无文字、无图例、宽度自适应）
+  | 1792-09-20 | {{< battle preset="valmy" layout="inline" >}} | 法军战略胜利 |
+
+  可选参数（不写就用 data/battles.yaml 里的值）：
+    title / date / place / verdict / note / legendA / legendB / layout
+
+  坐标一律用 0–100 的画布百分比：x/y 为左上角，w 为宽度，箭头 from/to 为点坐标。
+  新增战役：在 data/battles.yaml 里加一段，key 就是 preset 名。
+*/ -}}
+{{- $preset := .Get "preset" -}}
+{{- if not $preset -}}
+  {{- errorf "battle: 缺少 preset 参数（战役数据写在 data/battles.yaml，例如 preset=\"valmy\"）" -}}
+{{- end -}}
+{{- $d := index hugo.Data.battles $preset -}}
+{{- if not $d -}}
+  {{- errorf "battle: data/battles.yaml 里没有名为 %q 的战役" $preset -}}
+{{- end -}}
+{{- $uid := printf "bf%d" .Ordinal -}}
+{{- $layout := .Get "layout" | default "block" -}}
+{{- $title := .Get "title" | default $d.title -}}
+{{- $date := .Get "date" | default $d.date -}}
+{{- $place := .Get "place" | default $d.place -}}
+{{- $verdict := .Get "verdict" | default $d.verdict -}}
+{{- $note := .Get "note" | default $d.note -}}
+{{- $legendA := .Get "legendA" | default ($d.legendA | default "法军") -}}
+{{- $legendB := .Get "legendB" | default ($d.legendB | default "敌军") -}}
+{{- $labels := ne (.Get "labels") "off" -}}
+{{- $hasRetreat := false -}}
+{{- $hasAttack := false -}}
+{{- range $d.arrows -}}
+  {{- if eq .type "retreat" }}{{ $hasRetreat = true }}{{ else }}{{ $hasAttack = true }}{{ end -}}
+{{- end -}}
+{{- if eq $layout "inline" -}}
+<span class="battle-inline{{ if $labels }} bf-labels{{ end }}" title="{{ $title }}{{ with $date }} · {{ . }}{{ end }}">
+  {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" true "labels" $labels) -}}
+  {{- if ne (.Get "caption") "off" }}<span class="bf-inline-cap">{{ $title }}{{ with $date }} · {{ . }}{{ end }}</span>{{ end -}}
+</span>
+{{- else -}}
+<figure class="battle-figure">
+  <div class="battle-head">
+    {{ with $title }}<span class="battle-title">{{ . }}</span>{{ end }}
+    {{ with $date }}<span class="battle-date">{{ . }}</span>{{ end }}
+    {{ with $place }}<span class="battle-place">{{ . }}</span>{{ end }}
+  </div>
+  <div class="battle-canvas">
+    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false "labels" true) -}}
+  </div>
+  <div class="battle-foot">
+    <div class="battle-legend">
+      <span class="bf-key"><span class="bf-swatch bf-swatch-a"></span>{{ $legendA }}</span>
+      <span class="bf-key"><span class="bf-swatch bf-swatch-b"></span>{{ $legendB }}</span>
+      {{- if $hasAttack }}
+      <span class="bf-key"><span class="bf-linekey bf-linekey-attack"></span>进攻</span>
+      {{- end }}
+      {{- if $hasRetreat }}
+      <span class="bf-key"><span class="bf-linekey bf-linekey-retreat"></span>撤退</span>
+      {{- end }}
+    </div>
+    <span class="bf-zoomhint">双击放大</span>
+    {{- with $verdict }}<span class="battle-verdict">{{ . }}</span>{{ end }}
+  </div>
+  {{- with $note }}
+  <div class="battle-note">{{ . | markdownify }}</div>
+  {{- end }}
+</figure>
+{{- end -}}
