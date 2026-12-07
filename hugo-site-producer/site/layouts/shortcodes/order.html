@@ -68,12 +68,12 @@
 @media (max-width:520px){.ord-card .ord-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ord-card .mini{grid-template-columns:1fr}}
 </style>
 
-  {{- $A := math.Max 0 (math.Min 4 (index $vals "时间秩序")) -}}
-  {{- $B := math.Max 0 (math.Min 4 (index $vals "空间秩序")) -}}
-  {{- $C := math.Max 0 (math.Min 4 (index $vals "事务秩序")) -}}
-  {{- $D := math.Max 0 (math.Min 4 (index $vals "认知秩序")) -}}
-  {{- $P := math.Max 0 (math.Min 4 (index $vals "主观感知")) -}}
-  {{- $M := math.Max 0 (math.Min 4 (index $vals "维持成本")) -}}
+  {{- $A := math.Max 0 (math.Min 10 (index $vals "时间秩序")) -}}
+  {{- $B := math.Max 0 (math.Min 10 (index $vals "空间秩序")) -}}
+  {{- $C := math.Max 0 (math.Min 10 (index $vals "事务秩序")) -}}
+  {{- $D := math.Max 0 (math.Min 10 (index $vals "认知秩序")) -}}
+  {{- $P := math.Max 0 (math.Min 10 (index $vals "主观感知")) -}}
+  {{- $M := math.Max 0 (math.Min 10 (index $vals "维持成本")) -}}
   {{- $H := math.Max 0 (index $vals "熵增事件数") -}}
 
   {{- $cfg := .Site.Params.order | default dict -}}
@@ -83,17 +83,17 @@
   {{- $Hf := mul $H 1.0 -}}
 
   {{- $sum := add $A $B $C $D -}}
-  {{- $O := div $sum 16.0 -}}
-  {{- $eta := sub 1.0 (mul $kappa (div $M 4.0)) -}}
+  {{- $O := div $sum 40.0 -}}
+  {{- $eta := sub 1.0 (mul $kappa (div $M 10.0)) -}}
   {{- $eps := div $h0f (add $h0f $Hf) -}}
   {{- $oi := mul 100 (mul $O (mul $eta $eps)) -}}
-  {{- $prel := div $P 4.0 -}}
+  {{- $prel := div $P 10.0 -}}
   {{- $delta := mul 100 (sub $prel $O) -}}
   {{- $k := sub 1.0 (math.Abs (sub $prel $O)) -}}
   {{- $mean := div $sum 4.0 -}}
   {{- $var := div (add (math.Pow (sub $A $mean) 2) (math.Pow (sub $B $mean) 2) (math.Pow (sub $C $mean) 2) (math.Pow (sub $D $mean) 2)) 4.0 -}}
   {{- $sigma := math.Sqrt $var -}}
-  {{- $G := sub 1.0 (div $sigma 2.0) -}}
+  {{- $G := sub 1.0 (div $sigma 5.0) -}}
   {{- $S := mul $eta $eps -}}
 
   {{- $oiColor := "var(--ord-red)" -}}
@@ -184,7 +184,7 @@
   {{- $labels := "" -}}
   {{- range $i, $v := $vals6 -}}
     {{- $ang := mul (add -90.0 (mul (float $i) 60.0)) $rad -}}
-    {{- $rr := mul $R (div (float $v) 4.0) -}}
+    {{- $rr := mul $R (div (float $v) 10.0) -}}
     {{- $x := add $cx (mul $rr (math.Cos $ang)) -}}
     {{- $y := add $cy (mul $rr (math.Sin $ang)) -}}
     {{- $poly = printf "%s%.2f,%.2f " $poly $x $y -}}
@@ -202,7 +202,7 @@
       {{ $labels | safeHTML }}
     </svg>
   </div>
-  <div class="ord-legend">越靠外越接近「4 分」；熵增事件 H={{ $H }} 不占轴，只经 ε 影响 OI</div>
+  <div class="ord-legend">越靠外越接近「10 分」；熵增事件 H={{ $H }} 不占轴，只经 ε 影响 OI</div>
 
   <div class="ord-status">
     <span class="tag" style="color:{{ $oiColor }}">{{ $status }}</span>

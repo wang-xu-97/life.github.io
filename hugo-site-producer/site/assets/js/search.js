@@ -152,6 +152,14 @@ function hideSearch() {
 }
 
 function fetchJSON(path, callback) {
+  // no-cache：强制向服务器校验（命中 ETag 只回 304），避免 GitHub Pages 的 max-age=600 继续用旧索引
+  if (window.fetch) {
+    fetch(path, { cache: "no-cache" })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) { if (data && callback) callback(data); })
+      .catch(function () {});
+    return;
+  }
   var httpRequest = new XMLHttpRequest();
   httpRequest.onreadystatechange = function () {
     if (httpRequest.readyState === 4) {
