@@ -263,7 +263,7 @@ landrecies:
       units:
         - { side: A, x: 30, y: 68, w: 14, label: "沙皮伊部", sub: "3万 · 南北两路" }
         - { side: A, x: 76, y: 88, w: 14, label: "费郎第2师", sub: "4.5万" }
-        - { side: B, x: 44, y: 52, w: 14, label: "奥托部", sub: "约克卡托山脊" }
+        - { side: B, x: 44, y: 52, w: 14, label: "奥托部", sub: "卡托山脊" }
         - { side: B, x: 48, y: 46, w: 14, label: "奥托骑兵", sub: "19个英奥中队" }
         - { side: B, x: 60, y: 58, w: 16, label: "金斯基、贝勒加德", sub: "南面掩护阵地" }
       arrows:
