@@ -31,3 +31,10 @@ outputFormats:
     baseName: "index"
     isPlainText: false
     permalinkable: true
+
+# 搜索索引：首页额外输出 index.json（主题的 search.js 靠它建索引）
+outputs:
+  home: ["HTML", "RSS", "JSON"]
+
+# 主题自带的 en 语言没有内容也没有配置，会先渲染出一份「没有搜索脚本」的 JS 包并被缓存复用，先关掉它
+disableLanguages: ["en"]
