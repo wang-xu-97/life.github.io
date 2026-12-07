@@ -137,3 +137,17 @@ pre.chroma.wrap-lines .cl {
   text-overflow: ellipsis;
   max-width: 100%;
 }
+/* 修复：Blowfish v3 的 pre.chroma .line 是 display:flex，会把每行撑到内容宽度，
+   导致 wrap-lines 的 white-space 不起作用 —— 换行开启时把行容器改回 block 并允许折行 */
+pre.chroma.wrap-lines .line,
+pre.chroma.wrap-lines code {
+  display: block;
+  white-space: pre-wrap !important;
+  /* Blowfish v3 给 code 设了 min-width: max-content（为了横向滚动），
+     它会让容器永远不收缩，换行自然不生效 */
+  min-width: 0 !important;
+}
+pre.chroma.wrap-lines .cl {
+  white-space: pre-wrap !important;
+  overflow-wrap: anywhere;
+}
