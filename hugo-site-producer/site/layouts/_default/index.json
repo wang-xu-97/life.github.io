@@ -1,0 +1,23 @@
+{{- /* 搜索索引：只收录正文页面；排除 private 分区、首页/分区/标签等列表页 */ -}}
+{{- $index := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- if and (not .Params.excludeFromSearch) (ne .Section "private") (ne .Type "private") -}}
+    {{- $sectionTitle := "" -}}
+    {{- with .CurrentSection -}}
+      {{- $sectionTitle = .Title | emojify | safeJS -}}
+    {{- end -}}
+    {{- $entry := dict
+      "title" (.Title | emojify | safeJS)
+      "section" $sectionTitle
+      "summary" (.Summary | plainify | htmlUnescape | safeJS)
+      "content" (.Plain | safeJS)
+      "permalink" .RelPermalink
+      "externalUrl" .Params.externalUrl
+      "type" .Type -}}
+    {{- with .Date -}}
+      {{- $entry = merge $entry (dict "date" (. | time.Format (site.Language.Params.dateFormat | default ":date_long"))) -}}
+    {{- end -}}
+    {{- $index = $index | append $entry -}}
+  {{- end -}}
+{{- end -}}
+{{- $index | jsonify -}}

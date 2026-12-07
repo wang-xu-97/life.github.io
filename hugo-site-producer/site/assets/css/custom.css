@@ -125,3 +125,15 @@ pre.chroma.wrap-lines .cl {
   background-color: #a0a0a0;
   border-color: #a0a0a0;
 }
+
+/* 搜索结果：摘要只显示一行，超出省略 */
+#search-results { overflow-x: hidden; }
+#search-results .grow { min-width: 0; }
+#search-results li a { overflow: hidden; }
+.bf-search-summary {
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
