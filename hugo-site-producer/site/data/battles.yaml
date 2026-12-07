@@ -290,7 +290,227 @@ landrecies:
         - { side: B, x: 54, y: 44, w: 14, label: "奥兰治围城军", sub: "受降" }
       arrows: []
 
-
+mouscron_landrecies:
+  title: 穆斯克龙战役及朗德雷西围城战
+  date: "1794-04-17/30"
+  place: 法国北部 · 穆斯克龙—朗德雷西
+  legendA: 法军
+  legendB: 反法联军
+  verdict: 法军赢得穆斯克龙；联军攻占朗德雷西
+  note: 西北方向，苏哈姆、莫罗、米肖、麦克唐纳等部沿利斯河与科特赖克—穆斯克龙—梅嫩一线展开，击退克莱法特、布舍、奥因豪森等部；东南方向，奥兰治亲王荷奥联军围困朗德雷西，击溃沙皮伊解围部队，4月30日守军投降。
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[4,30],[18,28],[32,29],[46,27],[56,26],[64,24],[76,18],[92,8]] }
+    - { kind: text, class: bf-lbl-river, x: 28, y: 25, label: "利斯河 Lys" }
+    - { kind: polyline, class: bf-river, points: [[73,96],[75,88],[79,82],[84,76]] }
+    - { kind: text, class: bf-lbl-river, x: 76, y: 88, label: "瓦兹河" }
+    - { kind: polyline, class: bf-river, points: [[89,83],[80,80],[70,78],[62,76]] }
+    - { kind: text, class: bf-lbl-river, x: 74, y: 79, label: "桑布尔河" }
+    # ===== 地形 =====
+    - { kind: polygon, class: bf-forest, points: [[84,70],[98,70],[98,84],[88,86],[84,78]] }
+    - { kind: text, class: bf-lbl, x: 89, y: 75, label: "莫尔马森林" }
+    - { kind: polygon, class: bf-ridge, points: [[82,74],[90,74],[92,80],[84,82]] }
+    - { kind: text, class: bf-lbl, x: 84, y: 78, label: "卡托山脊" }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[6,10],[13,28],[51,41]] }
+    - { kind: polyline, class: bf-road, points: [[13,28],[55,27],[65,25]] }
+    - { kind: polyline, class: bf-road, points: [[51,41],[57,34],[61,32],[65,25]] }
+    - { kind: polyline, class: bf-road, points: [[73,42],[73,64],[68,66]] }
+    - { kind: polyline, class: bf-road, points: [[62,76],[73,75],[84,76],[93,79]] }
+    - { kind: polyline, class: bf-road, points: [[73,96],[75,88],[79,82]] }
+    - { kind: polyline, class: bf-road, points: [[89,83],[90,79]] }
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 6, y: 10, r: 1.2 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 8, y: 11, label: "敦刻尔克" }
+    - { kind: circle, class: bf-point, x: 30, y: 3, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 30, y: 6, label: "尼乌波特" }
+    - { kind: circle, class: bf-point, x: 40, y: 24, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 42, y: 25, label: "伊普尔" }
+    - { kind: circle, class: bf-point, x: 13, y: 28, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 15, y: 29, label: "卡塞尔" }
+    - { kind: circle, class: bf-point, x: 51, y: 41, r: 1.4 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 53, y: 42, label: "里尔" }
+    - { kind: circle, class: bf-point, x: 57, y: 34, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 55, y: 35, label: "图尔宽" }
+    - { kind: circle, class: bf-point, x: 61, y: 32, r: 1.2 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 61, y: 29.5, label: "穆斯克龙" }
+    - { kind: circle, class: bf-point, x: 65, y: 25, r: 1.2 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 67, y: 26, label: "科特赖克" }
+    - { kind: circle, class: bf-point, x: 55, y: 27, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 53, y: 28, label: "梅嫩" }
+    - { kind: circle, class: bf-point, x: 73, y: 42, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 75, y: 43, label: "图尔奈" }
+    - { kind: circle, class: bf-point, x: 73, y: 64, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 75, y: 65, label: "德南" }
+    - { kind: circle, class: bf-point, x: 68, y: 66, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 66, y: 67, label: "布尚" }
+    - { kind: circle, class: bf-point, x: 67, y: 32, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 68.5, y: 33, label: "多蒂尼" }
+    - { kind: circle, class: bf-point, x: 70, y: 30, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 71.5, y: 30.5, label: "埃斯皮埃尔" }
+    - { kind: circle, class: bf-point, x: 62, y: 76, r: 1.4 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 64, y: 77, label: "康布雷" }
+    - { kind: circle, class: bf-point, x: 89, y: 83, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 91, y: 84, label: "卡蒂永" }
+    - { kind: circle, class: bf-point, x: 90, y: 79, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 90, y: 81.5, label: "布瓦方丹" }
+    - { kind: circle, class: bf-point, x: 84, y: 74, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 84, y: 71.5, label: "哈佩加德" }
+    - { kind: circle, class: bf-point, x: 86, y: 72, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 86, y: 74.5, label: "埃托吉斯" }
+    - { kind: circle, class: bf-point, x: 87, y: 70, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 87, y: 67.5, label: "普勒欧布瓦" }
+    - { kind: circle, class: bf-point, x: 93, y: 79, r: 1.6 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 93, y: 76.5, label: "朗德雷西" }
+    - { kind: circle, class: bf-point, x: 73, y: 75, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 71, y: 76, label: "维莱昂科希" }
+    - { kind: circle, class: bf-point, x: 73, y: 96, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 71, y: 97, label: "吉斯" }
+    # ===== 图廓 =====
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
+    - { kind: polyline, class: bf-road, points: [[78,95],[88,95]] }
+  phases:
+    - date: "4月17日"
+      label: 朗德雷西：牵制康布雷
+      note: "荷兰野战军抵达康布雷要塞斜堤外围，牵制沙皮伊部；黑森-达姆施塔特旅向东突进，攻占桑布尔河畔卡蒂永。"
+      units:
+        - { side: A, x: 55, y: 78, w: 13, label: "沙皮伊部", sub: "康布雷守军" }
+        - { side: B, x: 48, y: 74, w: 14, label: "荷兰野战军", sub: "牵制康布雷" }
+        - { side: B, x: 74, y: 83, w: 15, label: "黑森-达姆施塔特旅", sub: "向东突进" }
+      arrows:
+        - { from: [50,75], to: [60,76], type: attack, label: "① 牵制", lx: 50, ly: 70 }
+        - { from: [76,83], to: [87,83], type: attack, label: "② 攻占卡蒂永", lx: 78, ly: 87 }
+    - date: "4月18日"
+      label: 朗德雷西：东进围城
+      note: "奥兰治亲王率荷奥联军离开康布雷东进朗德雷西；守军为鲁朗部约7,000人。"
+      units:
+        - { side: B, x: 70, y: 73, w: 16, label: "奥兰治亲王 荷奥联军", sub: "离开康布雷东进" }
+        - { side: A, x: 91, y: 80, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [70,75], to: [90,78], type: attack, label: "东进朗德雷西", lx: 76, ly: 72 }
+    - date: "4月20日"
+      label: 朗德雷西：夺取外围营地
+      note: "北翼古莫恩斯近卫旅、西翼黑森-达姆施塔特旅从布瓦方丹出发，穿越莫尔马森林攻克哈佩加德、埃托吉斯及普勒欧布瓦野战营地；奥兰治中路自布瓦方丹南侧突破哈佩加德前哨，推进至朗德雷西西南，夺取外围棱堡与半月堡，并在莫尔马森林扎营部署火炮。"
+      shapes:
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 88, y: 86, label: "联军炮兵阵地" }
+      units:
+        - { side: B, x: 80, y: 84, w: 15, label: "北翼 古莫恩斯近卫旅", sub: "自布瓦方丹出发" }
+        - { side: B, x: 76, y: 86, w: 16, label: "西翼 黑森-达姆施塔特旅", sub: "穿越莫尔马森林" }
+        - { side: B, x: 86, y: 84, w: 14, label: "奥兰治中路纵队", sub: "布瓦方丹南侧" }
+        - { side: A, x: 91, y: 80, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [82,84], to: [84,74], type: attack, label: "北翼", lx: 78, ly: 76 }
+        - { from: [78,85], to: [86,72], type: attack, label: "西翼", lx: 80, ly: 70 }
+        - { from: [88,84], to: [92,80], type: attack, label: "中路", lx: 90, ly: 87 }
+    - date: "4月22日"
+      label: 朗德雷西：沙皮伊解围
+      note: "沙皮伊部自康布雷出发，试图解围朗德雷西。"
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[80,80],[86,78],[90,78],[94,79]] }
+      units:
+        - { side: A, x: 64, y: 78, w: 13, label: "沙皮伊部", sub: "解围" }
+        - { side: B, x: 84, y: 82, w: 14, label: "奥兰治围城军", sub: "封锁朗德雷西" }
+        - { side: A, x: 91, y: 80, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [66,78], to: [82,80], type: attack, label: "① 自康布雷解围", lx: 68, ly: 74 }
+    - date: "4月23日"
+      label: 穆斯克龙：佯攻与克莱法特南下
+      note: "康布雷一支分遣队向东北德南、布尚佯攻黑森冯武尔姆部；克莱法特部8,000人自图尔奈南下驰援德南。"
+      units:
+        - { side: A, x: 62, y: 76, w: 13, label: "康布雷分遣队", sub: "向东北佯攻" }
+        - { side: B, x: 70, y: 65, w: 14, label: "黑森冯武尔姆部", sub: "德南、布尚" }
+        - { side: B, x: 75, y: 46, w: 13, label: "克莱法特部", sub: "8,000 · 图尔奈" }
+      arrows:
+        - { from: [62,76], to: [73,64], type: attack, label: "① 佯攻德南", lx: 64, ly: 68 }
+        - { from: [62,76], to: [68,66], type: attack, label: "② 佯攻布尚", lx: 58, ly: 70 }
+        - { from: [73,44], to: [73,62], type: attack, label: "③ 南下驰援", lx: 75, ly: 52 }
+    - date: "4月24日"
+      label: 穆斯克龙：三路出发 / 朗德雷西：维莱昂科希
+      note: "米肖师自敦刻尔克向尼乌波特和伊普尔推进；莫罗师自卡塞尔沿利斯河北岸东进；苏哈姆师自里尔沿利斯河南岸向东北科特赖克推进。同日，奥托英奥轻骑兵在维莱昂科希突袭沙皮伊部。"
+      units:
+        - { side: A, x: 8, y: 12, w: 12, label: "米肖师", sub: "12,000 · 敦刻尔克" }
+        - { side: A, x: 15, y: 31, w: 12, label: "莫罗师", sub: "21,000 · 卡塞尔" }
+        - { side: A, x: 49, y: 43, w: 12, label: "苏哈姆师", sub: "约31,000 · 里尔" }
+        - { side: B, x: 78, y: 74, w: 15, label: "奥托英奥轻骑兵", sub: "约400骑" }
+        - { side: A, x: 66, y: 78, w: 13, label: "沙皮伊部", sub: "溃散" }
+      arrows:
+        - { from: [8,10], to: [28,3], type: attack, label: "① 向尼乌波特", lx: 12, ly: 5 }
+        - { from: [8,12], to: [38,23], type: attack, label: "② 向伊普尔", lx: 20, ly: 17 }
+        - { from: [15,29], to: [52,27], type: attack, label: "③ 沿利斯河北岸", lx: 28, ly: 23 }
+        - { from: [51,41], to: [63,26], type: attack, label: "④ 沿南岸向科特赖克", lx: 50, ly: 32 }
+        - { from: [78,74], to: [68,78], type: attack, label: "⑤ 维莱昂科希突袭", lx: 70, ly: 71 }
+        - { from: [66,78], to: [62,76], type: retreat, label: "⑥ 溃退康布雷", lx: 60, ly: 81 }
+    - date: "4月26日"
+      label: 穆斯克龙：攻占科特赖克与高地 / 朗德雷西：沙皮伊惨败
+      note: "苏哈姆迅速攻占科特赖克，迫使布舍部1,500人撤退；麦克唐纳部15,000人攻占穆斯克龙高地后留贝尔坦旅4,000人驻守，主力撤回科特赖克与苏哈姆会合。朗德雷西方向，沙皮伊再集3万分南北两路趁晨雾进攻卡托山脊奥托部，因一字横队暴露北翼缺口，奥托以19个英奥骑兵中队迂回左翼后方，沙皮伊全线溃退康布雷并被俘；费郎第2师4.5万人自吉斯沿瓦兹河北上进攻金斯基、贝勒加德部，傍晚闻败撤退。溃兵撤回康布雷后，圣茹思特、勒巴通过革命法庭处决约150人。"
+      shapes:
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 54, y: 86, label: "断头台处决 ~150" }
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 70, label: "沙皮伊被俘" }
+      units:
+        - { side: A, x: 58, y: 28, w: 12, label: "苏哈姆师", sub: "攻占科特赖克" }
+        - { side: B, x: 65, y: 23, w: 10, label: "布舍部", sub: "1,500 · 撤退" }
+        - { side: A, x: 56, y: 34, w: 13, label: "麦克唐纳部", sub: "15,000" }
+        - { side: A, x: 61, y: 32, w: 12, label: "贝尔坦旅", sub: "4,000 · 驻守" }
+        - { side: A, x: 66, y: 78, w: 13, label: "沙皮伊部", sub: "3万 · 南北两路" }
+        - { side: B, x: 84, y: 76, w: 14, label: "奥托部", sub: "卡托山脊" }
+        - { side: B, x: 82, y: 80, w: 14, label: "奥托骑兵", sub: "19个英奥中队" }
+        - { side: B, x: 88, y: 84, w: 16, label: "金斯基、贝勒加德", sub: "南面掩护阵地" }
+        - { side: A, x: 73, y: 94, w: 13, label: "费郎第2师", sub: "4.5万 · 吉斯" }
+      arrows:
+        - { from: [58,28], to: [64,25], type: attack, label: "① 攻占科特赖克", lx: 56, ly: 24 }
+        - { from: [65,23], to: [70,22], type: retreat, label: "② 布舍撤退", lx: 66, ly: 19 }
+        - { from: [56,34], to: [61,32], type: attack, label: "③ 攻占高地", lx: 53, ly: 31 }
+        - { from: [66,78], to: [84,76], type: attack, label: "④ 南北两路", lx: 70, ly: 74 }
+        - { from: [82,80], to: [76,78], type: attack, label: "⑤ 骑兵迂回左翼", lx: 76, ly: 82 }
+        - { from: [66,78], to: [62,76], type: retreat, label: "⑥ 溃退康布雷", lx: 60, ly: 81 }
+        - { from: [73,94], to: [88,84], type: attack, label: "⑦ 沿瓦兹河北上", lx: 80, ly: 90 }
+        - { from: [88,84], to: [73,96], type: retreat, label: "⑧ 傍晚撤退", lx: 82, ly: 96 }
+    - date: "4月27日"
+      label: 穆斯克龙：莫罗围梅嫩
+      note: "莫罗部14,000人包围梅嫩，守军为哈默斯坦汉诺威部及朗贝斯克亲王法保王党流亡军，共2,400人。"
+      units:
+        - { side: A, x: 48, y: 30, w: 13, label: "莫罗部", sub: "14,000 · 包围" }
+        - { side: B, x: 55, y: 27, w: 14, label: "哈默斯坦、朗贝斯克", sub: "2,400 · 梅嫩" }
+      arrows:
+        - { from: [50,30], to: [55,27], type: attack, label: "① 包围梅嫩", lx: 48, ly: 24 }
+    - date: "4月28日"
+      label: 穆斯克龙：奥因豪森反击 / 朗德雷西：炮击
+      note: "奥因豪森汉诺威部从多蒂尼反击，夺回穆斯克龙，贝尔坦旅撤退图尔宽；傍晚克莱法特部从德南返回，驻守穆斯克龙。朗德雷西方向，联军火炮阵地完工，开始炮击。"
+      units:
+        - { side: B, x: 67, y: 32, w: 14, label: "奥因豪森汉诺威部", sub: "自多蒂尼反击" }
+        - { side: A, x: 61, y: 32, w: 12, label: "贝尔坦旅", sub: "撤退图尔宽" }
+        - { side: B, x: 73, y: 62, w: 13, label: "克莱法特部", sub: "自德南返回" }
+        - { side: B, x: 86, y: 86, w: 14, label: "联军炮兵阵地", sub: "莫尔马森林" }
+        - { side: A, x: 93, y: 79, w: 13, label: "鲁朗守军", sub: "被围" }
+      arrows:
+        - { from: [67,32], to: [61,32], type: attack, label: "① 夺回穆斯克龙", lx: 65, ly: 36 }
+        - { from: [61,32], to: [57,34], type: retreat, label: "② 贝尔坦撤退", lx: 57, ly: 30 }
+        - { from: [73,62], to: [61,32], type: attack, label: "③ 克莱法特返回", lx: 76, ly: 48 }
+        - { from: [88,84], to: [93,79], type: attack, label: "④ 炮击朗德雷西", lx: 86, ly: 80 }
+    - date: "4月29日"
+      label: 穆斯克龙：苏哈姆强攻
+      note: "苏哈姆部以正面、东翼两路纵队强攻穆斯克龙，击溃奥军防线；克莱法特部溃退多蒂尼，随后撤往埃斯皮埃尔。"
+      units:
+        - { side: A, x: 58, y: 30, w: 12, label: "苏哈姆 正面纵队", sub: "强攻" }
+        - { side: A, x: 65, y: 30, w: 12, label: "苏哈姆 东翼纵队", sub: "强攻" }
+        - { side: B, x: 61, y: 32, w: 12, label: "克莱法特部", sub: "奥军防线" }
+      arrows:
+        - { from: [58,30], to: [61,32], type: attack, label: "① 正面", lx: 55, ly: 27 }
+        - { from: [65,30], to: [61,32], type: attack, label: "② 东翼", lx: 66, ly: 27 }
+        - { from: [61,32], to: [67,32], type: retreat, label: "③ 溃退多蒂尼", lx: 62, ly: 36 }
+        - { from: [67,32], to: [70,30], type: retreat, label: "④ 撤往埃斯皮埃尔", lx: 70, ly: 35 }
+    - date: "4月30日"
+      label: 梅嫩突围 / 朗德雷西投降
+      note: "夜，梅嫩守军哈默斯坦、朗贝斯克部突围逃脱，北撤至布鲁日和根特防线。朗德雷西守军鲁朗部投降。"
+      shapes:
+        - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 86, y: 76, label: "4月30日 朗德雷西投降" }
+      units:
+        - { side: B, x: 55, y: 27, w: 14, label: "梅嫩守军", sub: "哈默斯坦、朗贝斯克" }
+        - { side: A, x: 93, y: 79, w: 13, label: "鲁朗守军", sub: "投降" }
+        - { side: B, x: 86, y: 82, w: 14, label: "奥兰治围城军", sub: "受降" }
+      arrows:
+        - { from: [55,27], to: [55,8], type: retreat, label: "北撤布鲁日/根特防线", lx: 57, ly: 14 }
 
 
 
