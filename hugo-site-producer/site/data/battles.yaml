@@ -153,3 +153,151 @@ tourcoing:
         - { from: [38,52], to: [56,48], type: attack, label: "②", lx: 42, ly: 44 }
         - { from: [64,38], to: [84,22], type: retreat, label: "③ 联军中央退却", lx: 70, ly: 28 }
         - { from: [80,62], to: [90,50], type: retreat, label: "④", lx: 84, ly: 66 }
+
+
+landrecies:
+  title: 朗德雷西围城战
+  date: "1794-05-17/30"
+  place: 法国 · 北部省朗德雷西
+  legendA: 法军
+  legendB: 反法联军
+  verdict: 联军攻占朗德雷西，沙皮伊解围失败
+  note: 科堡以围城为饵牵制法军解围部队；奥兰治亲王荷奥联军自康布雷东进，穿越莫尔马森林夺取外围营地并封锁朗德雷西。沙皮伊两次解围均失败，5月30日守军投降。
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[30,98],[34,88],[38,80],[44,70],[50,58],[58,46],[64,34],[68,22]] }
+    - { kind: text, class: bf-lbl-river, x: 47, y: 62, label: "桑布尔河" }
+    - { kind: polyline, class: bf-river, points: [[82,98],[78,86],[74,74],[70,64],[66,56]] }
+    - { kind: text, class: bf-lbl-river, x: 74, y: 80, label: "瓦兹河" }
+    # ===== 地形 =====
+    - { kind: polygon, class: bf-forest, points: [[34,40],[48,34],[56,42],[54,56],[42,60],[34,52]] }
+    - { kind: text, class: bf-lbl, x: 39, y: 48, label: "莫尔马森林" }
+    - { kind: polygon, class: bf-ridge, points: [[38,48],[52,46],[56,54],[42,58]] }
+    - { kind: text, class: bf-lbl, x: 44, y: 52, label: "卡托山脊" }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[18,82],[26,74],[32,66],[40,58],[48,50],[58,40],[66,32]] }
+    - { kind: polyline, class: bf-road, points: [[48,62],[54,54],[60,46],[66,32]] }
+    - { kind: polyline, class: bf-road, points: [[78,92],[72,78],[66,64],[60,56]] }
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 18, y: 82, r: 1.6 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 20, y: 83, label: "康布雷" }
+    - { kind: circle, class: bf-point, x: 38, y: 84, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 40, y: 85, label: "卡蒂永" }
+    - { kind: circle, class: bf-point, x: 48, y: 62, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 50, y: 63, label: "布瓦方丹" }
+    - { kind: circle, class: bf-point, x: 56, y: 52, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 56, y: 49.5, label: "哈佩加德" }
+    - { kind: circle, class: bf-point, x: 60, y: 46, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 60, y: 43.5, label: "埃托吉斯" }
+    - { kind: circle, class: bf-point, x: 62, y: 40, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 62, y: 37.5, label: "普勒欧布瓦" }
+    - { kind: circle, class: bf-point, x: 66, y: 32, r: 1.8 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 66, y: 29.5, label: "朗德雷西" }
+    - { kind: circle, class: bf-point, x: 32, y: 66, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 30, y: 67, label: "维莱昂科希" }
+    - { kind: circle, class: bf-point, x: 78, y: 92, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 76, y: 93, label: "吉斯" }
+    # ===== 图廓 =====
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 5, label: "N ↑" }
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 80, y: 96, label: "0    5 km" }
+    - { kind: polyline, class: bf-road, points: [[80,94],[88,94]] }
+  phases:
+    - date: "5月17日"
+      label: 牵制康布雷
+      note: 荷兰野战军抵达康布雷要塞斜堤外围，牵制沙皮伊部；黑森-达姆施塔特旅向东突进，攻占桑布尔河畔卡蒂永。
+      units:
+        - { side: A, x: 18, y: 86, w: 13, label: "沙皮伊部", sub: "康布雷守军" }
+        - { side: B, x: 8, y: 74, w: 14, label: "荷兰野战军", sub: "牵制康布雷" }
+        - { side: B, x: 26, y: 78, w: 15, label: "黑森-达姆施塔特旅", sub: "向东突进" }
+      arrows:
+        - { from: [10,76], to: [16,80], type: attack, label: "① 牵制", lx: 8, ly: 70 }
+        - { from: [28,80], to: [36,84], type: attack, label: "② 攻占卡蒂永", lx: 28, ly: 88 }
+    - date: "5月18日"
+      label: 东进朗德雷西
+      note: 奥兰治亲王率荷奥联军离开康布雷东进朗德雷西；守军为鲁朗部约7,000人。
+      units:
+        - { side: B, x: 30, y: 70, w: 16, label: "奥兰治亲王 荷奥联军", sub: "离开康布雷东进" }
+        - { side: A, x: 64, y: 34, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [24,78], to: [60,38], type: attack, label: "东进朗德雷西", lx: 40, ly: 54 }
+    - date: "5月20日"
+      label: 夺取外围营地
+      note: 北翼古莫恩斯近卫旅、西翼黑森-达姆施塔特旅从布瓦方丹出发，穿越莫尔马森林攻克哈佩加德、埃托吉斯及普勒欧布瓦野战营地；奥兰治中路自布瓦方丹南侧突破哈佩加德前哨，推进至朗德雷西西南，夺取外围棱堡与半月堡，并在莫尔马森林扎营部署火炮。
+      shapes:
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 36, y: 44, label: "联军炮兵阵地" }
+      units:
+        - { side: B, x: 44, y: 58, w: 15, label: "北翼 古莫恩斯近卫旅", sub: "自布瓦方丹出发" }
+        - { side: B, x: 36, y: 62, w: 16, label: "西翼 黑森-达姆施塔特旅", sub: "穿越莫尔马森林" }
+        - { side: B, x: 48, y: 66, w: 14, label: "奥兰治中路纵队", sub: "布瓦方丹南侧" }
+        - { side: A, x: 64, y: 34, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [46,58], to: [56,50], type: attack, label: "北翼", lx: 50, ly: 54 }
+        - { from: [40,60], to: [60,44], type: attack, label: "西翼", lx: 46, ly: 44 }
+        - { from: [50,64], to: [62,40], type: attack, label: "中路", lx: 56, ly: 58 }
+    - date: "5月22日"
+      label: 沙皮伊解围
+      note: 沙皮伊部自康布雷出发，试图解围朗德雷西。
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[56,40],[60,36],[66,28],[72,32]] }
+      units:
+        - { side: A, x: 20, y: 80, w: 13, label: "沙皮伊部", sub: "解围" }
+        - { side: B, x: 54, y: 44, w: 14, label: "奥兰治围城军", sub: "封锁朗德雷西" }
+        - { side: A, x: 64, y: 34, w: 13, label: "鲁朗守军", sub: "7,000" }
+      arrows:
+        - { from: [22,78], to: [44,58], type: attack, label: "① 自康布雷解围", lx: 26, ly: 66 }
+    - date: "5月24日"
+      label: 维莱昂科希突袭
+      note: 奥托英奥轻骑兵先遣队约400骑在维莱昂科希突袭沙皮伊部，沙皮伊部溃散，被迫撤退。
+      units:
+        - { side: B, x: 44, y: 50, w: 15, label: "奥托英奥轻骑兵", sub: "约400骑" }
+        - { side: A, x: 32, y: 64, w: 13, label: "沙皮伊部", sub: "溃散" }
+      arrows:
+        - { from: [44,52], to: [34,64], type: attack, label: "① 维莱昂科希突袭", lx: 36, ly: 52 }
+        - { from: [32,64], to: [20,80], type: retreat, label: "② 溃退康布雷", lx: 18, ly: 70 }
+    - date: "5月26日"
+      label: 沙皮伊惨败 / 费郎撤退
+      note: 沙皮伊再集3万，分南北两路趁晨雾进攻约克公爵卡托西侧山脊防线奥托部；浓雾消散后北翼缺口暴露，奥托以全部19个英奥骑兵中队迂回左翼后方，沙皮伊全线溃退康布雷并被俘。同时费郎第2师4.5万人自吉斯沿瓦兹河北上，进攻金斯基、贝勒加德部南面掩护阵地；傍晚沙皮伊惨败消息抵达，费郎部全线撤退。溃兵撤回康布雷后，圣茹思特、勒巴通过革命法庭处决失职军官与散布恐慌者约150人。
+      shapes:
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 8, y: 90, label: "断头台处决 ~150" }
+        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 24, y: 64, label: "沙皮伊被俘" }
+      units:
+        - { side: A, x: 30, y: 68, w: 14, label: "沙皮伊部", sub: "3万 · 南北两路" }
+        - { side: A, x: 76, y: 88, w: 14, label: "费郎第2师", sub: "4.5万" }
+        - { side: B, x: 44, y: 52, w: 14, label: "奥托部", sub: "约克卡托山脊" }
+        - { side: B, x: 48, y: 46, w: 14, label: "奥托骑兵", sub: "19个英奥中队" }
+        - { side: B, x: 60, y: 58, w: 16, label: "金斯基、贝勒加德", sub: "南面掩护阵地" }
+      arrows:
+        - { from: [30,66], to: [42,54], type: attack, label: "① 南北两路", lx: 32, ly: 58 }
+        - { from: [48,48], to: [30,60], type: attack, label: "② 骑兵迂回左翼", lx: 34, ly: 46 }
+        - { from: [30,68], to: [18,82], type: retreat, label: "③ 溃退康布雷", lx: 20, ly: 74 }
+        - { from: [76,86], to: [64,62], type: attack, label: "④ 沿瓦兹河北上", lx: 74, ly: 72 }
+        - { from: [64,62], to: [76,90], type: retreat, label: "⑤ 傍晚撤退", lx: 66, ly: 82 }
+    - date: "5月28-30日"
+      label: 炮击朗德雷西
+      note: 联军火炮阵地完工，开始轰炸朗德雷西。
+      units:
+        - { side: A, x: 64, y: 34, w: 13, label: "鲁朗守军", sub: "被围" }
+        - { side: B, x: 46, y: 44, w: 15, label: "联军炮兵阵地", sub: "莫尔马森林" }
+      arrows:
+        - { from: [48,44], to: [62,34], type: attack, label: "炮击", lx: 50, ly: 38 }
+    - date: "5月30日"
+      label: 朗德雷西投降
+      note: 朗德雷西守军鲁朗部投降。
+      shapes:
+        - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 50, y: 26, label: "5月30日 朗德雷西投降" }
+      units:
+        - { side: A, x: 64, y: 34, w: 13, label: "鲁朗守军", sub: "投降" }
+        - { side: B, x: 54, y: 44, w: 14, label: "奥兰治围城军", sub: "受降" }
+      arrows: []
+
+
+
+
+
+
+
+
+
+
+
+
