@@ -513,7 +513,174 @@ mouscron_landrecies:
         - { from: [55,27], to: [55,8], type: retreat, label: "北撤布鲁日/根特防线", lx: 57, ly: 14 }
 
 
-
+willems_courtrai_tourcoing:
+  title: 威廉斯、科特赖克及图尔宽战役
+  date: "1794-05-01/18"
+  place: 法国北部—比利时西部 · 威廉斯—科特赖克—图尔宽
+  legendA: 法军
+  legendB: 反法联军
+  verdict: 法军赢得威廉斯、科特赖克与图尔宽
+  note: 约克公爵部先自卡托平原转向图尔奈并接管该城，克莱法特部推进至科特赖克北面。5月10日法军多路向图尔奈—科特赖克方向推进，在威廉斯、巴希、拉曼、多蒂尼、厄勒等地与联军激战；5月11日苏哈姆、旺达姆、麦克唐纳等部反攻克莱法特，迫其北撤蒂尔特。5月17—18日图尔宽方向，奥托进攻穆斯克龙被击退，约克攻占图尔宽，苏哈姆集中北方军反击，击退奥托、克莱法特并合围约克纵队，联军溃退图尔奈，法军收复图尔宽。
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[2,72],[14,66],[28,58],[40,50],[50,42],[58,34],[64,26],[70,18],[78,12],[88,8]] }
+    - { kind: text, class: bf-lbl-river, x: 24, y: 56, label: "利斯河 Lys" }
+    - { kind: polyline, class: bf-river, points: [[14,80],[20,76],[26,72],[32,68],[38,62]] }
+    - { kind: text, class: bf-lbl-river, x: 24, y: 74, label: "马克河 Marque" }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[10,84],[24,68],[34,58],[46,56],[54,46],[62,34],[70,24]] }
+    - { kind: polyline, class: bf-road, points: [[90,42],[82,34],[74,28],[70,24]] }
+    - { kind: polyline, class: bf-road, points: [[62,16],[58,10],[54,8]] }
+    - { kind: polyline, class: bf-road, points: [[70,80],[80,60],[88,44]] }
+    - { kind: polyline, class: bf-road, points: [[60,94],[36,90],[18,86],[12,82]] }
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 12, y: 82, r: 1.4 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 14, y: 83, label: "里尔" }
+    - { kind: circle, class: bf-point, x: 18, y: 86, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 18, y: 88.5, label: "梅郎图瓦" }
+    - { kind: circle, class: bf-point, x: 24, y: 84, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 86.5, label: "巴希" }
+    - { kind: circle, class: bf-point, x: 30, y: 82, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 83, label: "锡苏万" }
+    - { kind: circle, class: bf-point, x: 26, y: 76, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 24, y: 77, label: "特雷桑" }
+    - { kind: circle, class: bf-point, x: 24, y: 74, r: 0.8 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 76.5, label: "格吕松" }
+    - { kind: circle, class: bf-point, x: 30, y: 72, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 73, label: "康凡昂配韦勒" }
+    - { kind: circle, class: bf-point, x: 24, y: 66, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 22, y: 67, label: "拉努瓦" }
+    - { kind: circle, class: bf-point, x: 46, y: 56, r: 1.6 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 53.5, label: "图尔宽" }
+    - { kind: circle, class: bf-point, x: 54, y: 52, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 53, label: "莱尔" }
+    - { kind: circle, class: bf-point, x: 50, y: 48, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-b", x: 50, y: 50.5, label: "内尚" }
+    - { kind: circle, class: bf-point, x: 58, y: 34, r: 1.3 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 31.5, label: "穆斯克龙" }
+    - { kind: circle, class: bf-point, x: 68, y: 32, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 70, y: 33, label: "多蒂尼" }
+    - { kind: circle, class: bf-point, x: 72, y: 24, r: 1.4 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 25, label: "科特赖克" }
+    - { kind: circle, class: bf-point, x: 72, y: 20, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 72, y: 17.5, label: "厄勒/北关" }
+    - { kind: circle, class: bf-point, x: 66, y: 28, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 64, y: 29, label: "阿尔贝克" }
+    - { kind: circle, class: bf-point, x: 62, y: 16, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 64, y: 17, label: "梅嫩" }
+    - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-t", x: 82, y: 31.5, label: "威廉斯" }
+    - { kind: circle, class: bf-point, x: 88, y: 40, r: 0.9 }
+    - { kind: text, class: "bf-lbl bf-lbl-l", x: 86, y: 41, label: "拉曼" }
+    - { kind: circle, class: bf-point, x: 90, y: 42, r: 1.4 }
+    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 92, y: 43, label: "图尔奈" }
+    - { kind: circle, class: bf-point, x: 54, y: 8, r: 1.1 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 9, label: "蒂尔特" }
+    - { kind: circle, class: bf-point, x: 66, y: 6, r: 1.0 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 68, y: 7, label: "英格尔蒙斯特" }
+    - { kind: circle, class: bf-point, x: 70, y: 80, r: 1.2 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 72, y: 81, label: "卡托平原" }
+    - { kind: circle, class: bf-point, x: 60, y: 94, r: 1.3 }
+    - { kind: text, class: "bf-lbl bf-lbl-r", x: 62, y: 95, label: "康布雷" }
+    # ===== 图廓 =====
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
+    - { kind: polyline, class: bf-road, points: [[78,95],[88,95]] }
+  phases:
+    - date: "5月1日"
+      label: 约克转向图尔奈
+      note: "约克公爵部18,000人从卡托平原转向图尔奈。"
+      units:
+        - { side: B, x: 66, y: 78, w: 16, label: "约克公爵部", sub: "18,000 · 卡托平原" }
+      arrows:
+        - { from: [72,78], to: [88,44], type: attack, label: "① 转向图尔奈", lx: 78, ly: 60 }
+    - date: "5月5日"
+      label: 接管图尔奈 / 克莱法特北上
+      note: "约克部接管图尔奈；克莱法特部增兵至19,000人，推进至科特赖克北面。"
+      units:
+        - { side: B, x: 86, y: 44, w: 14, label: "约克部", sub: "接管图尔奈" }
+        - { side: B, x: 74, y: 12, w: 16, label: "克莱法特部", sub: "19,000 · 科特赖克北面" }
+        - { side: A, x: 70, y: 24, w: 12, label: "科特赖克法军", sub: "守军" }
+      arrows:
+        - { from: [88,44], to: [90,42], type: attack, label: "① 接管", lx: 86, ly: 40 }
+        - { from: [92,20], to: [74,16], type: attack, label: "② 推进科特赖克北面", lx: 82, ly: 14 }
+    - date: "5月8日"
+      label: 博诺推进梅郎图瓦
+      note: "康布雷博诺师20,000人推进至里尔东南梅郎图瓦。"
+      units:
+        - { side: A, x: 16, y: 88, w: 16, label: "博诺师", sub: "20,000 · 梅郎图瓦" }
+        - { side: B, x: 86, y: 44, w: 14, label: "约克部", sub: "图尔奈" }
+      arrows:
+        - { from: [62,92], to: [20,86], type: attack, label: "① 自康布雷推进", lx: 40, ly: 90 }
+    - date: "5月10日"
+      label: 威廉斯战役
+      note: "奥斯坦旅6,000人向东南锡苏万途中，在巴希被冯·采尔廷部考尼茨第20步兵团阻击。博诺师渡过马克河占领格吕松和康凡昂配韦勒；约克部威廉·哈考特16个骑兵中队潜入拉曼低地绕击博诺右翼，被法军以空心方阵倚靠农田垄沟击退多次冲锋，博诺师撤退北面威廉斯村。孔佩尔旅推进至拉努瓦；蒂埃里旅推向莱尔、内尚；苏哈姆师分遣队自穆斯克龙进攻多蒂尼，被布舍部击退回穆斯克龙；克莱法特于科特赖克北郊厄勒击退旺达姆旅，进入科特赖克北关扎营。"
+      units:
+        - { side: A, x: 18, y: 76, w: 14, label: "奥斯坦旅", sub: "6,000 · 向锡苏万" }
+        - { side: B, x: 22, y: 82, w: 16, label: "冯·采尔廷部", sub: "考尼茨第20步兵团 · 巴希" }
+        - { side: A, x: 26, y: 70, w: 15, label: "博诺师", sub: "渡马克河 · 格吕松/康凡昂" }
+        - { side: B, x: 86, y: 38, w: 16, label: "哈考特骑兵", sub: "16个骑兵中队 · 拉曼低地" }
+        - { side: A, x: 22, y: 64, w: 14, label: "孔佩尔旅", sub: "里尔东侧营地 · 拉努瓦" }
+        - { side: A, x: 46, y: 54, w: 14, label: "蒂埃里旅", sub: "图尔宽 · 莱尔/内尚" }
+        - { side: A, x: 58, y: 34, w: 14, label: "苏哈姆分遣队", sub: "自穆斯克龙" }
+        - { side: B, x: 68, y: 32, w: 12, label: "布舍部", sub: "多蒂尼" }
+        - { side: A, x: 70, y: 26, w: 13, label: "旺达姆旅", sub: "科特赖克北郊" }
+        - { side: B, x: 74, y: 14, w: 14, label: "克莱法特部", sub: "厄勒/科特赖克北关" }
+      arrows:
+        - { from: [20,78], to: [28,82], type: attack, label: "① 向锡苏万被阻", lx: 22, ly: 88 }
+        - { from: [26,72], to: [30,72], type: attack, label: "② 占格吕松/康凡昂", lx: 30, ly: 69 }
+        - { from: [86,40], to: [34,72], type: attack, label: "③ 哈考特绕击右翼", lx: 58, ly: 58 }
+        - { from: [30,72], to: [80,34], type: retreat, label: "④ 博诺退威廉斯", lx: 54, ly: 66 }
+        - { from: [24,64], to: [24,66], type: attack, label: "⑤ 孔佩尔至拉努瓦", lx: 16, ly: 60 }
+        - { from: [48,54], to: [54,52], type: attack, label: "⑥ 蒂埃里至莱尔/内尚", lx: 50, ly: 58 }
+        - { from: [58,34], to: [66,32], type: attack, label: "⑦ 攻多蒂尼", lx: 60, ly: 30 }
+        - { from: [66,32], to: [58,34], type: retreat, label: "⑧ 被击退回穆斯克龙", lx: 60, ly: 37 }
+        - { from: [74,18], to: [70,26], type: attack, label: "⑨ 克莱法特击退旺达姆", lx: 76, ly: 24 }
+    - date: "5月11日"
+      label: 科特赖克战役
+      note: "阿尔贝克苏哈姆丹德尔斯旅、温特旅北上会合科特赖克旺达姆旅反攻克莱法特；麦克唐纳旅、马尔布朗克旅从梅嫩向东北绕击克莱法特右后；克莱法特连夜北撤蒂尔特。"
+      units:
+        - { side: A, x: 64, y: 30, w: 16, label: "丹德尔斯旅、温特旅", sub: "阿尔贝克 · 北上会合" }
+        - { side: A, x: 70, y: 26, w: 13, label: "旺达姆旅", sub: "科特赖克" }
+        - { side: A, x: 60, y: 18, w: 16, label: "麦克唐纳旅、马尔布朗克旅", sub: "梅嫩 · 向东北绕击" }
+        - { side: B, x: 74, y: 14, w: 14, label: "克莱法特部", sub: "科特赖克北" }
+      arrows:
+        - { from: [66,30], to: [72,22], type: attack, label: "① 北上会合反攻", lx: 62, ly: 24 }
+        - { from: [62,18], to: [78,16], type: attack, label: "② 绕击右后", lx: 70, ly: 20 }
+        - { from: [74,14], to: [54,8], type: retreat, label: "③ 连夜北撤蒂尔特", lx: 62, ly: 10 }
+    - date: "5月12日"
+      label: 旺达姆追击
+      note: "旺达姆部9,000人追击至英格尔蒙斯特，被联军断后部队阻击。"
+      units:
+        - { side: A, x: 58, y: 10, w: 14, label: "旺达姆部", sub: "9,000 · 追击" }
+        - { side: B, x: 66, y: 6, w: 14, label: "联军断后部队", sub: "英格尔蒙斯特" }
+      arrows:
+        - { from: [60,12], to: [66,8], type: attack, label: "① 追击", lx: 60, ly: 6 }
+        - { from: [68,8], to: [62,12], type: attack, label: "② 断后阻击", lx: 70, ly: 12 }
+    - date: "5月17日"
+      label: 图尔宽：奥托攻穆斯克龙 / 约克攻图尔宽
+      note: "奥托奥军纵队约10,000人进攻穆斯克龙，被法军击退；约克公爵英奥汉诺威纵队约20,000人攻占图尔宽。"
+      units:
+        - { side: B, x: 64, y: 30, w: 14, label: "奥托纵队", sub: "约10,000 · 攻穆斯克龙" }
+        - { side: A, x: 56, y: 34, w: 13, label: "法军守军", sub: "穆斯克龙" }
+        - { side: B, x: 52, y: 46, w: 16, label: "约克公爵纵队", sub: "约20,000 · 攻图尔宽" }
+        - { side: A, x: 44, y: 56, w: 13, label: "图尔宽法军", sub: "守军" }
+      arrows:
+        - { from: [64,32], to: [58,34], type: attack, label: "① 攻穆斯克龙", lx: 62, ly: 28 }
+        - { from: [58,34], to: [64,30], type: retreat, label: "② 被击退", lx: 62, ly: 37 }
+        - { from: [54,48], to: [46,56], type: attack, label: "③ 攻占图尔宽", lx: 52, ly: 50 }
+    - date: "5月18日"
+      label: 图尔宽：法军反击
+      note: "苏哈姆集中北方军约40,000人，包括莫罗、麦克唐纳、苏尔特、克莱贝尔等师，反击击退奥托、克莱法特，再合围穆斯克龙与图尔宽之间的约克公爵纵队；联军溃退图尔奈，法军收复图尔宽。"
+      units:
+        - { side: A, x: 44, y: 60, w: 18, label: "苏哈姆 北方军", sub: "约40,000 · 莫罗/麦克唐纳/苏尔特/克莱贝尔" }
+        - { side: B, x: 66, y: 36, w: 16, label: "奥托、克莱法特", sub: "被击退" }
+        - { side: B, x: 58, y: 42, w: 16, label: "约克公爵纵队", sub: "穆斯克龙—图尔宽之间" }
+      arrows:
+        - { from: [48,58], to: [64,38], type: attack, label: "① 反击奥托/克莱法特", lx: 50, ly: 48 }
+        - { from: [52,56], to: [58,44], type: attack, label: "② 合围约克纵队", lx: 50, ly: 52 }
+        - { from: [64,42], to: [88,42], type: retreat, label: "③ 联军溃退图尔奈", lx: 70, ly: 46 }
+        - { from: [50,58], to: [46,56], type: attack, label: "④ 收复图尔宽", lx: 42, ly: 62 }
 
 
 
