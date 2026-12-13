@@ -1,14 +1,28 @@
-{{- /* 渲染示意图的 SVG 本体；被 battle.html 调用（block / inline 两种模式共用） */ -}}
+{{- /* 渲染示意图的 SVG 本体；被 battle.html 调用（block / inline 两种模式共用）
+
+   信息分层（block 模式）：
+   - 底图层：地形 polygon / polyline / road / front，常显，不带文字
+   - 主体层：部队方块、箭头、地名锚点，常显
+   - 标注层：部队名/指挥官、箭头注记、level=2 的地名 —— 默认隐藏，
+             悬停显形；点击锚点固定（可多个），再点取消，Esc 全部取消
+
+   tags 参数（由 battle.html 传入）：
+   - hover  : 默认，悬停 + 点击固定
+   - always : 全部常显（旧行为）
+   - off    : 不生成标注（只留方块和箭头）
+*/ -}}
 {{- $d := .d -}}
 {{- $uid := .uid -}}
 {{- $mini := .mini -}}
 {{- $labels := .labels | default false -}}
+{{- $tags := .tags | default "hover" -}}
+{{- $useTags := and (not $mini) (ne $tags "off") -}}
 {{- $showText := or (not $mini) $labels -}}
 {{- $W := 1000.0 -}}
 {{- $H := 560.0 -}}
 {{- $kw := div $W 100.0 -}}
 {{- $kh := div $H 100.0 -}}
-<svg class="bf-svg{{ if $mini }} bf-inline-svg{{ end }}" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $d.title }}">
+<svg class="bf-svg{{ if $mini }} bf-inline-svg{{ end }}{{ if eq $tags "always" }} bf-tags-always{{ end }}{{ if $useTags }} bf-tags-ready{{ end }}" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $d.title }}">
   <defs>
     <marker id="{{ $uid }}-tip-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" class="bf-fill-a"/>
@@ -35,6 +49,8 @@
   {{- with $d.shapes }}
     {{- range . }}
       {{- if and (eq .kind "text") (not $showText) }}{{ continue }}{{ end }}
+      {{- $x := mul (float (.x | default 0)) $kw }}
+      {{- $y := mul (float (.y | default 0)) $kh }}
       {{- $pts := slice }}
       {{- range .points }}
         {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
@@ -44,9 +60,19 @@
       {{- else if eq .kind "polyline" }}
   <path class="{{ .class | default "bf-front" }}" d="M{{ delimit $pts " L" }}"/>
       {{- else if eq .kind "circle" }}
-  <circle class="{{ .class | default "bf-point" }}" cx="{{ mul (float (.x | default 0)) $kw }}" cy="{{ mul (float (.y | default 0)) $kh }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
+  <circle class="{{ .class | default "bf-point" }}" cx="{{ $x }}" cy="{{ $y }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
       {{- else if eq .kind "text" }}
-  <text class="{{ .class | default "bf-lbl" }}" x="{{ mul (float (.x | default 0)) $kw }}" y="{{ mul (float (.y | default 0)) $kh }}">{{ .label }}</text>
+        {{- if and $useTags (eq (int (.level | default 1)) 2) }}
+  <g class="bf-node bf-text-node" tabindex="0" role="button" aria-label="{{ .label }}">
+    <circle class="bf-anchor" cx="{{ $x }}" cy="{{ $y }}" r="6"/>
+    <circle class="bf-anchor-ring" cx="{{ $x }}" cy="{{ $y }}" r="9"/>
+    <g class="bf-tag">
+      <text class="bf-tag-title" x="{{ $x }}" y="{{ $y }}" dy="-14" text-anchor="middle">{{ .label }}</text>
+    </g>
+  </g>
+        {{- else }}
+  <text class="{{ .class | default "bf-lbl" }}" x="{{ $x }}" y="{{ $y }}">{{ .label }}</text>
+        {{- end }}
       {{- end }}
     {{- end }}
   {{- end }}
@@ -57,15 +83,24 @@
       {{- $y := mul (float .y) $kh }}
       {{- $w := mul (float (.w | default 12)) $kw }}
       {{- $side := cond (eq (.side | default "A") "A") "a" "b" }}
-  <g class="bf-unit bf-unit-{{ $side }}">
+      {{- $tx := add $x (div $w 2) }}
+  <g class="bf-unit bf-unit-{{ $side }}{{ if $useTags }} bf-node{{ end }}"{{ if $useTags }} tabindex="0" role="button" aria-label="{{ .label }}{{ with .sub }} · {{ . }}{{ end }}"{{ end }}>
     <rect x="{{ $x }}" y="{{ $y }}" width="{{ $w }}" height="48" rx="3"/>
     <rect class="bf-stripe" x="{{ $x }}" y="{{ $y }}" width="5" height="48"/>
-      {{- if $showText }}
-    <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
-        {{- with .sub }}
-    <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
-        {{- end }}
+    {{- if $useTags }}
+    <rect class="bf-pin-ring" x="{{ sub $x 5 }}" y="{{ sub $y 5 }}" width="{{ add $w 10 }}" height="58" rx="6"/>
+    <g class="bf-tag">
+      <text class="bf-tag-title" x="{{ $tx }}" y="{{ sub $y 34 }}" text-anchor="middle">{{ .label }}</text>
+      {{- with .sub }}
+      <text class="bf-tag-sub" x="{{ $tx }}" y="{{ sub $y 14 }}" text-anchor="middle">{{ . }}</text>
       {{- end }}
+    </g>
+    {{- else if $showText }}
+    <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
+      {{- with .sub }}
+    <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
+      {{- end }}
+    {{- end }}
   </g>
     {{- end }}
   {{- end }}
@@ -94,14 +129,23 @@
       {{- if eq $type "retreat" }}{{ $cls = "bf-arrow-retreat" }}{{ $tip = "retreat" }}{{ end }}
       {{- if eq $type "fr" }}{{ $cls = "bf-arrow-a" }}{{ $tip = "a" }}{{ end }}
       {{- if eq $type "co" }}{{ $cls = "bf-arrow-b" }}{{ $tip = "b" }}{{ end }}
-  <path class="{{ $cls }}" marker-end="url(#{{ $uid }}-tip-{{ $tip }})" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
-      {{- if and .label $showText }}
-        {{- $lx := add $cx 6 }}
-        {{- $ly := sub $cy 8 }}
-        {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}
-        {{- with .ly }}{{ $ly = mul (float .) $kh }}{{ end }}
-  <text class="bf-arrow-label" x="{{ $lx }}" y="{{ $ly }}">{{ .label }}</text>
-      {{- end }}
+      {{- $lx := add $cx 6 }}
+      {{- $ly := sub $cy 8 }}
+      {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}
+      {{- with .ly }}{{ $ly = mul (float .) $kh }}{{ end }}
+  <g class="{{ if $useTags }}bf-node bf-arrow-node{{ end }}">
+    {{- if $useTags }}
+    <path class="bf-hit" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
+    {{- end }}
+    <path class="{{ $cls }}" marker-end="url(#{{ $uid }}-tip-{{ $tip }})" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
+    {{- if and .label $useTags }}
+    <g class="bf-tag">
+      <text class="bf-tag-title" x="{{ $lx }}" y="{{ $ly }}">{{ .label }}</text>
+    </g>
+    {{- else if and .label $showText }}
+    <text class="bf-arrow-label" x="{{ $lx }}" y="{{ $ly }}">{{ .label }}</text>
+    {{- end }}
+  </g>
     {{- end }}
   {{- end }}
 </svg>

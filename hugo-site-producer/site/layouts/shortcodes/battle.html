@@ -47,6 +47,7 @@
 {{- $legendA := .Get "legendA" | default ($d.legendA | default "法军") -}}
 {{- $legendB := .Get "legendB" | default ($d.legendB | default "敌军") -}}
 {{- $labels := ne (.Get "labels") "off" -}}
+{{- $tags := .Get "tags" | default "hover" -}}
 
 {{- /* 图例箭头类型：跨帧聚合 */ -}}
 {{- $hasRetreat := false -}}
@@ -134,7 +135,7 @@
   </style>
   {{- else -}}
   <div class="battle-canvas">
-    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false "labels" true) -}}
+    {{- partial "battle-svg.html" (dict "d" $d "uid" $uid "mini" false "labels" true "tags" $tags) -}}
   </div>
   {{- end -}}
   <div class="battle-foot">
@@ -148,7 +149,7 @@
       <span class="bf-key"><span class="bf-linekey bf-linekey-retreat"></span>撤退</span>
       {{- end }}
     </div>
-    <span class="bf-zoomhint">双击放大</span>
+    <span class="bf-zoomhint">悬停看标注 · 点击固定 · 双击放大</span>
     {{- with $verdict }}<span class="battle-verdict">{{ . }}</span>{{ end }}
   </div>
   {{- with $note }}

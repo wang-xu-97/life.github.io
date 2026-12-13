@@ -302,8 +302,9 @@
   background: #f7f1e2;
   border-radius: 10px;
   box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
-  cursor: zoom-out;
+  cursor: default;
 }
+.bf-zoom-overlay .bf-node { cursor: pointer; }
 .bf-zoom-overlay .bf-zoom-close {
   position: absolute;
   top: 1.4vmin;
@@ -325,4 +326,60 @@
   font-size: 0.72rem;
   color: #8a7f6c;
   letter-spacing: 0.02em;
+}
+/* ---------------------------------------------------------------
+   标注分层：主体常显，文字标注悬停浮现、点击固定
+   - .bf-tags-ready 由 JS 加上；没有 JS 时所有标注保持常显（回退）
+   --------------------------------------------------------------- */
+.bf-svg .bf-hit { fill: none; stroke: transparent; stroke-width: 18; }
+.bf-svg .bf-node { cursor: pointer; }
+.bf-svg .bf-node:focus { outline: none; }
+.bf-svg .bf-tag { opacity: 1; transition: opacity 0.16s ease; pointer-events: none; }
+.bf-svg.bf-tags-ready .bf-tag { opacity: 0; }
+.bf-svg.bf-tags-ready .bf-node:hover .bf-tag,
+.bf-svg.bf-tags-ready .bf-node:focus-visible .bf-tag,
+.bf-svg.bf-tags-ready .bf-node.is-pinned .bf-tag,
+.bf-svg.bf-tags-always .bf-tag { opacity: 1; }
+
+.bf-svg .bf-tag text {
+  paint-order: stroke;
+  stroke: #f7f1e2;
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+.bf-svg .bf-node .bf-tag-title { font-size: 21px; fill: #2a241b; font-weight: 600; letter-spacing: 0.02em; }
+.bf-svg .bf-node .bf-tag-sub { font-size: 16px; fill: #6d6353; }
+
+.bf-svg .bf-pin-ring {
+  fill: none;
+  stroke: #b23a2f;
+  stroke-width: 2;
+  stroke-dasharray: 6 5;
+  opacity: 0;
+}
+.bf-svg .bf-node.is-pinned .bf-pin-ring { opacity: 0.9; }
+
+.bf-svg .bf-anchor { fill: #6d6353; opacity: 0.55; }
+.bf-svg .bf-anchor-ring { fill: none; stroke: #6d6353; stroke-dasharray: 3 3; opacity: 0.4; }
+.bf-svg .bf-node:hover .bf-anchor,
+.bf-svg .bf-node.is-pinned .bf-anchor { fill: #b23a2f; opacity: 1; }
+
+.bf-svg .bf-node.is-pinned .bf-arrow-attack,
+.bf-svg .bf-node.is-pinned .bf-arrow-a,
+.bf-svg .bf-node.is-pinned .bf-arrow-b,
+.bf-svg .bf-node.is-pinned .bf-arrow-retreat { stroke-width: 3.6; }
+
+@media print {
+  .bf-svg .bf-tag { opacity: 1 !important; }
+}
+/* 表格单元格里的示意图只有 200–300px 宽，按 SVG 比例缩放的标注会小到看不清：
+   用容器查询在窄容器里把标注字号/点击热区按用户单位放大（视觉上约 10px） */
+.battle-canvas { container-type: inline-size; }
+@container (max-width: 480px) {
+  .bf-svg .bf-node .bf-tag-title { font-size: 40px; }
+  .bf-svg .bf-node .bf-tag-sub { font-size: 30px; }
+  .bf-svg .bf-tag text { stroke-width: 9px; }
+  .bf-svg .bf-hit { stroke-width: 44; }
+  .bf-svg .bf-anchor { r: 10px; }
+  .bf-svg .bf-anchor-ring { r: 15px; }
 }

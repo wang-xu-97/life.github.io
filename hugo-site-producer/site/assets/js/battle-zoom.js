@@ -89,6 +89,8 @@
     var clone = svg.cloneNode(true);
     clone.removeAttribute('style');
     clone.setAttribute('aria-hidden', 'true');
+    // 记录对应原图里的第几个 SVG：放大图里点选时可同步原图的固定状态
+    clone.setAttribute('data-bf-src', Array.prototype.indexOf.call(document.querySelectorAll('.bf-svg'), svg));
     box.appendChild(clone);
 
     var btn = document.createElement('button');
@@ -96,10 +98,11 @@
     btn.className = 'bf-zoom-close';
     btn.setAttribute('aria-label', '关闭放大视图');
     btn.textContent = '\u00d7';
+    btn.addEventListener('click', close);
 
     overlay.appendChild(box);
     overlay.appendChild(btn);
-    overlay.addEventListener('click', close);
+    // 点击图或背景不关闭，只有右上角的 ×（以及 Esc）能退出
 
     document.body.appendChild(overlay);
     document.documentElement.classList.add('bf-zoom-open');

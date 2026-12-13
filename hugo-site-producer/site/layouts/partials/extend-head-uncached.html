@@ -1,6 +1,10 @@
-{{/* 只在含 battle 短代码的页面加载双击放大脚本（此 partial 不缓存，可拿到 page 上下文） */}}
+{{/* 只在含 battle 短代码的页面加载双击放大 / 标注固定脚本（此 partial 不缓存，可拿到 page 上下文） */}}
 {{ if .HasShortcode "battle" }}
   {{ with resources.Get "js/battle-zoom.js" | minify | fingerprint }}
+    <script defer src="{{ .Permalink }}" integrity="{{ .Data.Integrity }}"></script>
+  {{ end }}
+  <noscript><style>.bf-svg .bf-tag{opacity:1 !important}</style></noscript>
+  {{ with resources.Get "js/battle-tags.js" | minify | fingerprint }}
     <script defer src="{{ .Permalink }}" integrity="{{ .Data.Integrity }}"></script>
   {{ end }}
 {{ end }}
