@@ -340,6 +340,8 @@
 .bf-svg.bf-tags-ready .bf-node:focus-visible .bf-tag,
 .bf-svg.bf-tags-ready .bf-node.is-pinned .bf-tag,
 .bf-svg.bf-tags-always .bf-tag { opacity: 1; }
+/* 部队框里的文字属于「主体」，常显 */
+.bf-svg.bf-tags-ready .bf-tag-inside { opacity: 1; }
 
 .bf-svg .bf-tag text {
   paint-order: stroke;
@@ -348,6 +350,9 @@
   stroke-linejoin: round;
 }
 .bf-svg .bf-node .bf-tag-title { font-size: 21px; fill: #2a241b; font-weight: 600; letter-spacing: 0.02em; }
+.bf-svg .bf-unit .bf-tag-title { font-size: 19px; }
+.bf-svg .bf-unit .bf-tag-sub { font-size: 14px; }
+.bf-svg .bf-unit .bf-tag text { stroke-width: 3px; }
 .bf-svg .bf-node .bf-tag-sub { font-size: 16px; fill: #6d6353; }
 
 .bf-svg .bf-pin-ring {
@@ -376,10 +381,89 @@
    用容器查询在窄容器里把标注字号/点击热区按用户单位放大（视觉上约 10px） */
 .battle-canvas { container-type: inline-size; }
 @container (max-width: 480px) {
-  .bf-svg .bf-node .bf-tag-title { font-size: 40px; }
-  .bf-svg .bf-node .bf-tag-sub { font-size: 30px; }
-  .bf-svg .bf-tag text { stroke-width: 9px; }
-  .bf-svg .bf-hit { stroke-width: 44; }
+  .bf-svg .bf-node:not(.bf-unit) .bf-tag-title { font-size: calc(40px * var(--bf-s)); }
+  .bf-svg .bf-node:not(.bf-unit) .bf-tag-sub { font-size: calc(30px * var(--bf-s)); }
+  .bf-svg .bf-node:not(.bf-unit) .bf-tag text { stroke-width: calc(9px * var(--bf-s)); }
+  .bf-svg .bf-hit { stroke-width: calc(44px * var(--bf-s)); }
   .bf-svg .bf-anchor { r: 10px; }
   .bf-svg .bf-anchor-ring { r: 15px; }
 }
+/* 悬浮标注的引线 */
+.bf-svg .bf-leader {
+  stroke: #6d6353;
+  stroke-width: 1.4;
+  stroke-dasharray: 3 3;
+  opacity: 0;
+  transition: opacity 0.16s ease;
+}
+.bf-svg .bf-node:hover .bf-leader,
+.bf-svg .bf-node.is-pinned .bf-leader,
+.bf-svg.bf-tags-always .bf-leader { opacity: 0.75; }
+/* ---------------------------------------------------------------
+   等级（level）/ 地名分级（rank）/ 信息密度缩放（--bf-s）
+   --------------------------------------------------------------- */
+.bf-svg { --bf-s: 1; }
+
+/* 部队：文案、描边跟随密度缩放 */
+.bf-svg .bf-unit rect { stroke-width: calc(1.4px * var(--bf-s)); }
+.bf-svg .bf-unit .bf-tag-title { font-size: calc(19px * var(--bf-s)); }
+.bf-svg .bf-unit .bf-tag-sub { font-size: calc(14px * var(--bf-s)); }
+.bf-svg .bf-node .bf-tag-title { font-size: calc(21px * var(--bf-s)); }
+.bf-svg .bf-node .bf-tag-sub { font-size: calc(16px * var(--bf-s)); }
+.bf-svg .bf-tag text { stroke-width: calc(5px * var(--bf-s)); }
+
+/* 箭头按等级：1 主攻最粗，2 助攻默认，3 行军最细且淡 */
+.bf-svg .bf-arrow-group .bf-arrow-attack,
+.bf-svg .bf-arrow-group .bf-arrow-a,
+.bf-svg .bf-arrow-group .bf-arrow-b { stroke-width: calc(2.4px * var(--bf-s)); }
+.bf-svg .bf-arrow-group.bf-level-1 .bf-arrow-attack,
+.bf-svg .bf-arrow-group.bf-level-1 .bf-arrow-a,
+.bf-svg .bf-arrow-group.bf-level-1 .bf-arrow-b { stroke-width: calc(3.4px * var(--bf-s)); }
+.bf-svg .bf-arrow-group.bf-level-3 .bf-arrow-attack,
+.bf-svg .bf-arrow-group.bf-level-3 .bf-arrow-a,
+.bf-svg .bf-arrow-group.bf-level-3 .bf-arrow-b { stroke-width: calc(1.5px * var(--bf-s)); }
+.bf-svg .bf-arrow-group.bf-level-3 .bf-arrow-retreat,
+.bf-svg .bf-arrow-group.bf-level-3 { opacity: 0.72; }
+
+/* 地形等级：3 级（林地/高地/道路）退到背景 */
+.bf-svg .bf-level-3.bf-ridge,
+.bf-svg .bf-level-3.bf-forest { opacity: 0.72; }
+.bf-svg .bf-level-3.bf-road { opacity: 0.55; }
+
+/* 地名行政等级：1 最大，2 常规，3（村庄）走悬浮点 */
+.bf-svg text.bf-rank-1 { font-size: calc(24px * var(--bf-s)); font-weight: 600; }
+.bf-svg text.bf-rank-2 { font-size: calc(19px * var(--bf-s)); }
+/* 窄容器（表格单元格）里 rank2 也退成悬停，只常显 rank1，避免文字糊满整张图 */
+@container (max-width: 480px) {
+  .bf-svg.bf-tags-ready .bf-node.bf-rank-2 .bf-tag { opacity: 0; }
+  .bf-svg.bf-tags-ready .bf-node.bf-rank-2:hover .bf-tag,
+  .bf-svg.bf-tags-ready .bf-node.bf-rank-2.is-pinned .bf-tag { opacity: 1; }
+}/* 地名节点：rank 1/2 常显（不吃 hover 规则），rank 3 仍然悬停 */
+.bf-svg .bf-anchor-dot { fill: #6d6353; opacity: 0.45; }
+.bf-svg.bf-tags-ready .bf-node.bf-rank-1 .bf-tag,
+.bf-svg.bf-tags-ready .bf-node.bf-rank-2 .bf-tag { opacity: 1; }
+.bf-svg .bf-node.bf-rank-1 .bf-tag-title { font-size: calc(24px * var(--bf-s)); font-weight: 600; }
+.bf-svg .bf-node.bf-rank-2 .bf-tag-title { font-size: calc(19px * var(--bf-s)); }
+.bf-svg .bf-node.bf-rank-1 .bf-leader,
+.bf-svg .bf-node.bf-rank-2 .bf-leader { opacity: 0.55; }
+/* 部队：阵营色圆点 + 悬停浮出名称 */
+.bf-svg .bf-army-dot { stroke: #f7f1e2; stroke-width: 2; }
+.bf-svg .bf-army-dot-a { fill: #2f5fa8; }
+.bf-svg .bf-army-dot-b { fill: #b23a2f; }
+.bf-svg .bf-army-label { font-size: calc(12px * var(--bf-s)); fill: #6d6353; }
+.bf-svg.bf-tags-ready .bf-unit .bf-tag { opacity: 0; }
+.bf-svg.bf-tags-ready .bf-unit:hover .bf-tag,
+.bf-svg.bf-tags-ready .bf-unit.is-pinned .bf-tag { opacity: 1; }
+.bf-svg .bf-pin-ring-dot { stroke-width: 2; }
+
+/* 核心地名常显 */
+.bf-svg .bf-node.bf-core .bf-tag { opacity: 1; }
+/* 自动隐藏的地名：保留一个很淡的小点，悬停/点击仍然能浮出并固定 */
+.bf-svg .bf-node.bf-periph .bf-anchor-dot { opacity: 0.22; }
+.bf-svg .bf-node.bf-periph:hover .bf-anchor-dot { opacity: 0.9; }
+/* 悬停热区：小圆点本身太难点中，套一个大一点的透明圆 */
+.bf-svg .bf-node-hit { fill: transparent; stroke: none; pointer-events: all; }
+/* 悬停由 JS 取「离光标最近的点位」决定，避免热区互相覆盖时选错 */
+.bf-svg .bf-node.is-hover .bf-tag { opacity: 1; }
+.bf-svg .bf-node.is-hover .bf-leader { opacity: 0.75; }
+.bf-svg .bf-node.is-hover .bf-anchor-dot { opacity: 0.9; }
