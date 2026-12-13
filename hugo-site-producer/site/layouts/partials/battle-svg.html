@@ -1,15 +1,13 @@
 {{- /* 渲染示意图的 SVG 本体；被 battle.html 调用（block / inline 两种模式共用）
 
-   信息分层（block 模式）：
-   - 底图层：地形 polygon / polyline / road / front，常显，不带文字
-   - 主体层：部队方块、箭头、地名锚点，常显
-   - 标注层：部队名/指挥官、箭头注记、level=2 的地名 —— 默认隐藏，
-             悬停显形；点击锚点固定（可多个），再点取消，Esc 全部取消
+   设计：
+   - 部队默认不画框，只在驻扎位置画一个阵营色圆点；悬停/点击才浮出部队名与指挥官
+   - 地名只保留「战役核心点」：与部队驻扎点距离 ≤ 90 单位，或显式 rank: 1；
+     其余地名不渲染（rank: 3 强制隐藏）
+   - 箭头 level：1 主攻｜2 助攻（默认）｜3 行军/退却（更细更淡）
+   - 信息密度：元素越多整图等比缩小（--bf-s，0.74–1.0）
 
-   tags 参数（由 battle.html 传入）：
-   - hover  : 默认，悬停 + 点击固定
-   - always : 全部常显（旧行为）
-   - off    : 不生成标注（只留方块和箭头）
+   tags 参数：hover（默认）｜always｜off
 */ -}}
 {{- $d := .d -}}
 {{- $uid := .uid -}}
@@ -22,7 +20,31 @@
 {{- $H := 560.0 -}}
 {{- $kw := div $W 100.0 -}}
 {{- $kh := div $H 100.0 -}}
-<svg class="bf-svg{{ if $mini }} bf-inline-svg{{ end }}{{ if eq $tags "always" }} bf-tags-always{{ end }}{{ if $useTags }} bf-tags-ready{{ end }}" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $d.title }}">
+
+{{- /* 信息密度：部队按 2 份权重计，箭头/地名各 1 份；超过 30 份开始等比缩小 */ -}}
+{{- $nUnits := len ($d.units | default slice) -}}
+{{- $nArrows := len ($d.arrows | default slice) -}}
+{{- $nText := 0 -}}
+{{- range ($d.shapes | default slice) -}}{{- if eq .kind "text" -}}{{- $nText = add $nText 1 -}}{{- end -}}{{- end -}}
+{{- $load := float (add (mul $nUnits 2) (add $nArrows $nText)) -}}
+{{- $scale := math.Max 0.74 (math.Min 1.0 (div 30.0 (math.Max 30.0 $load))) -}}
+
+{{- /* 部队驻扎点（用户坐标），用于判断哪些地名是核心点 */ -}}
+{{- $uPts := slice -}}
+{{- range ($d.units | default slice) -}}
+  {{- $ux := add (mul (float .x) $kw) (div (mul (float (.w | default 12)) $kw) 2) -}}
+  {{- $uy := add (mul (float .y) $kh) 24 -}}
+  {{- $uPts = $uPts | append (dict "x" $ux "y" $uy) -}}
+{{- end -}}
+{{- /* 地图上已有的圆形点位（黑点），地名标注就近吸附上去 */ -}}
+{{- $dotPts := slice -}}
+{{- range ($d.shapes | default slice) -}}
+  {{- if eq .kind "circle" -}}
+    {{- $dotPts = $dotPts | append (dict "x" (mul (float .x) $kw) "y" (mul (float .y) $kh)) -}}
+  {{- end -}}
+{{- end -}}
+
+<svg class="bf-svg{{ if $mini }} bf-inline-svg{{ end }}{{ if eq $tags "always" }} bf-tags-always{{ end }}{{ if $useTags }} bf-tags-ready{{ end }}" style="--bf-s: {{ printf "%.2f" $scale }}" viewBox="0 0 {{ $W }} {{ $H }}" role="img" aria-label="{{ $d.title }}">
   <defs>
     <marker id="{{ $uid }}-tip-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" class="bf-fill-a"/>
@@ -55,23 +77,45 @@
       {{- range .points }}
         {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
       {{- end }}
+      {{- $cls := .class | default "bf-ridge" }}
+      {{- $terrain := or (eq $cls "bf-ridge") (eq $cls "bf-forest") (eq $cls "bf-road") }}
+      {{- $lvl := int (.level | default (cond $terrain 3 1)) }}
       {{- if eq .kind "polygon" }}
-  <polygon class="{{ .class | default "bf-ridge" }}" points="{{ delimit $pts " " }}"/>
+  <polygon class="{{ $cls }} bf-level-{{ $lvl }}" points="{{ delimit $pts " " }}"/>
       {{- else if eq .kind "polyline" }}
-  <path class="{{ .class | default "bf-front" }}" d="M{{ delimit $pts " L" }}"/>
+  <path class="{{ $cls }} bf-level-{{ $lvl }}" d="M{{ delimit $pts " L" }}"/>
       {{- else if eq .kind "circle" }}
-  <circle class="{{ .class | default "bf-point" }}" cx="{{ $x }}" cy="{{ $y }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
+  <circle class="{{ $cls }} bf-level-{{ $lvl }}" cx="{{ $x }}" cy="{{ $y }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
       {{- else if eq .kind "text" }}
-        {{- if and $useTags (eq (int (.level | default 1)) 2) }}
-  <g class="bf-node bf-text-node" tabindex="0" role="button" aria-label="{{ .label }}">
-    <circle class="bf-anchor" cx="{{ $x }}" cy="{{ $y }}" r="6"/>
-    <circle class="bf-anchor-ring" cx="{{ $x }}" cy="{{ $y }}" r="9"/>
+        {{- if .hide }}{{ continue }}{{ end }}
+        {{- $rank := int (.rank | default 0) }}
+        {{- $isCore := eq $rank 1 }}
+        {{- if not $isCore }}
+          {{- $minD := 1000000.0 }}
+          {{- range $uPts }}
+            {{- $dd := math.Sqrt (add (math.Pow (sub $x .x) 2) (math.Pow (sub $y .y) 2)) }}
+            {{- if lt $dd $minD }}{{ $minD = $dd }}{{ end }}
+          {{- end }}
+          {{- $isCore = lt $minD 70 }}
+        {{- end }}
+        {{- $coreCls := cond $isCore "bf-core" "bf-periph" }}
+        {{- if $useTags }}
+        {{- /* 就近吸附到已有的黑点（60 单位内），没有就用自己的坐标 */ -}}
+        {{- $ax := $x -}}
+        {{- $ay := $y -}}
+        {{- $bestD := 60.0 -}}
+        {{- range $dotPts -}}
+          {{- $dd := math.Sqrt (add (math.Pow (sub $x .x) 2) (math.Pow (sub $y .y) 2)) -}}
+          {{- if lt $dd $bestD -}}{{- $bestD = $dd -}}{{- $ax = .x -}}{{- $ay = .y -}}{{- end -}}
+        {{- end -}}
+  <g class="bf-node bf-text-node {{ $coreCls }}" data-ax="{{ $ax }}" data-ay="{{ $ay }}" tabindex="0" role="button" aria-label="{{ .label }}">
+    <circle class="bf-node-hit bf-hit-place" cx="{{ $ax }}" cy="{{ $ay }}" r="16"/>
     <g class="bf-tag">
-      <text class="bf-tag-title" x="{{ $x }}" y="{{ $y }}" dy="-14" text-anchor="middle">{{ .label }}</text>
+      <text class="bf-tag-title" x="{{ $ax }}" y="{{ $ay }}" dy="-12" text-anchor="middle">{{ .label }}</text>
     </g>
   </g>
-        {{- else }}
-  <text class="{{ .class | default "bf-lbl" }}" x="{{ $x }}" y="{{ $y }}">{{ .label }}</text>
+        {{- else if $isCore }}
+  <text class="{{ $cls }}" x="{{ $x }}" y="{{ $y }}">{{ .label }}</text>
         {{- end }}
       {{- end }}
     {{- end }}
@@ -82,24 +126,32 @@
       {{- $x := mul (float .x) $kw }}
       {{- $y := mul (float .y) $kh }}
       {{- $w := mul (float (.w | default 12)) $kw }}
+      {{- /* at: [x,y] 可以直接把部队圆点钉到地点坐标上（覆盖 x/y） */ -}}
+      {{- $ux := float .x }}
+      {{- $uy := float .y }}
+      {{- with .at }}
+        {{- if reflect.IsSlice . }}
+          {{- $ux = float (index . 0) }}
+          {{- $uy = float (index . 1) }}
+        {{- end }}
+      {{- end }}
+      {{- $cx := mul $ux $kw }}
+      {{- $cy := mul $uy $kh }}
       {{- $side := cond (eq (.side | default "A") "A") "a" "b" }}
-      {{- $tx := add $x (div $w 2) }}
-  <g class="bf-unit bf-unit-{{ $side }}{{ if $useTags }} bf-node{{ end }}"{{ if $useTags }} tabindex="0" role="button" aria-label="{{ .label }}{{ with .sub }} · {{ . }}{{ end }}"{{ end }}>
-    <rect x="{{ $x }}" y="{{ $y }}" width="{{ $w }}" height="48" rx="3"/>
-    <rect class="bf-stripe" x="{{ $x }}" y="{{ $y }}" width="5" height="48"/>
+      {{- $ulvl := int (.level | default 1) }}
+  <g class="bf-unit bf-unit-{{ $side }} bf-level-{{ $ulvl }}{{ if $useTags }} bf-node{{ end }}" data-ax="{{ $cx }}" data-ay="{{ $cy }}"{{ if $useTags }} tabindex="0" role="button" aria-label="{{ .label }}{{ with .sub }} · {{ . }}{{ end }}"{{ end }}>
+    <circle class="bf-node-hit bf-hit-unit" cx="{{ $cx }}" cy="{{ $cy }}" r="10"/>
+    <circle class="bf-army-dot bf-army-dot-{{ $side }}" cx="{{ $cx }}" cy="{{ $cy }}" r="5"/>
     {{- if $useTags }}
-    <rect class="bf-pin-ring" x="{{ sub $x 5 }}" y="{{ sub $y 5 }}" width="{{ add $w 10 }}" height="58" rx="6"/>
+    <circle class="bf-pin-ring bf-pin-ring-dot" cx="{{ $cx }}" cy="{{ $cy }}" r="13"/>
     <g class="bf-tag">
-      <text class="bf-tag-title" x="{{ $tx }}" y="{{ sub $y 34 }}" text-anchor="middle">{{ .label }}</text>
+      <text class="bf-tag-title" x="{{ $cx }}" y="{{ sub $cy 4 }}" text-anchor="middle">{{ .label }}</text>
       {{- with .sub }}
-      <text class="bf-tag-sub" x="{{ $tx }}" y="{{ sub $y 14 }}" text-anchor="middle">{{ . }}</text>
+      <text class="bf-tag-sub" x="{{ $cx }}" y="{{ add $cy 16 }}" text-anchor="middle">{{ . }}</text>
       {{- end }}
     </g>
     {{- else if $showText }}
-    <text x="{{ add $x 12 }}" y="{{ add $y 21 }}">{{ .label }}</text>
-      {{- with .sub }}
-    <text class="bf-badge" x="{{ add $x 12 }}" y="{{ add $y 41 }}">{{ . }}</text>
-      {{- end }}
+    <text class="bf-army-label" x="{{ add $cx 12 }}" y="{{ add $cy 4 }}">{{ .label }}</text>
     {{- end }}
   </g>
     {{- end }}
@@ -129,11 +181,12 @@
       {{- if eq $type "retreat" }}{{ $cls = "bf-arrow-retreat" }}{{ $tip = "retreat" }}{{ end }}
       {{- if eq $type "fr" }}{{ $cls = "bf-arrow-a" }}{{ $tip = "a" }}{{ end }}
       {{- if eq $type "co" }}{{ $cls = "bf-arrow-b" }}{{ $tip = "b" }}{{ end }}
+      {{- $alvl := int (.level | default 2) }}
       {{- $lx := add $cx 6 }}
       {{- $ly := sub $cy 8 }}
       {{- with .lx }}{{ $lx = mul (float .) $kw }}{{ end }}
       {{- with .ly }}{{ $ly = mul (float .) $kh }}{{ end }}
-  <g class="{{ if $useTags }}bf-node bf-arrow-node{{ end }}">
+  <g class="bf-arrow-group bf-level-{{ $alvl }}{{ if $useTags }} bf-node bf-arrow-node{{ end }}">
     {{- if $useTags }}
     <path class="bf-hit" d="M{{ $x1 }},{{ $y1 }} Q{{ $cx }},{{ $cy }} {{ $x2 }},{{ $y2 }}"/>
     {{- end }}

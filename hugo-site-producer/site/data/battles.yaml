@@ -17,10 +17,10 @@ valmy:
     - { kind: polyline, class: bf-road, points: [[98,14],[88,25],[79,37],[72,49]] }
     - { kind: polyline, class: bf-front, points: [[14,84],[26,77],[36,71],[47,65],[53,61],[57,60],[61,58]] }
     - { kind: circle, class: bf-point, x: 63, y: 45, r: 1.1 }
-    - { kind: text, class: bf-lbl, x: 3, y: 52, label: "阿戈讷林区" }
-    - { kind: text, class: bf-lbl, x: 30, y: 88, label: "瓦尔米高地" }
-    - { kind: text, class: bf-lbl-strong, x: 57, y: 70, label: "瓦尔米村" }
-    - { kind: text, class: bf-lbl-strong, x: 66, y: 48, label: "瓦尔米磨坊" }
+    - { kind: text, rank: 1, class: bf-lbl, x: 3, y: 52, label: "阿戈讷林区" }
+    - { kind: text, rank: 2, class: bf-lbl, x: 30, y: 88, label: "瓦尔米高地" }
+    - { kind: text, rank: 3, class: bf-lbl-strong, x: 57, y: 70, label: "瓦尔米村" }
+    - { kind: text, rank: 3, class: bf-lbl-strong, x: 66, y: 48, label: "瓦尔米磨坊" }
   units:
     - { side: A, x: 10, y: 76, w: 15, label: "法军 左翼", sub: "迪穆里埃" }
     - { side: A, x: 28, y: 67, w: 15, label: "法军 中军", sub: "凯勒曼" }
@@ -28,9 +28,9 @@ valmy:
     - { side: B, x: 66, y: 15, w: 17, label: "联军 主力", sub: "布伦瑞克" }
     - { side: B, x: 78, y: 32, w: 16, label: "奥军 分队", sub: "炮兵掩护" }
   arrows:
-    - { from: [71,24], to: [61,52], type: attack, label: "① 联军推进", lx: 52, ly: 28 }
+    - { from: [71,24], to: [61,52], type: attack, level: 1, label: "① 联军推进", lx: 52, ly: 28 }
     - { from: [85,37], to: [62,57], type: attack }
-    - { from: [66,57], to: [92,36], type: retreat }
+    - { from: [66,57], to: [92,36], type: retreat, level: 3 }
 
 jemappes:
   title: 热马普战役
@@ -44,8 +44,8 @@ jemappes:
     - { kind: polygon, class: bf-ridge, points: [[10,46],[88,20],[94,28],[16,56]] }
     - { kind: polyline, class: bf-front, points: [[18,42],[38,35],[58,30],[78,25]] }
     - { kind: circle, class: bf-point, x: 52, y: 46, r: 1.1 }
-    - { kind: text, class: bf-lbl-strong, x: 55, y: 47, label: "热马普村" }
-    - { kind: text, class: bf-lbl, x: 24, y: 13, label: "奥军 克莱法特" }
+    - { kind: text, rank: 3, class: bf-lbl-strong, x: 55, y: 47, label: "热马普村" }
+    - { kind: text, rank: 2, class: bf-lbl, x: 24, y: 13, label: "奥军 克莱法特" }
   units:
     - { side: A, x: 12, y: 76, w: 15, label: "法军 左翼", sub: "贝阿尔诺" }
     - { side: A, x: 34, y: 72, w: 15, label: "法军 中军", sub: "迪穆里埃" }
@@ -57,7 +57,7 @@ jemappes:
     - { from: [19,74], to: [27,38], type: attack, label: "① 法军三路突击" }
     - { from: [41,70], to: [49,32], type: attack }
     - { from: [63,74], to: [71,38], type: attack }
-    - { from: [81,26], to: [94,15], type: retreat, label: "② 奥军撤退", lx: 68, ly: 13 }
+    - { from: [81,26], to: [94,15], type: retreat, level: 3, label: "② 奥军撤退", lx: 68, ly: 13 }
 
 tourcoing:
   title: 图尔宽战役
@@ -934,8 +934,3 @@ willems_courtrai_tourcoing_tournai:
         - { from: [88,44], to: [85,42], type: attack, label: "⑩ 约克反攻蓬塔尚", lx: 90, ly: 38 }
         - { from: [85,42], to: [66,28], type: retreat, label: "⑪ 麦克唐纳旅北撤", lx: 74, ly: 30 }
         - { from: [84,44], to: [70,30], type: retreat, label: "⑫ 夜间法军全线撤退", lx: 74, ly: 48 }
-
-
-
-
-
