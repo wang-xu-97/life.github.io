@@ -29,13 +29,6 @@
 {{- $load := float (add (mul $nUnits 2) (add $nArrows $nText)) -}}
 {{- $scale := math.Max 0.74 (math.Min 1.0 (div 30.0 (math.Max 30.0 $load))) -}}
 
-{{- /* 部队驻扎点（用户坐标），用于判断哪些地名是核心点 */ -}}
-{{- $uPts := slice -}}
-{{- range ($d.units | default slice) -}}
-  {{- $ux := add (mul (float .x) $kw) (div (mul (float (.w | default 12)) $kw) 2) -}}
-  {{- $uy := add (mul (float .y) $kh) 24 -}}
-  {{- $uPts = $uPts | append (dict "x" $ux "y" $uy) -}}
-{{- end -}}
 {{- /* 地图上已有的圆形点位（黑点），地名标注就近吸附上去 */ -}}
 {{- $dotPts := slice -}}
 {{- range ($d.shapes | default slice) -}}
@@ -77,7 +70,7 @@
       {{- range .points }}
         {{- $pts = $pts | append (printf "%v,%v" (mul (float (index . 0)) $kw) (mul (float (index . 1)) $kh)) }}
       {{- end }}
-      {{- $cls := .class | default "bf-ridge" }}
+      {{- $cls := .class | default (cond (eq .kind "text") "bf-lbl" "bf-ridge") }}
       {{- $terrain := or (eq $cls "bf-ridge") (eq $cls "bf-forest") (eq $cls "bf-road") }}
       {{- $lvl := int (.level | default (cond $terrain 3 1)) }}
       {{- if eq .kind "polygon" }}
@@ -88,18 +81,9 @@
   <circle class="{{ $cls }} bf-level-{{ $lvl }}" cx="{{ $x }}" cy="{{ $y }}" r="{{ mul (float (.r | default 1.2)) $kw }}"/>
       {{- else if eq .kind "text" }}
         {{- if .hide }}{{ continue }}{{ end }}
-        {{- $rank := int (.rank | default 0) }}
-        {{- $isCore := eq $rank 1 }}
-        {{- if not $isCore }}
-          {{- $minD := 1000000.0 }}
-          {{- range $uPts }}
-            {{- $dd := math.Sqrt (add (math.Pow (sub $x .x) 2) (math.Pow (sub $y .y) 2)) }}
-            {{- if lt $dd $minD }}{{ $minD = $dd }}{{ end }}
-          {{- end }}
-          {{- $isCore = lt $minD 70 }}
-        {{- end }}
-        {{- $coreCls := cond $isCore "bf-core" "bf-periph" }}
-        {{- if $useTags }}
+        {{- /* 地名分级：1 大城市（常显最大）｜2 城镇（常显）｜3 小地名（默认隐藏，悬停/点击显示） */ -}}
+        {{- $rank := int (.rank | default 2) }}
+        {{- if gt $rank 3 }}{{ $rank = 3 }}{{ end }}        {{- if $useTags }}
         {{- /* 就近吸附到已有的黑点（60 单位内），没有就用自己的坐标 */ -}}
         {{- $ax := $x -}}
         {{- $ay := $y -}}
@@ -108,13 +92,13 @@
           {{- $dd := math.Sqrt (add (math.Pow (sub $x .x) 2) (math.Pow (sub $y .y) 2)) -}}
           {{- if lt $dd $bestD -}}{{- $bestD = $dd -}}{{- $ax = .x -}}{{- $ay = .y -}}{{- end -}}
         {{- end -}}
-  <g class="bf-node bf-text-node {{ $coreCls }}" data-ax="{{ $ax }}" data-ay="{{ $ay }}" tabindex="0" role="button" aria-label="{{ .label }}">
+  <g class="bf-node bf-text-node bf-rank-{{ $rank }}" data-ax="{{ $ax }}" data-ay="{{ $ay }}" tabindex="0" role="button" aria-label="{{ .label }}">
     <circle class="bf-node-hit bf-hit-place" cx="{{ $ax }}" cy="{{ $ay }}" r="16"/>
     <g class="bf-tag">
-      <text class="bf-tag-title" x="{{ $ax }}" y="{{ $ay }}" dy="-12" text-anchor="middle">{{ .label }}</text>
+      <text class="bf-tag-title {{ $cls }}" x="{{ $ax }}" y="{{ $ay }}" dy="-12" text-anchor="middle">{{ .label }}</text>
     </g>
   </g>
-        {{- else if $isCore }}
+        {{- else if le $rank 2 }}
   <text class="{{ $cls }}" x="{{ $x }}" y="{{ $y }}">{{ .label }}</text>
         {{- end }}
       {{- end }}

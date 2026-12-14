@@ -273,6 +273,15 @@
     var items = [];
 
     // 部队框先占位，标注要避开
+    // 地图上的黑点也占位，标注不要压在点位上
+    var dots = svg.querySelectorAll('circle.bf-point');
+    for (var d0 = 0; d0 < dots.length; d0++) {
+      var cx0 = parseFloat(dots[d0].getAttribute('cx'));
+      var cy0 = parseFloat(dots[d0].getAttribute('cy'));
+      var r0 = parseFloat(dots[d0].getAttribute('r')) || 6;
+      if (!isNaN(cx0)) placed.push({ x: cx0 - r0 - 3, y: cy0 - r0 - 3, w: r0 * 2 + 6, h: r0 * 2 + 6 });
+    }
+
     var blockers = svg.querySelectorAll('.bf-unit');
     for (var b = 0; b < blockers.length; b++) {
       var br = blockers[b].querySelector('rect');
@@ -313,7 +322,7 @@
 
       // 每个标注从不同方向向外找位置（黄金角错开），优先近处
       var baseAng = (-90 + k * 137.5) * Math.PI / 180;
-      for (var s = 0; s < 4 && bestArea > 0; s++) {
+      for (var s = 0; s < 7 && bestArea > 0; s++) {
         var step = gap + s * (h + 10);
         for (var d = 0; d < ANG_OFFSETS.length; d++) {
           var ang = baseAng + ANG_OFFSETS[d] * Math.PI / 180;

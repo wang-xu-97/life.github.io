@@ -301,16 +301,16 @@ mouscron_landrecies:
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[4,30],[18,28],[32,29],[46,27],[56,26],[64,24],[76,18],[92,8]] }
-    - { kind: text, class: bf-lbl-river, x: 28, y: 25, label: "利斯河 Lys" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 28, y: 25, label: "利斯河 Lys" }
     - { kind: polyline, class: bf-river, points: [[73,96],[75,88],[79,82],[84,76]] }
-    - { kind: text, class: bf-lbl-river, x: 76, y: 88, label: "瓦兹河" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 76, y: 88, label: "瓦兹河" }
     - { kind: polyline, class: bf-river, points: [[89,83],[80,80],[70,78],[62,76]] }
-    - { kind: text, class: bf-lbl-river, x: 74, y: 79, label: "桑布尔河" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 74, y: 79, label: "桑布尔河" }
     # ===== 地形 =====
     - { kind: polygon, class: bf-forest, points: [[84,70],[98,70],[98,84],[88,86],[84,78]] }
-    - { kind: text, class: bf-lbl, x: 89, y: 75, label: "莫尔马森林" }
+    - { kind: text, rank: 2, class: bf-lbl, x: 89, y: 75, label: "莫尔马森林" }
     - { kind: polygon, class: bf-ridge, points: [[82,74],[90,74],[92,80],[84,82]] }
-    - { kind: text, class: bf-lbl, x: 84, y: 78, label: "卡托山脊" }
+    - { kind: text, rank: 2, class: bf-lbl, x: 84, y: 78, label: "卡托山脊" }
     # ===== 道路 =====
     - { kind: polyline, class: bf-road, points: [[6,10],[13,28],[51,41]] }
     - { kind: polyline, class: bf-road, points: [[13,28],[55,27],[65,25]] }
@@ -321,54 +321,54 @@ mouscron_landrecies:
     - { kind: polyline, class: bf-road, points: [[89,83],[90,79]] }
     # ===== 城镇与要点 =====
     - { kind: circle, class: bf-point, x: 6, y: 10, r: 1.2 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 8, y: 11, label: "敦刻尔克" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 8, y: 11, label: "敦刻尔克" }
     - { kind: circle, class: bf-point, x: 30, y: 3, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 30, y: 6, label: "尼乌波特" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 30, y: 6, label: "尼乌波特" }
     - { kind: circle, class: bf-point, x: 40, y: 24, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 42, y: 25, label: "伊普尔" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 42, y: 25, label: "伊普尔" }
     - { kind: circle, class: bf-point, x: 13, y: 28, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 15, y: 29, label: "卡塞尔" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 15, y: 29, label: "卡塞尔" }
     - { kind: circle, class: bf-point, x: 51, y: 41, r: 1.4 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 53, y: 42, label: "里尔" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 53, y: 42, label: "里尔" }
     - { kind: circle, class: bf-point, x: 57, y: 34, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 55, y: 35, label: "图尔宽" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 55, y: 35, label: "图尔宽" }
     - { kind: circle, class: bf-point, x: 61, y: 32, r: 1.2 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 61, y: 29.5, label: "穆斯克龙" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 61, y: 29.5, label: "穆斯克龙" }
     - { kind: circle, class: bf-point, x: 65, y: 25, r: 1.2 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 67, y: 26, label: "科特赖克" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 67, y: 26, label: "科特赖克" }
     - { kind: circle, class: bf-point, x: 55, y: 27, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 53, y: 28, label: "梅嫩" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 53, y: 28, label: "梅嫩" }
     - { kind: circle, class: bf-point, x: 73, y: 42, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 75, y: 43, label: "图尔奈" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 75, y: 43, label: "图尔奈" }
     - { kind: circle, class: bf-point, x: 73, y: 64, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 75, y: 65, label: "德南" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 75, y: 65, label: "德南" }
     - { kind: circle, class: bf-point, x: 68, y: 66, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 66, y: 67, label: "布尚" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 66, y: 67, label: "布尚" }
     - { kind: circle, class: bf-point, x: 67, y: 32, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 68.5, y: 33, label: "多蒂尼" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 68.5, y: 33, label: "多蒂尼" }
     - { kind: circle, class: bf-point, x: 70, y: 30, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 71.5, y: 30.5, label: "埃斯皮埃尔" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 71.5, y: 30.5, label: "埃斯皮埃尔" }
     - { kind: circle, class: bf-point, x: 62, y: 76, r: 1.4 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 64, y: 77, label: "康布雷" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 64, y: 77, label: "康布雷" }
     - { kind: circle, class: bf-point, x: 89, y: 83, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 91, y: 84, label: "卡蒂永" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 91, y: 84, label: "卡蒂永" }
     - { kind: circle, class: bf-point, x: 90, y: 79, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 90, y: 81.5, label: "布瓦方丹" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 90, y: 81.5, label: "布瓦方丹" }
     - { kind: circle, class: bf-point, x: 84, y: 74, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 84, y: 71.5, label: "哈佩加德" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 84, y: 71.5, label: "哈佩加德" }
     - { kind: circle, class: bf-point, x: 86, y: 72, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 86, y: 74.5, label: "埃托吉斯" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 86, y: 74.5, label: "埃托吉斯" }
     - { kind: circle, class: bf-point, x: 87, y: 70, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 87, y: 67.5, label: "普勒欧布瓦" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 87, y: 67.5, label: "普勒欧布瓦" }
     - { kind: circle, class: bf-point, x: 93, y: 79, r: 1.6 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 93, y: 76.5, label: "朗德雷西" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 93, y: 76.5, label: "朗德雷西" }
     - { kind: circle, class: bf-point, x: 73, y: 75, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 71, y: 76, label: "维莱昂科希" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 71, y: 76, label: "维莱昂科希" }
     - { kind: circle, class: bf-point, x: 73, y: 96, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 71, y: 97, label: "吉斯" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 71, y: 97, label: "吉斯" }
     # ===== 图廓 =====
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
     - { kind: polyline, class: bf-road, points: [[78,95],[88,95]] }
   phases:
     - date: "4月17日"
@@ -393,7 +393,7 @@ mouscron_landrecies:
       label: 朗德雷西：夺取外围营地
       note: "北翼古莫恩斯近卫旅、西翼黑森-达姆施塔特旅从布瓦方丹出发，穿越莫尔马森林攻克哈佩加德、埃托吉斯及普勒欧布瓦野战营地；奥兰治中路自布瓦方丹南侧突破哈佩加德前哨，推进至朗德雷西西南，夺取外围棱堡与半月堡，并在莫尔马森林扎营部署火炮。"
       shapes:
-        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 88, y: 86, label: "联军炮兵阵地" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 88, y: 86, label: "联军炮兵阵地" }
       units:
         - { side: B, x: 80, y: 84, w: 15, label: "北翼 古莫恩斯近卫旅", sub: "自布瓦方丹出发" }
         - { side: B, x: 76, y: 86, w: 16, label: "西翼 黑森-达姆施塔特旅", sub: "穿越莫尔马森林" }
@@ -445,8 +445,8 @@ mouscron_landrecies:
       label: 穆斯克龙：攻占科特赖克与高地 / 朗德雷西：沙皮伊惨败
       note: "苏哈姆迅速攻占科特赖克，迫使布舍部1,500人撤退；麦克唐纳部15,000人攻占穆斯克龙高地后留贝尔坦旅4,000人驻守，主力撤回科特赖克与苏哈姆会合。朗德雷西方向，沙皮伊再集3万分南北两路趁晨雾进攻卡托山脊奥托部，因一字横队暴露北翼缺口，奥托以19个英奥骑兵中队迂回左翼后方，沙皮伊全线溃退康布雷并被俘；费郎第2师4.5万人自吉斯沿瓦兹河北上进攻金斯基、贝勒加德部，傍晚闻败撤退。溃兵撤回康布雷后，圣茹思特、勒巴通过革命法庭处决约150人。"
       shapes:
-        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 54, y: 86, label: "断头台处决 ~150" }
-        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 70, label: "沙皮伊被俘" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 54, y: 86, label: "断头台处决 ~150" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 70, label: "沙皮伊被俘" }
       units:
         - { side: A, x: 58, y: 28, w: 12, label: "苏哈姆师", sub: "攻占科特赖克" }
         - { side: B, x: 65, y: 23, w: 10, label: "布舍部", sub: "1,500 · 撤退" }
@@ -504,7 +504,7 @@ mouscron_landrecies:
       label: 梅嫩突围 / 朗德雷西投降
       note: "夜，梅嫩守军哈默斯坦、朗贝斯克部突围逃脱，北撤至布鲁日和根特防线。朗德雷西守军鲁朗部投降。"
       shapes:
-        - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 86, y: 76, label: "4月30日 朗德雷西投降" }
+        - { kind: text, rank: 3, class: "bf-lbl-strong bf-lbl-t", x: 86, y: 76, label: "4月30日 朗德雷西投降" }
       units:
         - { side: B, x: 55, y: 27, w: 14, label: "梅嫩守军", sub: "哈默斯坦、朗贝斯克" }
         - { side: A, x: 93, y: 79, w: 13, label: "鲁朗守军", sub: "投降" }
@@ -524,9 +524,9 @@ willems_courtrai_tourcoing:
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[2,72],[14,66],[28,58],[40,50],[50,42],[58,34],[64,26],[70,18],[78,12],[88,8]] }
-    - { kind: text, class: bf-lbl-river, x: 24, y: 56, label: "利斯河 Lys" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 24, y: 56, label: "利斯河 Lys" }
     - { kind: polyline, class: bf-river, points: [[14,80],[20,76],[26,72],[32,68],[38,62]] }
-    - { kind: text, class: bf-lbl-river, x: 24, y: 74, label: "马克河 Marque" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 24, y: 74, label: "马克河 Marque" }
     # ===== 道路 =====
     - { kind: polyline, class: bf-road, points: [[10,84],[24,68],[34,58],[46,56],[54,46],[62,34],[70,24]] }
     - { kind: polyline, class: bf-road, points: [[90,42],[82,34],[74,28],[70,24]] }
@@ -535,56 +535,56 @@ willems_courtrai_tourcoing:
     - { kind: polyline, class: bf-road, points: [[60,94],[36,90],[18,86],[12,82]] }
     # ===== 城镇与要点 =====
     - { kind: circle, class: bf-point, x: 12, y: 82, r: 1.4 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 14, y: 83, label: "里尔" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 14, y: 83, label: "里尔" }
     - { kind: circle, class: bf-point, x: 18, y: 86, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 18, y: 88.5, label: "梅郎图瓦" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 18, y: 88.5, label: "梅郎图瓦" }
     - { kind: circle, class: bf-point, x: 24, y: 84, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 86.5, label: "巴希" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 24, y: 86.5, label: "巴希" }
     - { kind: circle, class: bf-point, x: 30, y: 82, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 83, label: "锡苏万" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 32, y: 83, label: "锡苏万" }
     - { kind: circle, class: bf-point, x: 26, y: 76, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 24, y: 77, label: "特雷桑" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 24, y: 77, label: "特雷桑" }
     - { kind: circle, class: bf-point, x: 24, y: 74, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 76.5, label: "格吕松" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 24, y: 76.5, label: "格吕松" }
     - { kind: circle, class: bf-point, x: 30, y: 72, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 73, label: "康凡昂配韦勒" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 32, y: 73, label: "康凡昂配韦勒" }
     - { kind: circle, class: bf-point, x: 24, y: 66, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 22, y: 67, label: "拉努瓦" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 22, y: 67, label: "拉努瓦" }
     - { kind: circle, class: bf-point, x: 46, y: 56, r: 1.6 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 53.5, label: "图尔宽" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 53.5, label: "图尔宽" }
     - { kind: circle, class: bf-point, x: 54, y: 52, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 53, label: "莱尔" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 56, y: 53, label: "莱尔" }
     - { kind: circle, class: bf-point, x: 50, y: 48, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 50, y: 50.5, label: "内尚" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 50, y: 50.5, label: "内尚" }
     - { kind: circle, class: bf-point, x: 58, y: 34, r: 1.3 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 31.5, label: "穆斯克龙" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 31.5, label: "穆斯克龙" }
     - { kind: circle, class: bf-point, x: 68, y: 32, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 70, y: 33, label: "多蒂尼" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 70, y: 33, label: "多蒂尼" }
     - { kind: circle, class: bf-point, x: 72, y: 24, r: 1.4 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 25, label: "科特赖克" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 25, label: "科特赖克" }
     - { kind: circle, class: bf-point, x: 72, y: 20, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 72, y: 17.5, label: "厄勒/北关" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 72, y: 17.5, label: "厄勒/北关" }
     - { kind: circle, class: bf-point, x: 66, y: 28, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 64, y: 29, label: "阿尔贝克" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 64, y: 29, label: "阿尔贝克" }
     - { kind: circle, class: bf-point, x: 62, y: 16, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 64, y: 17, label: "梅嫩" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 64, y: 17, label: "梅嫩" }
     - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 82, y: 31.5, label: "威廉斯" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 82, y: 31.5, label: "威廉斯" }
     - { kind: circle, class: bf-point, x: 88, y: 40, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 86, y: 41, label: "拉曼" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 86, y: 41, label: "拉曼" }
     - { kind: circle, class: bf-point, x: 90, y: 42, r: 1.4 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 92, y: 43, label: "图尔奈" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 92, y: 43, label: "图尔奈" }
     - { kind: circle, class: bf-point, x: 54, y: 8, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 9, label: "蒂尔特" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 56, y: 9, label: "蒂尔特" }
     - { kind: circle, class: bf-point, x: 66, y: 6, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 68, y: 7, label: "英格尔蒙斯特" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 68, y: 7, label: "英格尔蒙斯特" }
     - { kind: circle, class: bf-point, x: 70, y: 80, r: 1.2 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 72, y: 81, label: "卡托平原" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 72, y: 81, label: "卡托平原" }
     - { kind: circle, class: bf-point, x: 60, y: 94, r: 1.3 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 62, y: 95, label: "康布雷" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 62, y: 95, label: "康布雷" }
     # ===== 图廓 =====
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
     - { kind: polyline, class: bf-road, points: [[78,95],[88,95]] }
   phases:
     - date: "5月1日"
@@ -693,11 +693,11 @@ willems_courtrai_tourcoing_tournai:
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[2,72],[14,66],[28,58],[40,50],[50,42],[58,34],[64,26],[70,18],[78,12],[88,8]] }
-    - { kind: text, class: bf-lbl-river, x: 24, y: 56, label: "利斯河 Lys" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 24, y: 56, label: "利斯河 Lys" }
     - { kind: polyline, class: bf-river, points: [[14,80],[20,76],[26,72],[32,68],[38,62]] }
-    - { kind: text, class: bf-lbl-river, x: 24, y: 74, label: "马克河 Marque" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 24, y: 74, label: "马克河 Marque" }
     - { kind: polyline, class: bf-river, points: [[92,36],[90,42],[88,46],[86,50]] }
-    - { kind: text, class: bf-lbl-river, x: 90, y: 48, label: "斯海尔德河" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 90, y: 48, label: "斯海尔德河" }
     # ===== 道路 =====
     - { kind: polyline, class: bf-road, points: [[10,84],[24,68],[34,58],[46,56],[54,46],[62,34],[70,24]] }
     - { kind: polyline, class: bf-road, points: [[90,42],[82,34],[74,28],[70,24]] }
@@ -707,90 +707,90 @@ willems_courtrai_tourcoing_tournai:
     - { kind: polyline, class: bf-road, points: [[72,26],[80,32],[86,38],[90,42]] }
     # ===== 城镇与要点 =====
     - { kind: circle, class: bf-point, x: 12, y: 82, r: 1.4 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 14, y: 83, label: "里尔" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 14, y: 83, label: "里尔" }
     - { kind: circle, class: bf-point, x: 18, y: 86, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 18, y: 88.5, label: "梅郎图瓦" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 18, y: 88.5, label: "梅郎图瓦" }
     - { kind: circle, class: bf-point, x: 24, y: 84, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 86.5, label: "巴希" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 24, y: 86.5, label: "巴希" }
     - { kind: circle, class: bf-point, x: 30, y: 82, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 83, label: "锡苏万" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 32, y: 83, label: "锡苏万" }
     - { kind: circle, class: bf-point, x: 26, y: 76, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 24, y: 77, label: "特雷桑" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 24, y: 77, label: "特雷桑" }
     - { kind: circle, class: bf-point, x: 24, y: 74, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 24, y: 76.5, label: "格吕松" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 24, y: 76.5, label: "格吕松" }
     - { kind: circle, class: bf-point, x: 30, y: 72, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 32, y: 73, label: "康凡昂配韦勒" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 32, y: 73, label: "康凡昂配韦勒" }
     - { kind: circle, class: bf-point, x: 24, y: 66, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 22, y: 67, label: "拉努瓦" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 22, y: 67, label: "拉努瓦" }
     - { kind: circle, class: bf-point, x: 46, y: 56, r: 1.6 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 53.5, label: "图尔宽" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 53.5, label: "图尔宽" }
     - { kind: circle, class: bf-point, x: 54, y: 52, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 53, label: "莱尔" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 56, y: 53, label: "莱尔" }
     - { kind: circle, class: bf-point, x: 50, y: 48, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 50, y: 50.5, label: "内尚" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 50, y: 50.5, label: "内尚" }
     - { kind: circle, class: bf-point, x: 56, y: 50, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 58, y: 50.5, label: "鲁贝" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 58, y: 50.5, label: "鲁贝" }
     - { kind: circle, class: bf-point, x: 52, y: 54, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 50, y: 55, label: "瓦特勒洛" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 50, y: 55, label: "瓦特勒洛" }
     - { kind: circle, class: bf-point, x: 60, y: 48, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 62, y: 48.5, label: "穆沃" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 62, y: 48.5, label: "穆沃" }
     - { kind: circle, class: bf-point, x: 58, y: 34, r: 1.3 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 31.5, label: "穆斯克龙" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 31.5, label: "穆斯克龙" }
     - { kind: circle, class: bf-point, x: 54, y: 38, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 52, y: 39, label: "龙克" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 52, y: 39, label: "龙克" }
     - { kind: circle, class: bf-point, x: 56, y: 36, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 58, y: 36.5, label: "阿吕安" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 58, y: 36.5, label: "阿吕安" }
     - { kind: circle, class: bf-point, x: 68, y: 32, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 70, y: 33, label: "多蒂尼" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 70, y: 33, label: "多蒂尼" }
     - { kind: circle, class: bf-point, x: 70, y: 30, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 71.5, y: 30.5, label: "埃斯皮埃尔" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 71.5, y: 30.5, label: "埃斯皮埃尔" }
     - { kind: circle, class: bf-point, x: 72, y: 24, r: 1.4 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 25, label: "科特赖克" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 25, label: "科特赖克" }
     - { kind: circle, class: bf-point, x: 72, y: 20, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 72, y: 17.5, label: "厄勒/北关" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 72, y: 17.5, label: "厄勒/北关" }
     - { kind: circle, class: bf-point, x: 66, y: 28, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 64, y: 29, label: "阿尔贝克" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 64, y: 29, label: "阿尔贝克" }
     - { kind: circle, class: bf-point, x: 64, y: 28, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 65.5, y: 27, label: "韦尔维克" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 65.5, y: 27, label: "韦尔维克" }
     - { kind: circle, class: bf-point, x: 62, y: 16, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 64, y: 17, label: "梅嫩" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 64, y: 17, label: "梅嫩" }
     - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 82, y: 31.5, label: "威廉斯" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 82, y: 31.5, label: "威廉斯" }
     - { kind: circle, class: bf-point, x: 88, y: 40, r: 0.9 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 86, y: 41, label: "拉曼" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 86, y: 41, label: "拉曼" }
     - { kind: circle, class: bf-point, x: 90, y: 42, r: 1.4 }
-    - { kind: text, class: "bf-lbl-strong bf-lbl-r", x: 92, y: 43, label: "图尔奈" }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 92, y: 43, label: "图尔奈" }
     - { kind: circle, class: bf-point, x: 82, y: 36, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 82, y: 33.5, label: "坦普勒沃/唐普勒夫" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 82, y: 33.5, label: "坦普勒沃/唐普勒夫" }
     - { kind: circle, class: bf-point, x: 84, y: 38, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 84, y: 40.5, label: "布兰丹" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 84, y: 40.5, label: "布兰丹" }
     - { kind: circle, class: bf-point, x: 86, y: 38, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 87, y: 37, label: "拉夸塞特高地" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 87, y: 37, label: "拉夸塞特高地" }
     - { kind: circle, class: bf-point, x: 84, y: 36, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 82, y: 35, label: "布尔丹高地" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 82, y: 35, label: "布尔丹高地" }
     - { kind: circle, class: bf-point, x: 80, y: 42, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 80, y: 44.5, label: "弗鲁瓦耶讷" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 80, y: 44.5, label: "弗鲁瓦耶讷" }
     - { kind: circle, class: bf-point, x: 85, y: 42, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-t", x: 85, y: 39.5, label: "蓬塔尚" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 85, y: 39.5, label: "蓬塔尚" }
     - { kind: circle, class: bf-point, x: 84, y: 44, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 82, y: 45, label: "圣莱热" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 82, y: 45, label: "圣莱热" }
     - { kind: circle, class: bf-point, x: 84, y: 46, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 85, y: 47, label: "马尔坎" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 85, y: 47, label: "马尔坎" }
     - { kind: circle, class: bf-point, x: 88, y: 44, r: 0.8 }
-    - { kind: text, class: "bf-lbl bf-lbl-b", x: 88, y: 46.5, label: "圣马丁郊区" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 88, y: 46.5, label: "圣马丁郊区" }
     - { kind: circle, class: bf-point, x: 54, y: 8, r: 1.1 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 56, y: 9, label: "蒂尔特" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 56, y: 9, label: "蒂尔特" }
     - { kind: circle, class: bf-point, x: 48, y: 12, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-l", x: 46, y: 13, label: "鲁瑟拉勒" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 46, y: 13, label: "鲁瑟拉勒" }
     - { kind: circle, class: bf-point, x: 66, y: 6, r: 1.0 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 68, y: 7, label: "英格尔蒙斯特" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 68, y: 7, label: "英格尔蒙斯特" }
     - { kind: circle, class: bf-point, x: 70, y: 80, r: 1.2 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 72, y: 81, label: "卡托平原" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 72, y: 81, label: "卡托平原" }
     - { kind: circle, class: bf-point, x: 60, y: 94, r: 1.3 }
-    - { kind: text, class: "bf-lbl bf-lbl-r", x: 62, y: 95, label: "康布雷" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 62, y: 95, label: "康布雷" }
     # ===== 图廓 =====
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
-    - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 97, label: "0    10 km" }
     - { kind: polyline, class: bf-road, points: [[78,95],[88,95]] }
   phases:
     - date: "5月1日"
@@ -885,7 +885,7 @@ willems_courtrai_tourcoing_tournai:
       label: 图尔宽：苏昂四路合围
       note: "由于查尔斯大公癫痫发作，副官也未将联军参谋长马克的北进命令转交副将，塞尚查尔斯部及格吕松金斯基部纵队共2万9千人未及时支援鲁贝约克公爵。博诺师分两路纵队进攻鲁贝、拉努瓦。苏昂师分四路纵队——马克布朗旅自龙克、麦克唐纳旅自阿吕安、孔佩尔旅自穆斯克龙、蒂埃里/丹德尔斯/雅尔东旅自东侧穆斯克龙—科特赖克一线——南下合围图尔宽—鲁贝—穆沃一线约克公爵部联军，联军惨败，溃逃莱尔。克莱法特北撤鲁瑟拉勒。"
       shapes:
-        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 42, label: "查尔斯大公/金斯基未及时支援" }
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 42, label: "查尔斯大公/金斯基未及时支援" }
       units:
         - { side: A, x: 50, y: 58, w: 14, label: "博诺师", sub: "两路 · 攻鲁贝/拉努瓦" }
         - { side: A, x: 54, y: 38, w: 13, label: "马克布朗旅", sub: "自龙克" }
@@ -908,7 +908,7 @@ willems_courtrai_tourcoing_tournai:
       note: "丹德尔斯旅自科特赖克南侧沿科特赖克—图尔奈公路向图尔奈进攻，击退埃斯皮埃尔—圣莱热布舍部，布舍部撤往斯海尔德河东岸。麦克唐纳旅、雅尔东旅自阿尔贝克—圣莱热一线攻占蓬塔尚；蒂埃里旅自穆斯克龙进攻蓬塔尚西侧弗鲁瓦耶讷；孔佩尔旅自图尔宽—穆斯克龙一线进攻莱尔—内尚联军前哨线。中路博诺师自鲁贝—瓦特勒洛出发进攻唐普勒夫—布兰丹—拉夸塞特高地一线图尔奈西部中段防线；萨尔姆旅沿唐普勒夫进攻布尔丹高地。苏昂师北路纵队5旅及中路博诺师、南路奥斯坦牵制纵队合围弗鲁瓦耶讷—马尔坎—拉曼—圣马丁郊区一线图尔奈防线，未能攻破。傍晚约克公爵率福克斯旅及7个奥步兵营反攻蓬塔尚，麦克唐纳旅不敌北撤。夜间法军全线撤退。"
       shapes:
         - { kind: polyline, class: bf-front, points: [[80,42],[84,44],[86,40],[88,44],[84,46]] }
-        - { kind: text, class: "bf-lbl-sm bf-lbl-r", x: 76, y: 48, label: "图尔奈防线" }
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 76, y: 48, label: "图尔奈防线" }
       units:
         - { side: A, x: 72, y: 26, w: 14, label: "丹德尔斯旅", sub: "科特赖克南侧→图尔奈" }
         - { side: B, x: 84, y: 44, w: 13, label: "布舍部", sub: "埃斯皮埃尔—圣莱热" }
