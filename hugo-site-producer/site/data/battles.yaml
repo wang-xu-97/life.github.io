@@ -16,11 +16,11 @@ valmy:
     - { kind: polygon, class: bf-ridge, points: [[9,97],[70,54],[77,60],[15,100]] }
     - { kind: polyline, class: bf-road, points: [[98,14],[88,25],[79,37],[72,49]] }
     - { kind: polyline, class: bf-front, points: [[14,84],[26,77],[36,71],[47,65],[53,61],[57,60],[61,58]] }
-    - { kind: circle, class: bf-point, x: 63, y: 45, r: 1.1 }
     - { kind: text, rank: 1, class: bf-lbl, x: 3, y: 52, label: "阿戈讷林区" }
     - { kind: text, rank: 2, class: bf-lbl, x: 30, y: 88, label: "瓦尔米高地" }
-    - { kind: text, rank: 3, class: bf-lbl-strong, x: 57, y: 70, label: "瓦尔米村" }
-    - { kind: text, rank: 3, class: bf-lbl-strong, x: 66, y: 48, label: "瓦尔米磨坊" }
+    - { kind: text, rank: 1, class: bf-lbl, x: 57, y: 70, label: "瓦尔米村" }
+    - { kind: circle, class: bf-point, x: 66, y: 48, r: 0.9 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-b", x: 70, y: 50, label: "瓦尔米磨坊" }
   units:
     - { side: A, x: 10, y: 76, w: 15, label: "法军 左翼", sub: "迪穆里埃" }
     - { side: A, x: 28, y: 67, w: 15, label: "法军 中军", sub: "凯勒曼" }
@@ -44,7 +44,7 @@ jemappes:
     - { kind: polygon, class: bf-ridge, points: [[10,46],[88,20],[94,28],[16,56]] }
     - { kind: polyline, class: bf-front, points: [[18,42],[38,35],[58,30],[78,25]] }
     - { kind: circle, class: bf-point, x: 52, y: 46, r: 1.1 }
-    - { kind: text, rank: 3, class: bf-lbl-strong, x: 55, y: 47, label: "热马普村" }
+    - { kind: text, rank: 2, class: bf-lbl, x: 55, y: 47, label: "热马普村" }
     - { kind: text, rank: 2, class: bf-lbl, x: 24, y: 13, label: "奥军 克莱法特" }
   units:
     - { side: A, x: 12, y: 76, w: 15, label: "法军 左翼", sub: "贝阿尔诺" }
@@ -66,7 +66,7 @@ mouscron_landrecies:
   legendA: 法军
   legendB: 反法联军
   verdict: 法军赢得穆斯克龙；联军攻占朗德雷西
-  note: 西北方向，苏哈姆、莫罗、米肖、麦克唐纳等部沿利斯河与科特赖克—穆斯克龙—梅嫩一线展开，击退克莱法特、布舍、奥因豪森等部；东南方向，奥兰治亲王荷奥联军围困朗德雷西，击溃沙皮伊解围部队，4月30日守军投降。
+  note: 西北方向，苏昂、莫罗、米肖、麦克唐纳等部沿利斯河与科特赖克—穆斯克龙—梅嫩一线展开，击退克莱法特、布舍、奥因豪森等部；东南方向，奥兰治亲王荷奥联军围困朗德雷西，击溃沙皮伊解围部队，4月30日守军投降。
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[14,48],[26,45],[37,43],[45,40],[55,34],[63,29],[75,21],[92,10]] }
@@ -137,8 +137,8 @@ mouscron_landrecies:
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 76, y: 98, label: "吉斯" }
     # ===== 图廓 =====
     - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
-    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 10, y: 97, label: "0        20 km" }
-    - { kind: polyline, class: bf-road, points: [[10,95],[32,95]] }
+    # - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 10, y: 97, label: "0        20 km" }
+    # - { kind: polyline, class: bf-road, points: [[10,95],[32,95]] }
   phases:
     - date: "4月17日"
       label: 朗德雷西：牵制康布雷
@@ -196,11 +196,11 @@ mouscron_landrecies:
         - { from: [73,44], to: [73,62], type: attack, label: "③ 南下驰援", lx: 75, ly: 52 }
     - date: "4月24日"
       label: 穆斯克龙：三路出发 / 朗德雷西：维莱昂科希
-      note: "米肖师自敦刻尔克向尼乌波特和伊普尔推进；莫罗师自卡塞尔沿利斯河北岸东进；苏哈姆师自里尔沿利斯河南岸向东北科特赖克推进。同日，奥托英奥轻骑兵在维莱昂科希突袭沙皮伊部。"
+      note: "米肖师自敦刻尔克向尼乌波特和伊普尔推进；莫罗师自卡塞尔沿利斯河北岸东进；苏昂师自里尔沿利斯河南岸向东北科特赖克推进。同日，奥托英奥轻骑兵在维莱昂科希突袭沙皮伊部。"
       units:
         - { side: A, x: 8, y: 12, w: 12, label: "米肖师", sub: "12,000 · 敦刻尔克" }
         - { side: A, x: 15, y: 31, w: 12, label: "莫罗师", sub: "21,000 · 卡塞尔" }
-        - { side: A, x: 49, y: 43, w: 12, label: "苏哈姆师", sub: "约31,000 · 里尔" }
+        - { side: A, x: 49, y: 43, w: 12, label: "苏昂师", sub: "约31,000 · 里尔" }
         - { side: B, x: 78, y: 74, w: 15, label: "奥托英奥轻骑兵", sub: "约400骑" }
         - { side: A, x: 66, y: 78, w: 13, label: "沙皮伊部", sub: "溃散" }
       arrows:
@@ -212,12 +212,12 @@ mouscron_landrecies:
         - { from: [66,78], to: [62,76], type: retreat, label: "⑥ 溃退康布雷", lx: 60, ly: 81 }
     - date: "4月26日"
       label: 穆斯克龙：攻占科特赖克与高地 / 朗德雷西：沙皮伊惨败
-      note: "苏哈姆迅速攻占科特赖克，迫使布舍部1,500人撤退；麦克唐纳部15,000人攻占穆斯克龙高地后留贝尔坦旅4,000人驻守，主力撤回科特赖克与苏哈姆会合。朗德雷西方向，沙皮伊再集3万分南北两路趁晨雾进攻卡托山脊奥托部，因一字横队暴露北翼缺口，奥托以19个英奥骑兵中队迂回左翼后方，沙皮伊全线溃退康布雷并被俘；费郎第2师4.5万人自吉斯沿瓦兹河北上进攻金斯基、贝勒加德部，傍晚闻败撤退。溃兵撤回康布雷后，圣茹思特、勒巴通过革命法庭处决约150人。"
+      note: "苏昂迅速攻占科特赖克，迫使布舍部1,500人撤退；麦克唐纳部15,000人攻占穆斯克龙高地后留贝尔坦旅4,000人驻守，主力撤回科特赖克与苏昂会合。朗德雷西方向，沙皮伊再集3万分南北两路趁晨雾进攻卡托山脊奥托部，因一字横队暴露北翼缺口，奥托以19个英奥骑兵中队迂回左翼后方，沙皮伊全线溃退康布雷并被俘；费郎第2师4.5万人自吉斯沿瓦兹河北上进攻金斯基、贝勒加德部，傍晚闻败撤退。溃兵撤回康布雷后，圣茹思特、勒巴通过革命法庭处决约150人。"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 54, y: 86, label: "断头台处决 ~150" }
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 70, label: "沙皮伊被俘" }
       units:
-        - { side: A, x: 58, y: 28, w: 12, label: "苏哈姆师", sub: "攻占科特赖克" }
+        - { side: A, x: 58, y: 28, w: 12, label: "苏昂师", sub: "攻占科特赖克" }
         - { side: B, x: 65, y: 23, w: 10, label: "布舍部", sub: "1,500 · 撤退" }
         - { side: A, x: 56, y: 34, w: 13, label: "麦克唐纳部", sub: "15,000" }
         - { side: A, x: 61, y: 32, w: 12, label: "贝尔坦旅", sub: "4,000 · 驻守" }
@@ -258,11 +258,11 @@ mouscron_landrecies:
         - { from: [73,62], to: [61,32], type: attack, label: "③ 克莱法特返回", lx: 76, ly: 48 }
         - { from: [88,84], to: [93,79], type: attack, label: "④ 炮击朗德雷西", lx: 86, ly: 80 }
     - date: "4月29日"
-      label: 穆斯克龙：苏哈姆强攻
-      note: "苏哈姆部以正面、东翼两路纵队强攻穆斯克龙，击溃奥军防线；克莱法特部溃退多蒂尼，随后撤往埃斯皮埃尔。"
+      label: 穆斯克龙：苏昂强攻
+      note: "苏昂部以正面、东翼两路纵队强攻穆斯克龙，击溃奥军防线；克莱法特部溃退多蒂尼，随后撤往埃斯皮埃尔。"
       units:
-        - { side: A, x: 58, y: 30, w: 12, label: "苏哈姆 正面纵队", sub: "强攻" }
-        - { side: A, x: 65, y: 30, w: 12, label: "苏哈姆 东翼纵队", sub: "强攻" }
+        - { side: A, x: 58, y: 30, w: 12, label: "苏昂 正面纵队", sub: "强攻" }
+        - { side: A, x: 65, y: 30, w: 12, label: "苏昂 东翼纵队", sub: "强攻" }
         - { side: B, x: 61, y: 32, w: 12, label: "克莱法特部", sub: "奥军防线" }
       arrows:
         - { from: [58,30], to: [61,32], type: attack, label: "① 正面", lx: 55, ly: 27 }
@@ -289,7 +289,7 @@ willems_courtrai_tourcoing_tournai:
   legendA: 法军
   legendB: 反法联军
   verdict: 法军赢得威廉斯、科特赖克与图尔宽；图尔奈城下法军进攻受挫后撤退
-  note: 约克公爵部先自卡托平原转向图尔奈并接管该城，克莱法特部推进至科特赖克北面。5月10日法军多路向图尔奈—科特赖克方向推进，在威廉斯、巴希、拉曼、多蒂尼、厄勒等地与联军激战；5月11日苏哈姆、旺达姆、麦克唐纳等部反攻克莱法特，迫其北撤蒂尔特。5月17—18日图尔宽方向，奥托攻占莱尔、瓦特勒洛、图尔宽，约克攻占鲁贝；苏昂集中北方军四路南下合围图尔宽—鲁贝—穆沃一线约克部，联军溃逃莱尔，克莱法特北撤鲁瑟拉勒。5月22日法军多路进攻图尔奈，一度夺取蓬塔尚、弗鲁瓦耶讷等要点，但未能攻破图尔奈防线；傍晚约克反攻蓬塔尚得手，法军夜间全线撤退。
+  note: 约克公爵部先自卡托平原转向图尔奈并接管该城，克莱法特部推进至科特赖克北面。5月10日法军多路向图尔奈—科特赖克方向推进，在威廉斯、巴希、拉曼、多蒂尼、厄勒等地与联军激战；5月11日苏昂、旺达姆、麦克唐纳等部反攻克莱法特，迫其北撤蒂尔特。5月17—18日图尔宽方向，奥托攻占莱尔、瓦特勒洛、图尔宽，约克攻占鲁贝；苏昂集中北方军四路南下合围图尔宽—鲁贝—穆沃一线约克部，联军溃逃莱尔，克莱法特北撤鲁瑟拉勒。5月22日法军多路进攻图尔奈，一度夺取蓬塔尚、弗鲁瓦耶讷等要点，但未能攻破图尔奈防线；傍晚约克反攻蓬塔尚得手，法军夜间全线撤退。
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[8, 37], [19, 34], [34.5, 30], [48, 27], [61, 23], [76, 15], [92, 6]] }
@@ -392,8 +392,8 @@ willems_courtrai_tourcoing_tournai:
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 52, y: 95, label: "康布雷" }
     # ===== 图廓 =====
     - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
-    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 71, y: 98, label: "0          10 km" }
-    - { kind: polyline, class: bf-road, points: [[71, 96], [97, 96]] }
+    # - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 71, y: 98, label: "0          10 km" }
+    # - { kind: polyline, class: bf-road, points: [[71, 96], [97, 96]] }
 
   phases:
     - date: "5月1日"
@@ -409,24 +409,23 @@ willems_courtrai_tourcoing_tournai:
       note: "约克部接管图尔奈；克莱法特部增兵至19,000人，推进至科特赖克北面。"
       units:
         - { side: B, x: 84, y: 73, w: 14, label: "约克部", sub: "接管图尔奈" }
-        - { side: B, x: 56, y: 15, w: 16, label: "克莱法特部", sub: "19,000 · 科特赖克北面" }
+        - { side: B, x: 76, y: 12, w: 16, label: "克莱法特部", sub: "19,000 · 科特赖克北面" }
         - { side: A, x: 61, y: 23, w: 12, label: "科特赖克法军", sub: "守军" }
       arrows:
-        - { from: [84, 79], to: [84, 74.5], type: attack, label: "① 接管", lx: 87, ly: 77 }
-        - { from: [74, 12], to: [57.5, 14.5], type: attack, label: "② 推进科特赖克北面", lx: 66, ly: 11 }
+        - { from: [74, 12], to: [57.5, 14.5], type: attack, label: "推进科特赖克北面", lx: 66, ly: 11 }
 
     - date: "5月8日"
       label: 博诺推进梅郎图瓦
       note: "康布雷博诺师20,000人推进至里尔东南梅郎图瓦。"
       units:
-        - { side: A, x: 40.5, y: 81, w: 16, label: "博诺师", sub: "20,000 · 梅郎图瓦" }
+        - { side: A, x: 54, y: 94, w: 16, label: "博诺师", sub: "20,000 · 梅郎图瓦" }
         - { side: B, x: 84, y: 73, w: 14, label: "约克部", sub: "图尔奈" }
       arrows:
         - { from: [54, 93], to: [41.5, 82], type: attack, label: "① 自康布雷推进", lx: 40, ly: 90 }
 
     - date: "5月10日"
       label: 威廉斯战役
-      note: "奥斯坦旅6,000人向东南锡苏万途中，在巴希被冯·采尔廷部考尼茨第20步兵团阻击。博诺师渡过马克河占领格吕松和康凡昂配韦勒；约克部威廉·哈考特16个骑兵中队潜入拉曼低地绕击博诺右翼，被法军以空心方阵倚靠农田垄沟击退多次冲锋，博诺师撤退北面威廉斯村。孔佩尔旅推进至拉努瓦；蒂埃里旅推向莱尔、内尚；苏哈姆师分遣队自穆斯克龙进攻多蒂尼，被布舍部击退回穆斯克龙；克莱法特于科特赖克北郊厄勒击退旺达姆旅，进入科特赖克北关扎营。"
+      note: "奥斯坦旅6,000人向东南锡苏万途中，在巴希被冯·采尔廷部考尼茨第20步兵团阻击。博诺师渡过马克河占领格吕松和康凡昂配韦勒；约克部威廉·哈考特16个骑兵中队潜入拉曼低地绕击博诺右翼，被法军以空心方阵倚靠农田垄沟击退多次冲锋，博诺师撤退北面威廉斯村。孔佩尔旅推进至拉努瓦；蒂埃里旅推向莱尔、内尚；苏昂师分遣队自穆斯克龙进攻多蒂尼，被布舍部击退回穆斯克龙；克莱法特于科特赖克北郊厄勒击退旺达姆旅，进入科特赖克北关扎营。"
       units:
         - { side: A, x: 52, y: 82, w: 14, label: "奥斯坦旅", sub: "6,000 · 向锡苏万" }
         - { side: B, x: 59, y: 85, w: 16, label: "冯·采尔廷部", sub: "考尼茨第20步兵团 · 巴希" }
@@ -434,7 +433,7 @@ willems_courtrai_tourcoing_tournai:
         - { side: B, x: 72.5, y: 68, w: 16, label: "哈考特骑兵", sub: "16个骑兵中队 · 拉曼低地" }
         - { side: A, x: 49, y: 60, w: 14, label: "孔佩尔旅", sub: "里尔东侧营地 · 拉努瓦" }
         - { side: A, x: 44, y: 47, w: 14, label: "蒂埃里旅", sub: "图尔宽 · 莱尔/内尚" }
-        - { side: A, x: 52.5, y: 42, w: 14, label: "苏哈姆分遣队", sub: "自穆斯克龙" }
+        - { side: A, x: 52.5, y: 42, w: 14, label: "苏昂分遣队", sub: "自穆斯克龙" }
         - { side: B, x: 68.5, y: 45, w: 12, label: "布舍部", sub: "多蒂尼" }
         - { side: A, x: 59, y: 21, w: 13, label: "旺达姆旅", sub: "科特赖克北郊" }
         - { side: B, x: 55.5, y: 16, w: 14, label: "克莱法特部", sub: "厄勒/科特赖克北关" }
@@ -446,12 +445,12 @@ willems_courtrai_tourcoing_tournai:
         - { from: [24, 66.5], to: [49.5, 59.5], type: attack, label: "⑤ 孔佩尔至拉努瓦", lx: 33, ly: 61 }
         - { from: [43.5, 46.5], to: [57, 54.5], type: attack, label: "⑥ 蒂埃里至莱尔/内尚", lx: 47, ly: 54 }
         - { from: [54, 42.5], to: [67, 44.5], type: attack, label: "⑦ 攻多蒂尼", lx: 60, ly: 41 }
-        - { from: [67, 45.5], to: [54, 43], type: retreat, label: "⑧ 被击退回穆斯克龙", lx: 60, ly: 48 }
+        - { from: [67, 45.5], to: [54, 43], type: retreat, label: "⑧ 苏昂部被击退回穆斯克龙", lx: 60, ly: 48 }
         - { from: [56, 17.5], to: [58.5, 20.5], type: attack, label: "⑨ 克莱法特击退旺达姆", lx: 64, ly: 19 }
 
     - date: "5月11日"
       label: 科特赖克战役
-      note: "阿尔贝克苏哈姆丹德尔斯旅、温特旅北上会合科特赖克旺达姆旅反攻克莱法特；麦克唐纳旅、马尔布朗克旅从梅嫩向东北绕击克莱法特右后；克莱法特连夜北撤蒂尔特。"
+      note: "阿尔贝克苏昂丹德尔斯旅、温特旅北上会合科特赖克旺达姆旅反攻克莱法特；麦克唐纳旅、马尔布朗克旅从梅嫩向东北绕击克莱法特右后；克莱法特连夜北撤蒂尔特。"
       units:
         - { side: A, x: 54.5, y: 34, w: 16, label: "丹德尔斯旅、温特旅", sub: "阿尔贝克 · 北上会合" }
         - { side: A, x: 61, y: 23, w: 13, label: "旺达姆旅", sub: "科特赖克" }
@@ -545,3 +544,90 @@ willems_courtrai_tourcoing_tournai:
         - { from: [82.5, 69], to: [80.5, 67], type: attack, label: "⑩ 约克反攻蓬塔尚", lx: 86, ly: 65 }
         - { from: [79.5, 66], to: [56, 35.5], type: retreat, label: "⑪ 麦克唐纳旅北撤", lx: 64, ly: 43 }
         - { from: [74, 73.5], to: [48, 55], type: retreat, label: "⑫ 夜间法军全线撤退", lx: 58, ly: 75 }
+
+
+russo_polish_1792_north_may:
+  title: 1792年5月俄波战争 · 北路战役
+  date: "1792-05-22/31"
+  place: 立陶宛—白俄罗斯 · 维尔纽斯—明斯克方向
+  legendA: 俄军
+  legendB: 立陶宛军
+  verdict: 俄军北路四路推进，攻占明斯克
+  note: 5月22日俄军北路四路纵队越过波俄边界，分头向维尔纽斯和明斯克推进；25日北翼谢尔盖·多尔戈鲁科夫部在奥普萨击退立陶宛边防骑兵；31日鲍里斯·梅林部与伊万·费尔森部攻占明斯克，守军向斯托尔普采和米尔撤退。
+  shapes:
+    # ===== 边界 =====
+    - { kind: polyline, class: bf-front, level: 3, points: [[80,4],[76,20],[72,36],[68,52],[64,68],[60,84],[56,96]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 78, y: 8, label: "波俄边界" }
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[16,8],[20,20],[24,32],[28,44],[32,56],[36,68],[40,80]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 18, y: 14, label: "内里斯河" }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[78,12],[66,18],[54,24],[42,28],[30,30],[24,30]] }
+    - { kind: polyline, class: bf-road, points: [[74,40],[66,48],[58,54],[52,58]] }
+    - { kind: polyline, class: bf-road, points: [[52,58],[48,62],[42,68]] }
+    - { kind: polyline, class: bf-road, points: [[42,68],[38,72],[36,74]] }
+    - { kind: polyline, class: bf-road, points: [[24,30],[28,26],[34,22]] }
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 24, y: 30, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 22, y: 31, label: "维尔纽斯" }
+    - { kind: circle, class: bf-point, x: 34, y: 22, r: 1.0 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 36, y: 23, label: "奥普萨" }
+    - { kind: circle, class: bf-point, x: 52, y: 58, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 54, y: 59, label: "明斯克" }
+    - { kind: circle, class: bf-point, x: 42, y: 68, r: 0.9 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 40, y: 69, label: "斯托尔普采" }
+    - { kind: circle, class: bf-point, x: 36, y: 74, r: 0.9 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 34, y: 75, label: "米尔" }
+    # ===== 图廓 =====
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+
+  phases:
+    - date: "5月22日"
+      label: 俄军四路越界
+      note: "俄军北路四路纵队越过波俄边界，分头向维尔纽斯和明斯克方向推进：北翼谢尔盖·多尔戈鲁科夫部指向维尔纽斯东北，中北尤里·多尔戈鲁科夫部指向维尔纽斯，中路鲍里斯·梅林部指向明斯克，南翼伊万·费尔森部指向明斯克以南。"
+      units:
+        - { side: A, x: 72, y: 16, w: 15, label: "谢尔盖·多尔戈鲁科夫部", sub: "北翼 · 向维尔纽斯东北" }
+        - { side: A, x: 68, y: 30, w: 15, label: "尤里·多尔戈鲁科夫部", sub: "中北 · 向维尔纽斯" }
+        - { side: A, x: 66, y: 44, w: 14, label: "鲍里斯·梅林部", sub: "中路 · 向明斯克" }
+        - { side: A, x: 64, y: 58, w: 14, label: "伊万·费尔森部", sub: "南翼 · 向明斯克以南" }
+        - { side: B, x: 24, y: 30, w: 14, label: "维尔纽斯守军", sub: "立陶宛军" }
+        - { side: B, x: 52, y: 58, w: 14, label: "明斯克守军", sub: "立陶宛军" }
+      arrows:
+        - { from: [74,14], to: [36,24], type: attack, level: 1, label: "① 谢尔盖部向维尔纽斯东北", lx: 50, ly: 12 }
+        - { from: [68,30], to: [28,32], type: attack, level: 2, label: "② 尤里部向维尔纽斯", lx: 46, ly: 36 }
+        - { from: [66,44], to: [54,56], type: attack, level: 1, label: "③ 梅林部向明斯克", lx: 58, ly: 46 }
+        - { from: [64,58], to: [54,62], type: attack, level: 2, label: "④ 费尔森部向明斯克以南", lx: 58, ly: 64 }
+
+    - date: "5月25日"
+      label: 奥普萨接触战
+      note: "俄军北翼谢尔盖·多尔戈鲁科夫部在维尔纽斯东北奥普萨与立陶宛边防骑兵发生接触战，立陶宛军寡不敌众，向西南撤退。其余各路继续向维尔纽斯与明斯克推进。"
+      units:
+        - { side: A, x: 36, y: 24, w: 15, label: "谢尔盖·多尔戈鲁科夫部", sub: "奥普萨接触战" }
+        - { side: B, x: 40, y: 26, w: 13, label: "立陶宛边防骑兵", sub: "寡不敌众" }
+        - { side: A, x: 52, y: 34, w: 15, label: "尤里·多尔戈鲁科夫部", sub: "继续向维尔纽斯" }
+        - { side: A, x: 60, y: 50, w: 14, label: "鲍里斯·梅林部", sub: "继续向明斯克" }
+        - { side: A, x: 60, y: 60, w: 14, label: "伊万·费尔森部", sub: "向明斯克以南" }
+        - { side: B, x: 24, y: 30, w: 14, label: "维尔纽斯守军", sub: "立陶宛军" }
+        - { side: B, x: 52, y: 58, w: 14, label: "明斯克守军", sub: "立陶宛军" }
+      arrows:
+        - { from: [44,22], to: [38,24], type: attack, level: 1, label: "① 奥普萨接触战", lx: 44, ly: 18 }
+        - { from: [40,28], to: [30,38], type: retreat, level: 3, label: "② 立陶宛骑兵向西南撤退", lx: 32, ly: 34 }
+        - { from: [52,34], to: [30,32], type: attack, level: 2 }
+        - { from: [60,50], to: [54,56], type: attack, level: 2 }
+
+    - date: "5月31日"
+      label: 俄军攻占明斯克
+      note: "鲍里斯·梅林部与伊万·费尔森部攻占明斯克；明斯克立陶宛守军向西南方向的斯托尔普采和米尔撤退。北翼谢尔盖·多尔戈鲁科夫部已进至维尔纽斯附近，中北尤里·多尔戈鲁科夫部向维尔纽斯施加压力。"
+      units:
+        - { side: A, x: 52, y: 58, w: 14, label: "鲍里斯·梅林部", sub: "攻占明斯克" }
+        - { side: A, x: 56, y: 62, w: 14, label: "伊万·费尔森部", sub: "攻占明斯克以南" }
+        - { side: B, x: 46, y: 64, w: 13, label: "明斯克守军", sub: "向斯托尔普采撤退" }
+        - { side: B, x: 40, y: 72, w: 13, label: "明斯克守军", sub: "向米尔撤退" }
+        - { side: A, x: 36, y: 26, w: 15, label: "谢尔盖·多尔戈鲁科夫部", sub: "维尔纽斯东北" }
+        - { side: A, x: 30, y: 32, w: 15, label: "尤里·多尔戈鲁科夫部", sub: "向维尔纽斯" }
+        - { side: B, x: 24, y: 30, w: 14, label: "维尔纽斯守军", sub: "立陶宛军" }
+      arrows:
+        - { from: [58,56], to: [54,58], type: attack, level: 1, label: "① 梅林部攻占明斯克", lx: 62, ly: 54 }
+        - { from: [60,62], to: [56,60], type: attack, level: 1, label: "② 费尔森部攻占明斯克以南", lx: 62, ly: 66 }
+        - { from: [48,62], to: [42,68], type: retreat, level: 3, label: "③ 守军向斯托尔普采撤退", lx: 44, ly: 60 }
+        - { from: [44,64], to: [36,74], type: retreat, level: 3, label: "④ 守军向米尔撤退", lx: 38, ly: 68 }
