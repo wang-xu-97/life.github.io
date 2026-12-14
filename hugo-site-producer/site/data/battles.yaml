@@ -1,6 +1,6 @@
 # 作战示意图数据（battle 短代码用）
 # 坐标是 0–100 的画布百分比：x/y 左上角、w 宽度；箭头 from/to 为点坐标。
-# kind 支持 polygon / polyline / circle / text；class 可用 bf-ridge、bf-forest、bf-front、bf-road、bf-lbl、bf-lbl-strong。
+# kind 支持 polygon / polyline / circle / text；class 可用 bf-ridge、bf-forest、bf-front、bf-road、bf-lbl、bf-lbl。
 # 新增战役：复制一段，改 key（preset 名）即可。
 
 valmy:
@@ -102,7 +102,7 @@ mouscron_landrecies:
     - { kind: circle, class: bf-point, x: 55, y: 38, r: 1.0 }
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 53, y: 38.5, label: "图尔宽" }
     - { kind: circle, class: bf-point, x: 59, y: 35, r: 1.2 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 61, y: 35.5, label: "穆斯克龙" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 61, y: 35.5, label: "穆斯克龙" }
     - { kind: circle, class: bf-point, x: 63, y: 29, r: 1.2 }
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 65, y: 29.5, label: "科特赖克" }
     - { kind: circle, class: bf-point, x: 55, y: 34, r: 1.1 }
@@ -118,7 +118,7 @@ mouscron_landrecies:
     - { kind: circle, class: bf-point, x: 70, y: 37, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 72, y: 38, label: "埃斯皮埃尔" }
     - { kind: circle, class: bf-point, x: 61, y: 72, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 59, y: 73, label: "康布雷" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 59, y: 73, label: "康布雷" }
     - { kind: circle, class: bf-point, x: 86, y: 81, r: 1.0 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 84, y: 82, label: "卡蒂永" }
     - { kind: circle, class: bf-point, x: 88, y: 79, r: 0.9 }
@@ -130,7 +130,7 @@ mouscron_landrecies:
     - { kind: circle, class: bf-point, x: 88, y: 70, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 86, y: 70.5, label: "普勒欧布瓦" }
     - { kind: circle, class: bf-point, x: 91, y: 73, r: 1.6 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 93, y: 73.5, label: "朗德雷西" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 93, y: 73.5, label: "朗德雷西" }
     - { kind: circle, class: bf-point, x: 71, y: 72.5, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 71, y: 70, label: "维莱昂科希" }
     - { kind: circle, class: bf-point, x: 78, y: 97, r: 1.1 }
@@ -273,7 +273,7 @@ mouscron_landrecies:
       label: 梅嫩突围 / 朗德雷西投降
       note: "夜，梅嫩守军哈默斯坦、朗贝斯克部突围逃脱，北撤至布鲁日和根特防线。朗德雷西守军鲁朗部投降。"
       shapes:
-        - { kind: text, rank: 3, class: "bf-lbl-strong bf-lbl-t", x: 86, y: 76, label: "4月30日 朗德雷西投降" }
+        - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 86, y: 76, label: "4月30日 朗德雷西投降" }
       units:
         - { side: B, x: 55, y: 27, w: 14, label: "梅嫩守军", sub: "哈默斯坦、朗贝斯克" }
         - { side: A, x: 91, y: 73, w: 13, label: "鲁朗守军", sub: "投降" }
@@ -325,7 +325,7 @@ willems_courtrai_tourcoing_tournai:
     - { kind: circle, class: bf-point, x: 51, y: 59, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 49, y: 60, label: "拉努瓦" }
     - { kind: circle, class: bf-point, x: 42, y: 46, r: 1.6 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 42, y: 43.5, label: "图尔宽" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 42, y: 43.5, label: "图尔宽" }
     - { kind: circle, class: bf-point, x: 58, y: 55, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 60, y: 55.5, label: "莱尔" }
     - { kind: circle, class: bf-point, x: 61.5, y: 59, r: 0.9 }
@@ -337,7 +337,7 @@ willems_courtrai_tourcoing_tournai:
     - { kind: circle, class: bf-point, x: 38, y: 50, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 36, y: 51, label: "穆沃" }
     - { kind: circle, class: bf-point, x: 52.5, y: 42, r: 1.3 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 54.5, y: 42.5, label: "穆斯克龙" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 54.5, y: 42.5, label: "穆斯克龙" }
     - { kind: circle, class: bf-point, x: 34.5, y: 39.5, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 32.5, y: 40.5, label: "龙克" }
     - { kind: circle, class: bf-point, x: 36, y: 33, r: 0.8 }
@@ -347,7 +347,7 @@ willems_courtrai_tourcoing_tournai:
     - { kind: circle, class: bf-point, x: 79, y: 46.5, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 81, y: 47, label: "埃斯皮埃尔" }
     - { kind: circle, class: bf-point, x: 61, y: 23, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 63, y: 24, label: "科特赖克" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 63, y: 24, label: "科特赖克" }
     - { kind: circle, class: bf-point, x: 55.5, y: 17, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 53.5, y: 18, label: "厄勒/北关" }
     - { kind: circle, class: bf-point, x: 54.5, y: 34, r: 0.9 }
@@ -361,7 +361,7 @@ willems_courtrai_tourcoing_tournai:
     - { kind: circle, class: bf-point, x: 72.5, y: 68, r: 0.9 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 73, y: 65.5, label: "拉曼" }
     - { kind: circle, class: bf-point, x: 84, y: 73, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 86, y: 73.5, label: "图尔奈" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 86, y: 73.5, label: "图尔奈" }
     - { kind: circle, class: bf-point, x: 64.5, y: 64, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 64.5, y: 61.5, label: "坦普勒沃/唐普勒夫" }
     - { kind: circle, class: bf-point, x: 69.5, y: 68.5, r: 0.8 }
@@ -569,11 +569,11 @@ russo_polish_1792_north_may:
     - { kind: polyline, class: bf-road, points: [[24,30],[28,26],[34,22]] }
     # ===== 城镇与要点 =====
     - { kind: circle, class: bf-point, x: 24, y: 30, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 22, y: 31, label: "维尔纽斯" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 22, y: 31, label: "维尔纽斯" }
     - { kind: circle, class: bf-point, x: 34, y: 22, r: 1.0 }
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 36, y: 23, label: "奥普萨" }
     - { kind: circle, class: bf-point, x: 52, y: 58, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 54, y: 59, label: "明斯克" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 54, y: 59, label: "明斯克" }
     - { kind: circle, class: bf-point, x: 42, y: 68, r: 0.9 }
     - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 40, y: 69, label: "斯托尔普采" }
     - { kind: circle, class: bf-point, x: 36, y: 74, r: 0.9 }
@@ -665,11 +665,11 @@ borushkivtsi_1792:
     - { kind: circle, class: bf-point, x: 56, y: 30, r: 0.8 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 56, y: 27.5, label: "恰尔托里亚" }
     - { kind: circle, class: bf-point, x: 24, y: 28, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 24, y: 25, label: "波翁内" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 24, y: 25, label: "波翁内" }
     - { kind: circle, class: bf-point, x: 20, y: 14, r: 0.9 }
     - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 22, y: 15, label: "卢巴尔" }
     - { kind: circle, class: bf-point, x: 10, y: 48, r: 1.1 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 12, y: 49, label: "扎斯瓦夫" }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 12, y: 49, label: "扎斯瓦夫" }
     - { kind: circle, class: bf-point, x: 74, y: 44, r: 1.0 }
     - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 76, y: 45, label: "奥斯特罗波尔" }
     - { kind: circle, class: bf-point, x: 56, y: 42, r: 1.0 }
@@ -770,7 +770,6 @@ borushkivtsi_1792:
       arrows:
         - { from: [50, 54], to: [50, 62], type: retreat, level: 3, label: "① 俄军后撤高地南侧出发谷地", lx: 56, ly: 58 }
         - { from: [46, 40], to: [30, 34], type: retreat, level: 3, label: "② 波军撤往扎斯瓦夫", lx: 34, ly: 30 }
-
 borushkivtsi_zielence_1792:
   title: 博鲁什科夫采与杰伦采战役
   date: "1792-06-13/18"
@@ -778,44 +777,44 @@ borushkivtsi_zielence_1792:
   legendA: 俄军
   legendB: 波军
   verdict: 俄军击溃波军辎重队；杰伦采波军击退俄军后撤往扎斯瓦夫
-  note: 6月13—15日博鲁什科夫采方向，俄军两翼展开，托尔马索夫骑兵击溃维尔霍尔斯基辎重队，但波军主力退往波翁内后继续西撤扎斯瓦夫；6月18日杰伦采方向，莫尔科夫前卫进攻波军扎扬切克部，波尼亚托夫斯基主力支援，波军经炮战、骑兵反冲锋与左翼步兵反击击退俄军，俄军后撤出发谷地，波军撤往扎斯瓦夫。
+  note: 6月13—15日博鲁什科夫采方向，俄军两翼展开，托尔马索夫骑兵在捷列维奇卡河畔击溃维尔霍尔斯基辎重队，但波军主力退往波翁内后继续西撤扎斯瓦夫；6月18日杰伦采方向，莫尔科夫前卫自东南谷地进攻杰伦采高地的扎扬切克部，波尼亚托夫斯基主力支援，波军经炮战、骑兵反冲锋与左翼步兵反击击退俄军，俄军后撤出发谷地，波军撤往扎斯瓦夫。
   shapes:
     # ===== 水系 =====
-    - { kind: polyline, class: bf-river, points: [[30,6],[29,16],[28,26],[27,36],[26,46],[25,56],[24,68],[23,80]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 31, y: 20, label: "南布格河" }
-    - { kind: polyline, class: bf-river, points: [[40,36],[39,44],[38,52],[36,60],[34,68]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 41, y: 44, label: "捷列维奇卡河" }
-    - { kind: polyline, class: bf-river, points: [[70,34],[68,40],[66,46],[64,54]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 71, y: 40, label: "卢奇河" }
+    - { kind: polyline, class: bf-river, points: [[54,64],[55,56],[59,50],[67,44],[63,34],[64,25],[62,14]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 66, y: 18, label: "斯卢奇河" }
+    - { kind: polyline, class: bf-river, points: [[46,38],[50,30],[52,24],[56,16]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 48, y: 20, label: "霍莫拉河" }
+    - { kind: polyline, class: bf-river, points: [[64,45],[60,38],[57,33],[53,30]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 52, y: 36, label: "捷列维奇卡河" }
     # ===== 地形 =====
-    - { kind: polygon, class: bf-forest, points: [[46,54],[52,52],[54,58],[48,62]] }
-    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 50, y: 60, label: "森林湿地" }
+    - { kind: polygon, class: bf-forest, points: [[60,41],[65,40],[66,46],[61,47]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 67, y: 46, label: "森林湿地" }
     # ===== 道路 =====
-    - { kind: polyline, class: bf-road, points: [[80,16],[64,22],[56,30],[30,28]] }
-    - { kind: polyline, class: bf-road, points: [[74,44],[56,42],[44,50],[38,50],[30,40],[24,28]] }
-    - { kind: polyline, class: bf-road, points: [[24,28],[16,38],[10,48]] }
-    - { kind: polyline, class: bf-road, points: [[24,28],[22,22],[20,14]] }
+    - { kind: polyline, class: bf-road, points: [[88,30],[64,25],[52,24]] }
+    - { kind: polyline, class: bf-road, points: [[55,56],[56,50],[67,44],[63,34],[52,24]] }
+    - { kind: polyline, class: bf-road, points: [[67,44],[60,38],[52,24]] }
+    - { kind: polyline, class: bf-road, points: [[52,24],[36,25],[22,26],[12,24]] }
     # ===== 城镇与要点 =====
-    - { kind: circle, class: bf-point, x: 80, y: 16, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 82, y: 17, label: "丘德诺夫" }
-    - { kind: circle, class: bf-point, x: 64, y: 22, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 64, y: 19.5, label: "米罗波尔" }
-    - { kind: circle, class: bf-point, x: 56, y: 30, r: 0.8 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 56, y: 27.5, label: "恰尔托里亚" }
-    - { kind: circle, class: bf-point, x: 24, y: 28, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 24, y: 25, label: "波翁内" }
-    - { kind: circle, class: bf-point, x: 20, y: 14, r: 0.9 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 22, y: 15, label: "卢巴尔" }
-    - { kind: circle, class: bf-point, x: 10, y: 48, r: 1.1 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 12, y: 49, label: "扎斯瓦夫" }
-    - { kind: circle, class: bf-point, x: 16, y: 38, r: 1.3 }
-    - { kind: text, rank: 2, class: "bf-lbl-strong bf-lbl-t", x: 16, y: 35, label: "杰伦采" }
-    - { kind: circle, class: bf-point, x: 74, y: 44, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 76, y: 45, label: "奥斯特罗波尔" }
-    - { kind: circle, class: bf-point, x: 56, y: 42, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 56, y: 39.5, label: "维什涅波尔" }
-    - { kind: circle, class: bf-point, x: 44, y: 50, r: 1.2 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 46, y: 51, label: "博鲁什科夫采" }
+    - { kind: circle, class: bf-point, x: 88, y: 30, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 90, y: 31, label: "丘德诺夫" }
+    - { kind: circle, class: bf-point, x: 64, y: 25, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 64, y: 22.5, label: "米罗波尔" }
+    - { kind: circle, class: bf-point, x: 63, y: 34, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 65, y: 34.5, label: "恰尔托里亚" }
+    - { kind: circle, class: bf-point, x: 52, y: 24, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 52, y: 21, label: "波翁内" }
+    - { kind: circle, class: bf-point, x: 67, y: 44, r: 0.9 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 69, y: 44.5, label: "卢巴尔" }
+    - { kind: circle, class: bf-point, x: 12, y: 24, r: 1.1 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 12, y: 21, label: "扎斯瓦夫" }
+    - { kind: circle, class: bf-point, x: 22, y: 26, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 22, y: 23, label: "杰伦采" }
+    - { kind: circle, class: bf-point, x: 55, y: 56, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 57, y: 57, label: "奥斯特罗波尔" }
+    - { kind: circle, class: bf-point, x: 56, y: 50, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 54, y: 50.5, label: "维什涅波尔" }
+    - { kind: circle, class: bf-point, x: 60, y: 38, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 58, y: 38, label: "博鲁什科夫采" }
     # ===== 图廓 =====
     - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
 
@@ -823,94 +822,173 @@ borushkivtsi_zielence_1792:
     # ==================== 博鲁什科夫采 ====================
     - date: "6月13日"
       label: 俄军两翼展开 / 托尔马索夫进攻博鲁什科夫采
-      note: "列瓦尼多夫北翼纵队自丘德诺夫北上米罗波尔，试图封锁前往波翁内的道路；柯斯丘什科派疑兵往恰尔托里亚牵制，列瓦尼多夫驻地防守。卡霍夫斯基南翼纵队自奥斯特罗波尔强渡卢奇河推进至维什涅波尔；亚历山大·托尔马索夫率哥萨克骑兵先锋5,000人穿越森林湿地进攻博鲁什科夫采。"
+      note: "列瓦尼多夫北翼纵队自丘德诺夫西进米罗波尔，试图封锁前往波翁内的道路；柯斯丘什科派疑兵往恰尔托里亚牵制，列瓦尼多夫驻地防守。卡霍夫斯基南翼纵队自奥斯特罗波尔经维什涅波尔向卢巴尔推进；亚历山大·托尔马索夫率哥萨克骑兵先锋5,000人穿越森林湿地进攻博鲁什科夫采。"
       units:
-        - { side: A, x: 64, y: 22, w: 14, label: "列瓦尼多夫部", sub: "北翼 · 米罗波尔" }
-        - { side: A, x: 56, y: 42, w: 15, label: "卡霍夫斯基部", sub: "南翼 · 维什涅波尔" }
-        - { side: A, x: 50, y: 54, w: 15, label: "托尔马索夫哥萨克骑兵", sub: "5,000 · 森林湿地" }
-        - { side: B, x: 30, y: 36, w: 15, label: "波尼亚托夫斯基主力", sub: "王冠领地军 17,000" }
-        - { side: B, x: 48, y: 34, w: 13, label: "柯斯丘什科部", sub: "疑兵往恰尔托里亚" }
-        - { side: B, x: 42, y: 52, w: 14, label: "维尔霍尔斯基辎重纵队", sub: "粮草辎重" }
+        - { side: A, x: 64, y: 25, w: 14, label: "列瓦尼多夫部", sub: "北翼 · 米罗波尔" }
+        - { side: A, x: 56, y: 50, w: 15, label: "卡霍夫斯基部", sub: "南翼 · 维什涅波尔" }
+        - { side: A, x: 63, y: 43, w: 15, label: "托尔马索夫哥萨克骑兵", sub: "5,000 · 森林湿地" }
+        - { side: B, x: 55, y: 29, w: 15, label: "波尼亚托夫斯基主力", sub: "王冠领地军 17,000" }
+        - { side: B, x: 61, y: 33, w: 13, label: "柯斯丘什科部", sub: "疑兵往恰尔托里亚" }
+        - { side: B, x: 60, y: 38, w: 14, label: "维尔霍尔斯基辎重纵队", sub: "粮草辎重" }
       arrows:
-        - { from: [78,17], to: [66,22], type: attack, label: "① 列瓦尼多夫北上米罗波尔", lx: 76, ly: 11 }
-        - { from: [46,33], to: [54,30], type: attack, level: 2, label: "② 柯斯丘什科疑兵牵制", lx: 44, ly: 28 }
-        - { from: [72,44], to: [58,42], type: attack, label: "③ 卡霍夫斯基强渡卢奇河", lx: 72, ly: 39 }
-        - { from: [52,56], to: [45,50], type: attack, label: "④ 托尔马索夫进攻博鲁什科夫采", lx: 54, ly: 62 }
+        - { from: [86,30], to: [66,25], type: attack, label: "① 列瓦尼多夫西进米罗波尔", lx: 78, ly: 22 }
+        - { from: [58,31], to: [62,33], type: attack, level: 2, label: "② 柯斯丘什科疑兵牵制", lx: 50, ly: 31 }
+        - { from: [55,55], to: [56,51], type: attack, label: "③ 卡霍夫斯基北进维什涅波尔", lx: 60, ly: 54 }
+        - { from: [63,43], to: [60,39], type: attack, label: "④ 托尔马索夫进攻博鲁什科夫采", lx: 66, ly: 41 }
 
     - date: "6月14日"
       label: 捷列维奇卡河畔辎重队被击溃
-      note: "维尔霍尔斯基波军辎重纵队被托尔马索夫部骑兵追击；波军向捷列维奇卡河对岸撤退时，木桥被俄军火炮轰塌，辎重队被击溃，波军损失大量粮草辎重。辎重队的阻击与北翼牵制疑兵成功阻止了俄军两翼合围计划。"
+      note: "维尔霍尔斯基波军辎重纵队被托尔马索夫部骑兵追击；波军向捷列维奇卡河西岸撤退时，木桥被俄军火炮轰塌，辎重队被击溃，波军损失大量粮草辎重。辎重队的阻击与北翼牵制疑兵成功阻止了俄军两翼合围计划。"
       shapes:
-        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 38, y: 47, label: "木桥被俄军火炮轰塌" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 57, y: 35, label: "木桥被俄军火炮轰塌" }
       units:
-        - { side: A, x: 48, y: 52, w: 15, label: "托尔马索夫骑兵", sub: "追击辎重纵队" }
-        - { side: A, x: 54, y: 44, w: 14, label: "卡霍夫斯基部", sub: "火炮轰桥" }
-        - { side: A, x: 64, y: 22, w: 14, label: "列瓦尼多夫部", sub: "驻地防守" }
-        - { side: B, x: 54, y: 30, w: 13, label: "柯斯丘什科疑兵", sub: "牵制北翼" }
-        - { side: B, x: 42, y: 50, w: 14, label: "维尔霍尔斯基辎重队", sub: "阻击" }
-        - { side: B, x: 32, y: 40, w: 15, label: "波尼亚托夫斯基主力", sub: "向波翁内" }
+        - { side: A, x: 62, y: 40, w: 15, label: "托尔马索夫骑兵", sub: "追击辎重纵队" }
+        - { side: A, x: 62, y: 46, w: 14, label: "卡霍夫斯基部", sub: "火炮轰桥" }
+        - { side: A, x: 64, y: 25, w: 14, label: "列瓦尼多夫部", sub: "驻地防守" }
+        - { side: B, x: 62, y: 33, w: 13, label: "柯斯丘什科疑兵", sub: "牵制北翼" }
+        - { side: B, x: 60, y: 38, w: 14, label: "维尔霍尔斯基辎重队", sub: "阻击" }
+        - { side: B, x: 54, y: 27, w: 15, label: "波尼亚托夫斯基主力", sub: "向波翁内" }
       arrows:
-        - { from: [50,52], to: [43,50], type: attack, label: "① 骑兵追击辎重队", lx: 54, ly: 47 }
-        - { from: [42,50], to: [37,50], type: retreat, label: "② 向捷列维奇卡河对岸撤退", lx: 34, ly: 55 }
-        - { from: [54,44], to: [39,49], type: attack, level: 2, label: "③ 火炮轰塌木桥", lx: 47, ly: 43 }
-        - { from: [54,30], to: [61,26], type: attack, level: 2, label: "④ 疑兵牵制北翼", lx: 48, ly: 25 }
+        - { from: [62,40], to: [60,38], type: attack, label: "① 骑兵追击辎重队", lx: 65, ly: 39 }
+        - { from: [60,38], to: [56,34], type: retreat, label: "② 向捷列维奇卡河西岸撤退", lx: 46, ly: 35 }
+        - { from: [62,46], to: [58,36], type: attack, level: 2, label: "③ 火炮轰塌木桥", lx: 65, ly: 43 }
+        - { from: [62,33], to: [63,27], type: attack, level: 2, label: "④ 疑兵牵制北翼", lx: 66, ly: 29 }
 
     - date: "6月15日"
       label: 波翁内会合 / 西撤扎斯瓦夫
       note: "波尼亚托夫斯基与柯斯丘什科的部队顺利抵达波翁内，并与维尔霍尔斯基残部会合。由于缺粮和波翁内城内工事残破，波军继续西撤扎斯瓦夫。"
       units:
-        - { side: B, x: 24, y: 28, w: 15, label: "波尼亚托夫斯基、柯斯丘什科", sub: "抵达波翁内" }
-        - { side: B, x: 26, y: 32, w: 13, label: "维尔霍尔斯基残部", sub: "会合" }
-        - { side: A, x: 44, y: 52, w: 14, label: "托尔马索夫骑兵", sub: "博鲁什科夫采" }
-        - { side: A, x: 50, y: 46, w: 14, label: "卡霍夫斯基部", sub: "维什涅波尔" }
-        - { side: A, x: 60, y: 24, w: 14, label: "列瓦尼多夫部", sub: "米罗波尔" }
+        - { side: B, x: 52, y: 24, w: 15, label: "波尼亚托夫斯基、柯斯丘什科", sub: "抵达波翁内" }
+        - { side: B, x: 54, y: 28, w: 13, label: "维尔霍尔斯基残部", sub: "会合" }
+        - { side: A, x: 60, y: 38, w: 14, label: "托尔马索夫骑兵", sub: "博鲁什科夫采" }
+        - { side: A, x: 64, y: 44, w: 14, label: "卡霍夫斯基部", sub: "卢巴尔" }
+        - { side: A, x: 64, y: 25, w: 14, label: "列瓦尼多夫部", sub: "米罗波尔" }
       arrows:
-        - { from: [32,36], to: [25,29], type: retreat, label: "① 波军抵达波翁内会合", lx: 34, ly: 31 }
-        - { from: [24,28], to: [12,46], type: retreat, label: "② 缺粮、工事残破，西撤扎斯瓦夫", lx: 14, ly: 38 }
+        - { from: [56,33], to: [52,25], type: retreat, label: "① 波军抵达波翁内会合", lx: 56, ly: 29 }
+        - { from: [52,24], to: [14,24], type: retreat, label: "② 缺粮、工事残破，西撤扎斯瓦夫", lx: 32, ly: 21 }
 
     # ==================== 杰伦采 ====================
     - date: "6月18日"
       label: 上午 · 前卫接触与炮战
-      note: "伊拉克利·莫尔科夫部库图佐夫军团俄军前卫抵达杰伦采高地以南的谷地，发现驻守的扎扬切克部波军，随即列阵准备进攻；波尼亚托夫斯基部主力支援杰伦采，双方展开炮战。随后俄军步兵进攻，波军波托茨基团与奥斯特罗格斯基教团武装营发起反冲锋，击退俄军。"
+      note: "伊拉克利·莫尔科夫部库图佐夫军团俄军前卫抵达杰伦采高地东南侧谷地，发现驻守高地的扎扬切克部波军，随即面向西北列阵进攻；波尼亚托夫斯基部主力自西侧支援杰伦采，双方展开炮战。随后俄军步兵进攻，波军波托茨基团与奥斯特罗格斯基教团武装营发起反冲锋，击退俄军。"
       shapes:
-        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 16, y: 54, label: "俄军出发谷地" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 32, y: 36, label: "俄军出发谷地" }
       units:
-        - { side: A, x: 16, y: 52, w: 16, label: "莫尔科夫前卫", sub: "库图佐夫军团" }
-        - { side: B, x: 14, y: 37, w: 14, label: "扎扬切克部", sub: "驻守杰伦采" }
-        - { side: B, x: 23, y: 33, w: 15, label: "波尼亚托夫斯基主力", sub: "支援杰伦采" }
-        - { side: B, x: 19, y: 38, w: 16, label: "波托茨基团、奥斯特罗格斯基营", sub: "反冲锋" }
+        - { side: A, x: 28, y: 32, w: 16, label: "莫尔科夫前卫", sub: "库图佐夫军团" }
+        - { side: B, x: 22, y: 26, w: 14, label: "扎扬切克部", sub: "驻守杰伦采高地" }
+        - { side: B, x: 16, y: 25, w: 15, label: "波尼亚托夫斯基主力", sub: "自扎斯瓦夫支援" }
+        - { side: B, x: 25, y: 27, w: 16, label: "波托茨基团、奥斯特罗格斯基营", sub: "反冲锋" }
       arrows:
-        - { from: [16, 50], to: [15, 40], type: attack, label: "① 俄军列阵进攻", lx: 20, ly: 46 }
-        - { from: [23, 33], to: [17, 37], type: attack, level: 2, label: "② 波军主力支援", lx: 26, ly: 34 }
-        - { from: [19, 38], to: [16, 44], type: attack, label: "③ 波军反冲锋击退俄军", lx: 23, ly: 42 }
-        - { from: [16, 44], to: [16, 50], type: retreat, level: 3, label: "④ 俄军步兵被击退", lx: 10, ly: 46 }
+        - { from: [31, 35], to: [24, 28], type: attack, label: "① 俄军自东南谷地列阵进攻", lx: 33, ly: 31 }
+        - { from: [16, 25], to: [21, 26], type: attack, level: 2, label: "② 波军主力支援", lx: 14, ly: 21 }
+        - { from: [25, 27], to: [29, 31], type: attack, label: "③ 波军反冲锋击退俄军", lx: 28, ly: 26 }
+        - { from: [29, 31], to: [32, 35], type: retreat, level: 3, label: "④ 俄军步兵退回谷地", lx: 22, ly: 34 }
 
     - date: "6月18日"
       label: 下午 · 右翼骑兵战 / 左翼步兵反击
-      note: "下午俄军火力转向波军右翼并发起骑兵冲锋；莫克罗诺夫斯基旅前排中队顶住第一波冲击，卢博维茨基骑兵旅支援并反冲锋，击溃俄军骑兵。同时左翼波托茨基团与马尔切夫斯基团步兵营击溃俄军叶卡捷琳诺斯拉夫掷弹兵团。"
+      note: "下午俄军火力转向波军右翼（西南侧）并发起骑兵冲锋；莫克罗诺夫斯基旅前排中队顶住第一波冲击，卢博维茨基骑兵旅支援并反冲锋，击溃俄军骑兵。同时左翼（东北侧）波托茨基团与马尔切夫斯基团步兵营击溃俄军叶卡捷琳诺斯拉夫掷弹兵团。"
       units:
-        - { side: A, x: 20, y: 44, w: 13, label: "俄军炮兵", sub: "火力转右翼" }
-        - { side: A, x: 22, y: 46, w: 13, label: "俄军骑兵", sub: "冲锋" }
-        - { side: B, x: 11, y: 38, w: 15, label: "莫克罗诺夫斯基旅", sub: "前排中队顶住冲击" }
-        - { side: B, x: 9, y: 42, w: 15, label: "卢博维茨基骑兵旅", sub: "支援并反冲锋" }
-        - { side: A, x: 26, y: 42, w: 16, label: "叶卡捷琳诺斯拉夫掷弹兵团", sub: "左翼" }
-        - { side: B, x: 22, y: 38, w: 16, label: "波托茨基团、马尔切夫斯基团", sub: "左翼步兵营" }
+        - { side: A, x: 28, y: 33, w: 13, label: "俄军炮兵", sub: "火力转波军右翼" }
+        - { side: A, x: 26, y: 34, w: 13, label: "俄军骑兵", sub: "向西南侧冲锋" }
+        - { side: B, x: 19, y: 29, w: 15, label: "莫克罗诺夫斯基旅", sub: "右翼顶住冲击" }
+        - { side: B, x: 17, y: 32, w: 15, label: "卢博维茨基骑兵旅", sub: "右翼支援并反冲锋" }
+        - { side: A, x: 30, y: 29, w: 16, label: "叶卡捷琳诺斯拉夫掷弹兵团", sub: "俄军右翼（对波军左翼）" }
+        - { side: B, x: 25, y: 25, w: 16, label: "波托茨基团、马尔切夫斯基团", sub: "左翼步兵营反击" }
       arrows:
-        - { from: [20, 44], to: [13, 39], type: attack, label: "① 俄军火力/骑兵冲锋右翼", lx: 24, ly: 48 }
-        - { from: [9, 42], to: [20, 44], type: attack, label: "② 卢博维茨基反冲锋", lx: 8, ly: 46 }
-        - { from: [20, 44], to: [26, 48], type: retreat, level: 3, label: "③ 俄军骑兵被击溃", lx: 26, ly: 44 }
-        - { from: [22, 38], to: [26, 42], type: attack, label: "④ 左翼步兵击溃掷弹兵团", lx: 18, ly: 44 }
-        - { from: [26, 42], to: [30, 48], type: retreat, level: 3, label: "⑤ 掷弹兵团后撤", lx: 30, ly: 44 }
+        - { from: [26, 34], to: [20, 30], type: attack, label: "① 俄军骑兵冲锋波军右翼", lx: 20, ly: 36 }
+        - { from: [17, 32], to: [26, 34], type: attack, label: "② 卢博维茨基反冲锋", lx: 13, ly: 34 }
+        - { from: [26, 34], to: [33, 37], type: retreat, level: 3, label: "③ 俄军骑兵向东南溃退", lx: 31, ly: 35 }
+        - { from: [25, 25], to: [30, 29], type: attack, label: "④ 波军左翼步兵反击掷弹兵团", lx: 28, ly: 22 }
 
     - date: "6月18日"
       label: 傍晚 · 俄军后撤 / 波军撤往扎斯瓦夫
-      note: "俄军后撤至杰伦采高地南侧的出发谷地；波军撤往扎斯瓦夫。"
+      note: "俄军后撤至杰伦采高地东南侧的出发谷地；波军向西北方向撤往扎斯瓦夫。"
       shapes:
-        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 12, y: 44, label: "往扎斯瓦夫" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 12, y: 21, label: "往扎斯瓦夫" }
       units:
-        - { side: A, x: 16, y: 52, w: 16, label: "莫尔科夫前卫", sub: "后撤出发谷地" }
-        - { side: B, x: 12, y: 44, w: 15, label: "波尼亚托夫斯基主力", sub: "撤往扎斯瓦夫" }
-        - { side: B, x: 14, y: 40, w: 14, label: "扎扬切克部", sub: "掩护" }
+        - { side: A, x: 31, y: 35, w: 16, label: "莫尔科夫前卫", sub: "后撤东南出发谷地" }
+        - { side: B, x: 15, y: 24.5, w: 15, label: "波尼亚托夫斯基主力", sub: "撤往扎斯瓦夫" }
+        - { side: B, x: 21, y: 26, w: 14, label: "扎扬切克部", sub: "殿后掩护" }
       arrows:
-        - { from: [16, 46], to: [16, 54], type: retreat, level: 3, label: "① 俄军后撤高地南侧出发谷地", lx: 22, ly: 50 }
-        - { from: [14, 40], to: [10, 46], type: retreat, level: 3, label: "② 波军撤往扎斯瓦夫", lx: 8, ly: 42 }
+        - { from: [26, 30], to: [32, 36], type: retreat, level: 3, label: "① 俄军后撤东南侧出发谷地", lx: 27, ly: 39 }
+        - { from: [21, 26], to: [13, 24], type: retreat, level: 3, label: "② 波军西撤扎斯瓦夫", lx: 15, ly: 28 }
+
+
+volodymyr_1792:
+  title: 1792年7月俄波战争 · 弗拉基米尔战役
+  date: "1792-07-06/07"
+  place: 沃伦 · 杜布诺—弗拉基米尔—乌斯季卢格
+  legendA: 俄军
+  legendB: 波军
+  verdict: 波军后卫成功掩护主力西渡西布格河，焚桥阻断俄军追击
+  note: 卢博米尔斯基暗中投靠塔尔戈维察联盟并藏匿杜布诺粮草弹药，波尼亚托夫斯基被迫放弃杜布诺西撤弗拉基米尔；6日波军主力通过弗拉基米尔西进渡口，柯斯丘什科后卫师在城东外围构筑阻击阵地，卡霍夫斯基自杜布诺向西北卢茨克追击；7日托尔马索夫、奥尔洛夫先遣纵队进攻弗拉基米尔，遭多层阵地阻击，傍晚波军主力经乌斯季卢格渡河，后卫交替掩护后撤，夜渡河后焚毁浮桥与木桥。
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[18,2],[19,12],[20,22],[21,32],[22,42],[22,52],[21,62],[20,74],[19,88],[18,98]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 19, y: 28, label: "西布格河" }
+    # ===== 道路 =====
+    - { kind: polyline, class: bf-road, points: [[78,60],[66,56],[54,52],[42,50],[32,48]] }
+    - { kind: polyline, class: bf-road, points: [[78,60],[70,48],[62,36],[56,26],[50,20]] }
+    - { kind: polyline, class: bf-road, points: [[32,48],[26,48],[20,48]] }
+    - { kind: polyline, class: bf-road, points: [[50,20],[44,30],[38,40],[32,48]] }
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 78, y: 60, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 80, y: 61, label: "杜布诺" }
+    - { kind: circle, class: bf-point, x: 50, y: 20, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 52, y: 21, label: "卢茨克" }
+    - { kind: circle, class: bf-point, x: 32, y: 48, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 32, y: 45.5, label: "弗拉基米尔" }
+    - { kind: circle, class: bf-point, x: 20, y: 48, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 20, y: 51, label: "乌斯季卢格渡口" }
+    # ===== 图廓 =====
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+
+  phases:
+    - date: "7月6日"
+      label: 放弃杜布诺 / 后卫设阵地
+      note: "卢博米尔斯基暗中投靠塔尔戈维察联盟，藏匿杜布诺大批粮草与弹药，波尼亚托夫斯基被迫放弃杜布诺西撤弗拉基米尔并抢渡西布格河；波军离开后卢博米尔斯基随即倒戈。波尼亚托夫斯基主力通过弗拉基米尔西进西布格河东岸渡口，柯斯丘什科部后卫师团4,000人于弗拉基米尔城东侧外围构筑阻击阵地。卡霍夫斯基亲王俄军自杜布诺沿大道向西北卢茨克追击。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 72, y: 66, label: "卢博米尔斯基倒戈 · 藏匿粮草弹药" }
+      units:
+        - { side: A, x: 72, y: 56, w: 15, label: "卡霍夫斯基亲王俄军", sub: "自杜布诺向西北卢茨克追击" }
+        - { side: B, x: 28, y: 48, w: 15, label: "波尼亚托夫斯基主力", sub: "通过弗拉基米尔西进渡口" }
+        - { side: B, x: 42, y: 50, w: 15, label: "柯斯丘什科后卫师", sub: "4,000 · 城东外围阵地" }
+      arrows:
+        - { from: [76,58], to: [56,28], type: attack, label: "① 卡霍夫斯基向西北卢茨克追击", lx: 68, ly: 42 }
+        - { from: [62,56], to: [34,48], type: retreat, label: "② 波军放弃杜布诺西撤弗拉基米尔", lx: 48, ly: 60 }
+        - { from: [28,48], to: [22,48], type: retreat, label: "③ 主力通过弗拉基米尔西进渡口", lx: 22, ly: 42 }
+
+    - date: "7月7日"
+      label: 先遣纵队进攻弗拉基米尔
+      note: "托尔马索夫、奥尔洛夫先遣突击纵队进攻弗拉基米尔，遭柯斯丘什科部多层阵地阻击。傍晚，波尼亚托夫斯基主力部队通过乌斯季卢格渡过西布格河。"
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[36,46],[40,48],[44,50],[48,52]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 38, y: 44, label: "多层阻击阵地" }
+      units:
+        - { side: A, x: 56, y: 52, w: 16, label: "托尔马索夫、奥尔洛夫先遣纵队", sub: "进攻弗拉基米尔" }
+        - { side: B, x: 42, y: 50, w: 16, label: "柯斯丘什科后卫师", sub: "4,000 · 多层阵地阻击" }
+        - { side: B, x: 24, y: 48, w: 15, label: "波尼亚托夫斯基主力", sub: "经乌斯季卢格渡河" }
+        - { side: A, x: 64, y: 38, w: 14, label: "卡霍夫斯基部", sub: "向卢茨克方向" }
+      arrows:
+        - { from: [54,52], to: [44,50], type: attack, label: "① 先遣纵队进攻弗拉基米尔", lx: 52, ly: 47 }
+        - { from: [28,48], to: [18,48], type: retreat, label: "② 主力经乌斯季卢格渡河", lx: 24, ly: 42 }
+        - { from: [64,38], to: [56,28], type: attack, label: "③ 卡霍夫斯基继续向卢茨克", lx: 62, ly: 32 }
+
+    - date: "7月7日夜"
+      label: 后卫渡河 / 焚桥断追
+      note: "傍晚波军主力通过乌斯季卢格渡过西布格河后，柯斯丘什科部交替掩护后撤，退往乌斯季卢格渡口。7日夜，柯斯丘什科后卫师安全渡过西布格河后，立即焚毁并拆除了浮桥与木桥。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 20, y: 42, label: "夜：焚毁并拆除浮桥与木桥" }
+      units:
+        - { side: A, x: 44, y: 50, w: 16, label: "托尔马索夫、奥尔洛夫先遣纵队", sub: "追击" }
+        - { side: B, x: 30, y: 48, w: 16, label: "柯斯丘什科后卫师", sub: "交替掩护后撤" }
+        - { side: B, x: 14, y: 48, w: 15, label: "波尼亚托夫斯基主力", sub: "已渡西布格河" }
+      arrows:
+        - { from: [40,50], to: [28,48], type: retreat, label: "① 后卫交替掩护后撤", lx: 34, ly: 44 }
+        - { from: [26,48], to: [18,48], type: retreat, label: "② 退往乌斯季卢格渡口", lx: 22, ly: 52 }
+        - { from: [44,50], to: [32,48], type: attack, label: "③ 俄军追击被阻", lx: 44, ly: 54 }
+
+
+
+
+        
