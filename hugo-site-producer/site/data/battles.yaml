@@ -914,7 +914,7 @@ borushkivtsi_zielence_1792:
         - { from: [21, 26], to: [13, 24], type: retreat, level: 3, label: "② 波军西撤扎斯瓦夫", lx: 15, ly: 28 }
 
 volodymyr_dubienka_1792:
-  title: 弗拉基米尔及杜宾卡战役
+  title: 南线战场·弗拉基米尔及杜宾卡战役
   date: "1792-07-06/18"
   place: 弗拉基米尔—杜宾卡—海乌姆
   legendA: 俄军
@@ -1082,7 +1082,7 @@ volodymyr_dubienka_1792:
         - { from: [8,72], to: [5,78], type: retreat, label: "④ 右后翼骑兵旅溃退", lx: 5, ly: 75 }
         - { from: [14,66], to: [6,58], type: retreat, label: "⑤ 夜撤海乌姆", lx: 12, ly: 62 }
 brest_krzemien_1792:
-  title: 1792年7月俄波战争 · 布列斯特—克热缅战役
+  title: 北线战场·布列斯特—克热缅战役
   date: "1792-07-21/24"
   place: 布列斯特—特雷斯波尔—格兰内—克热缅—文格鲁夫
   legendA: 俄军
