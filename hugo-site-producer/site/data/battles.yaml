@@ -1081,4 +1081,128 @@ volodymyr_dubienka_1792:
         - { from: [11,69], to: [9,80], type: attack, label: "③ 波军反击击退哥萨克", lx: 12, ly: 76 }
         - { from: [8,72], to: [5,78], type: retreat, label: "④ 右后翼骑兵旅溃退", lx: 5, ly: 75 }
         - { from: [14,66], to: [6,58], type: retreat, label: "⑤ 夜撤海乌姆", lx: 12, ly: 62 }
-        
+brest_krzemien_1792:
+  title: 1792年7月俄波战争 · 布列斯特—克热缅战役
+  date: "1792-07-21/24"
+  place: 布列斯特—特雷斯波尔—格兰内—克热缅—文格鲁夫
+  legendA: 俄军
+  legendB: 立陶宛军
+  verdict: 俄军攻占布列斯特，但克热缅反击迫使杰尼索夫部撤回西布格河右岸；立陶宛军夜转移文格鲁夫
+  note: "21日伊万·费尔森部俄军自舍列绍沃南下，龙骑兵突袭布列斯特城外立陶宛前哨，希蒙·扎别沃部退入城内固守。22日俄军炮兵包围布列斯特，北线杰尼索夫部先遣队抵达西布格河右岸格兰内。23日伊万·费尔森部发动总攻，巷战后希蒙·扎别沃守军弹药耗尽，渡西布格河退往特雷斯波尔并朝华沙方向撤退；北线米哈乌·扎别沃部后撤克热缅，布两线阵型与翼侧埋伏。24日杰尼索夫部夺占格兰内浮桥渡河，米哈乌·扎别沃部炮击并以两翼包抄反击，击退俄军骑兵，迫杰尼索夫撤回河对岸；夜，米哈乌·扎别沃主动向文格鲁夫转移。"
+  shapes:
+    # ===== 西布格河 =====
+    - { kind: polyline, class: bf-river, points: [[50,2],[50,12],[51,22],[50,32],[49,42],[50,52],[51,62],[50,74],[49,86],[50,98]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 52, y: 18, label: "西布格河" }
+
+    # ===== 道路 =====
+    # 舍列绍沃—布列斯特
+    - { kind: polyline, class: bf-road, points: [[62,14],[60,26],[58,38],[57,48],[56,58]] }
+    # 布列斯特—特雷斯波尔—华沙方向
+    - { kind: polyline, class: bf-road, points: [[56,58],[50,60],[44,62],[34,66],[24,70]] }
+    # 格兰内—浮桥—克热缅
+    - { kind: polyline, class: bf-road, points: [[58,34],[54,34],[50,34],[46,34]] }
+    # 克热缅—文格鲁夫
+    - { kind: polyline, class: bf-road, points: [[46,34],[42,30],[36,25],[32,22]] }
+    # 布列斯特—克热缅
+    - { kind: polyline, class: bf-road, points: [[56,58],[52,46],[48,38],[46,34]] }
+
+    # ===== 城镇与要点 =====
+    - { kind: circle, class: bf-point, x: 62, y: 14, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 64, y: 15, label: "舍列绍沃" }
+
+    - { kind: circle, class: bf-point, x: 56, y: 58, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 58, y: 59, label: "布列斯特" }
+
+    - { kind: circle, class: bf-point, x: 44, y: 62, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 59.5, label: "特雷斯波尔" }
+
+    - { kind: circle, class: bf-point, x: 58, y: 34, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 60, y: 35, label: "格兰内" }
+
+    - { kind: circle, class: bf-point, x: 46, y: 34, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 46, y: 31.5, label: "克热缅" }
+
+    - { kind: circle, class: bf-point, x: 32, y: 22, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl", x: 34, y: 23, label: "文格鲁夫" }
+
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 22, y: 72, label: "华沙方向" }
+
+    # 格兰内浮桥
+    - { kind: polyline, class: bf-road, points: [[50,34],[54,34]] }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 32, label: "格兰内浮桥" }
+
+    # 布列斯特城外前哨
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 58, y: 49, label: "布列斯特城外前哨" }
+
+  phases:
+    - date: "7月21日"
+      label: 俄军自舍列绍沃南下 / 龙骑兵突袭前哨
+      note: "伊万·费尔森部俄军（约5,500人）自舍列绍沃南下，龙骑兵突袭布列斯特城外立陶宛前哨阵地，迫使希蒙·扎别沃部全部退入布列斯特城内固守。"
+      units:
+        - { side: A, x: 62, y: 24, w: 15, label: "伊万·费尔森部", sub: "约5,500人 · 自舍列绍沃南下" }
+        - { side: A, x: 60, y: 48, w: 13, label: "俄军龙骑兵", sub: "突袭布列斯特城外前哨" }
+        - { side: B, x: 58, y: 50, w: 13, label: "希蒙·扎别沃部前哨", sub: "城外立陶宛前哨阵地" }
+        - { side: B, x: 56, y: 58, w: 15, label: "希蒙·扎别沃守军", sub: "退入布列斯特城内固守" }
+      arrows:
+        - { from: [62,24], to: [59,48], type: attack, label: "① 自舍列绍沃南下", lx: 63, ly: 36 }
+        - { from: [58,50], to: [56,57], type: retreat, label: "② 前哨退入城内", lx: 57, ly: 54 }
+
+    - date: "7月22日"
+      label: 炮兵包围布列斯特 / 杰尼索夫抵格兰内
+      note: "伊万·费尔森部俄军炮兵包围布列斯特。北线杰尼索夫部俄军先遣队（4,500人、12门炮）抵达西布格河右岸格兰内。"
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[52,53],[59,53],[62,58],[60,65],[52,65]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 57, y: 52, label: "俄军炮兵包围" }
+      units:
+        - { side: A, x: 60, y: 62, w: 15, label: "伊万·费尔森部炮兵", sub: "包围布列斯特" }
+        - { side: A, x: 60, y: 34, w: 15, label: "杰尼索夫部先遣队", sub: "4,500人 · 12门炮 · 抵格兰内右岸" }
+        - { side: B, x: 56, y: 58, w: 15, label: "希蒙·扎别沃守军", sub: "城内固守" }
+      arrows:
+        - { from: [66,28], to: [61,34], type: attack, label: "① 杰尼索夫抵西布格河右岸格兰内", lx: 65, ly: 31 }
+        - { from: [60,62], to: [57,60], type: attack, label: "② 炮兵包围", lx: 62, ly: 59 }
+
+    - date: "7月23日"
+      label: 布列斯特总攻巷战 / 守军渡河撤退 / 北线后撤克热缅
+      note: "南线伊万·费尔森部俄军发动总攻，双方展开激烈巷战。希蒙·扎别沃守军顽强抵抗后因弹药耗尽，被迫渡过西布格河退往特雷斯波尔，随后朝华沙方向撤退。北线米哈乌·扎别沃部立陶宛主力阵地后撤至克热缅，布两线阵型与翼侧埋伏。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 58, y: 63, label: "布列斯特巷战" }
+        - { kind: polyline, class: bf-front, points: [[42,32],[46,31],[50,32]] }
+        - { kind: polyline, class: bf-front, points: [[42,36],[46,35],[50,36]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 45, y: 29, label: "克热缅两线阵型" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm", x: 42, y: 39, label: "翼侧埋伏" }
+      units:
+        - { side: A, x: 60, y: 62, w: 16, label: "伊万·费尔森部", sub: "南线总攻 · 巷战" }
+        - { side: B, x: 56, y: 58, w: 15, label: "希蒙·扎别沃守军", sub: "弹药耗尽" }
+        - { side: B, x: 44, y: 62, w: 14, label: "希蒙·扎别沃余部", sub: "渡西布格河退特雷斯波尔" }
+        - { side: A, x: 60, y: 34, w: 14, label: "杰尼索夫部", sub: "北线 · 格兰内右岸" }
+        - { side: B, x: 46, y: 34, w: 16, label: "米哈乌·扎别沃部立陶宛主力", sub: "后撤克热缅 · 两线阵型/翼侧埋伏" }
+        - { side: B, x: 43, y: 39, w: 12, label: "翼侧伏兵", sub: "克热缅翼侧" }
+      arrows:
+        - { from: [60,62], to: [57,59], type: attack, label: "① 总攻 · 巷战", lx: 62, ly: 63 }
+        - { from: [56,58], to: [44,62], type: retreat, label: "② 渡西布格河退特雷斯波尔", lx: 50, ly: 57 }
+        - { from: [44,62], to: [26,70], type: retreat, label: "③ 朝华沙方向撤退", lx: 34, ly: 64 }
+        - { from: [54,40], to: [47,35], type: retreat, label: "④ 北线主力后撤克热缅", lx: 52, ly: 40 }
+
+    - date: "7月24日"
+      label: 杰尼索夫夺浮桥渡河 / 立陶宛军炮击两翼包抄 / 夜转移文格鲁夫
+      note: "杰尼索夫部俄军夺占格兰内浮桥渡河，米哈乌·扎别沃部立陶宛军发动炮击与两翼包抄反击，击退俄军骑兵并迫使杰尼索夫撤回河对岸；夜，米哈乌·扎别沃主动向文格鲁夫转移。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 30, label: "格兰内浮桥争夺" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 47, y: 37, label: "立陶宛军炮击" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm", x: 40, y: 30, label: "左翼包抄" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm", x: 40, y: 42, label: "右翼包抄" }
+      units:
+        - { side: A, x: 60, y: 34, w: 15, label: "杰尼索夫部", sub: "夺占格兰内浮桥渡河" }
+        - { side: A, x: 52, y: 34, w: 13, label: "俄军骑兵", sub: "渡河后被击退" }
+        - { side: B, x: 46, y: 34, w: 15, label: "米哈乌·扎别沃部", sub: "炮击 · 两翼包抄反击" }
+        - { side: B, x: 43, y: 28, w: 12, label: "立陶宛左翼伏兵", sub: "包抄" }
+        - { side: B, x: 43, y: 40, w: 12, label: "立陶宛右翼伏兵", sub: "包抄" }
+        - { side: B, x: 34, y: 24, w: 14, label: "米哈乌·扎别沃部", sub: "夜转移文格鲁夫" }
+      arrows:
+        - { from: [60,34], to: [49,34], type: attack, label: "① 夺占浮桥渡河", lx: 58, ly: 31 }
+        - { from: [43,28], to: [52,34], type: co, label: "② 左翼包抄反击", lx: 42, ly: 26 }
+        - { from: [43,40], to: [52,34], type: co, label: "③ 右翼包抄反击", lx: 42, ly: 43 }
+        - { from: [50,34], to: [60,32], type: retreat, label: "④ 俄军骑兵被迫撤回河对岸", lx: 55, ly: 36 }
+        - { from: [46,34], to: [32,22], type: retreat, label: "⑤ 夜转移文格鲁夫", lx: 38, ly: 26 }        
+
+
