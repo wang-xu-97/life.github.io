@@ -961,7 +961,7 @@ volodymyr_dubienka_1792:
     - { kind: circle, class: bf-point, x: 6, y: 58, r: 1.2 }
     - { kind: text, rank: 1, class: "bf-lbl-strong", x: 8, y: 59, label: "海乌姆" }
     - { kind: circle, class: bf-point, x: 4, y: 70, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl", x: 6, y: 71, label: "克拉斯内斯塔夫" }
+    - { kind: text, rank: 3, class: "bf-lbl", x: 6, y: 71, label: "克拉斯内斯塔夫" }
 
     # 杜宾卡以北高地林缘
     - { kind: polyline, class: bf-ridge, points: [[10,64],[14,62],[18,64]] }
@@ -1081,5 +1081,4 @@ volodymyr_dubienka_1792:
         - { from: [11,69], to: [9,80], type: attack, label: "③ 波军反击击退哥萨克", lx: 12, ly: 76 }
         - { from: [8,72], to: [5,78], type: retreat, label: "④ 右后翼骑兵旅溃退", lx: 5, ly: 75 }
         - { from: [14,66], to: [6,58], type: retreat, label: "⑤ 夜撤海乌姆", lx: 12, ly: 62 }
-        - { from: [6,58], to: [4,70], type: retreat, label: "⑥ 续撤克拉斯内斯塔夫", lx: 4, ly: 64 }
         
