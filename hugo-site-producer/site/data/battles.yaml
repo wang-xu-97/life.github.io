@@ -913,24 +913,23 @@ borushkivtsi_zielence_1792:
         - { from: [26, 30], to: [32, 36], type: retreat, level: 3, label: "① 俄军后撤东南侧出发谷地", lx: 27, ly: 39 }
         - { from: [21, 26], to: [13, 24], type: retreat, level: 3, label: "② 波军西撤扎斯瓦夫", lx: 15, ly: 28 }
 
-
-volodymyr_1792:
-  title: 1792年7月俄波战争 · 弗拉基米尔战役
-  date: "1792-07-06/07"
-  place: 沃伦 · 杜布诺—弗拉基米尔—乌斯季卢格
+volodymyr_dubienka_1792:
+  title: 弗拉基米尔及杜宾卡战役
+  date: "1792-07-06/18"
+  place: 弗拉基米尔—杜宾卡—海乌姆
   legendA: 俄军
   legendB: 波军
-  verdict: 波军后卫成功掩护主力西渡西布格河，焚桥阻断俄军追击
-  note: 卢博米尔斯基暗中投靠塔尔戈维察联盟并藏匿杜布诺粮草弹药，波尼亚托夫斯基被迫放弃杜布诺西撤弗拉基米尔；6日波军主力通过弗拉基米尔西进渡口，柯斯丘什科后卫师在城东外围构筑阻击阵地，卡霍夫斯基自杜布诺向西北卢茨克追击；7日托尔马索夫、奥尔洛夫先遣纵队进攻弗拉基米尔，遭多层阵地阻击，傍晚波军主力经乌斯季卢格渡河，后卫交替掩护后撤，夜渡河后焚毁浮桥与木桥。
+  verdict: 波军在弗拉基米尔掩护主力西渡，杜宾卡守军挫败俄军正面强攻后撤往海乌姆、克拉斯内斯塔夫
+  note: "弗拉基米尔阶段，波军后卫成功掩护主力西渡西布格河并焚桥断追。杜宾卡阶段，波尼亚托夫斯基沿西布格河部署北、中、南防区；因干旱水位下降，柯斯丘什科放弃河滩，退守杜宾卡以北高地林缘并修筑多层工事。7月17日俄军在北面多罗胡斯克、奥帕林方向佯攻牵制，卡霍夫斯基部于杜宾卡架浮桥强渡。18日炮战与步兵冲锋未破波军工事，俄军哥萨克与猎兵穿越波奥边界密林包抄波军右翼，波军右后翼骑兵旅溃退并丢失两个炮兵阵地；随后第5燧发枪兵团及卡尔维茨基第1前卫骑兵团反击击退哥萨克。夜，柯斯丘什科部向海乌姆、克拉斯内斯塔夫撤退。"
   shapes:
     # ===== 水系 =====
     - { kind: polyline, class: bf-river, points: [[18,2],[19,12],[20,22],[21,32],[22,42],[22,52],[21,62],[20,74],[19,88],[18,98]] }
     - { kind: text, rank: 2, class: bf-lbl-river, x: 19, y: 28, label: "西布格河" }
     # ===== 道路 =====
-    - { kind: polyline, class: bf-road, points: [[78,60],[66,56],[54,52],[42,50],[32,48]] }
-    - { kind: polyline, class: bf-road, points: [[78,60],[70,48],[62,36],[56,26],[50,20]] }
-    - { kind: polyline, class: bf-road, points: [[32,48],[26,48],[20,48]] }
-    - { kind: polyline, class: bf-road, points: [[50,20],[44,30],[38,40],[32,48]] }
+    # - { kind: polyline, class: bf-road, points: [[78,60],[66,56],[54,52],[42,50],[32,48]] }
+    # - { kind: polyline, class: bf-road, points: [[78,60],[70,48],[62,36],[56,26],[50,20]] }
+    # - { kind: polyline, class: bf-road, points: [[32,48],[26,48],[20,48]] }
+    # - { kind: polyline, class: bf-road, points: [[50,20],[44,30],[38,40],[32,48]] }
     # ===== 城镇与要点 =====
     - { kind: circle, class: bf-point, x: 78, y: 60, r: 1.4 }
     - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 80, y: 61, label: "杜布诺" }
@@ -941,7 +940,39 @@ volodymyr_1792:
     - { kind: circle, class: bf-point, x: 20, y: 48, r: 1.0 }
     - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 20, y: 51, label: "乌斯季卢格渡口" }
     # ===== 图廓 =====
-    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }
+    - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 3, y: 4, label: "N ↑" }    # ===== 杜宾卡战区扩展底图（追加到原 shapes 末尾） =====
+    # 道路：杜宾卡—海乌姆（西北）、杜宾卡—克拉斯内斯塔夫（西南偏西）、杜宾卡—东南渡口
+    # - { kind: polyline, class: bf-road, points: [[14,74],[11,68],[8,63],[6,58]] }
+    # - { kind: polyline, class: bf-road, points: [[14,74],[10,73],[6,71],[4,70]] }
+    # - { kind: polyline, class: bf-road, points: [[14,74],[18,78],[24,82]] }
+    # # 北面多罗胡斯克、奥帕林方向道路
+    # - { kind: polyline, class: bf-road, points: [[18,34],[17,42],[15,50]] }
+    # - { kind: polyline, class: bf-road, points: [[26,28],[22,36],[18,44],[15,50]] }
+
+    # 北面佯攻方向
+    - { kind: circle, class: bf-point, x: 18, y: 34, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 20, y: 35, label: "多罗胡斯克" }
+    - { kind: circle, class: bf-point, x: 26, y: 28, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 28, y: 29, label: "奥帕林方向" }
+
+    # 杜宾卡、海乌姆、克拉斯内斯塔夫
+    - { kind: circle, class: bf-point, x: 14, y: 74, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong", x: 14, y: 77.5, label: "杜宾卡" }
+    - { kind: circle, class: bf-point, x: 6, y: 58, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong", x: 8, y: 59, label: "海乌姆" }
+    - { kind: circle, class: bf-point, x: 4, y: 70, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl", x: 6, y: 71, label: "克拉斯内斯塔夫" }
+
+    # 杜宾卡以北高地林缘
+    - { kind: polyline, class: bf-ridge, points: [[10,64],[14,62],[18,64]] }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 14, y: 61, label: "杜宾卡以北高地林缘" }
+
+    # 杜宾卡西南：波奥边界密林
+    - { kind: polygon, class: bf-forest, points: [[5,82],[10,80],[12,86],[8,90],[4,87]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm", x: 10, y: 88, label: "波奥边界密林" }
+
+    # 干旱下降的河滩
+    # - { kind: text, rank: 2, class: "bf-lbl-sm", x: 20, y: 75, label: "西布格河河滩（干旱水位下降）" }
 
   phases:
     - date: "7月6日"
@@ -987,8 +1018,68 @@ volodymyr_1792:
         - { from: [40,50], to: [28,48], type: retreat, label: "① 后卫交替掩护后撤", lx: 34, ly: 44 }
         - { from: [26,48], to: [18,48], type: retreat, label: "② 退往乌斯季卢格渡口", lx: 22, ly: 52 }
         - { from: [44,50], to: [32,48], type: attack, label: "③ 俄军追击被阻", lx: 44, ly: 54 }
+        
+    - date: "7月13日"
+      label: 沿西布格河部署北中南防区
+      note: "约泽夫·波尼亚托夫斯基沿西布格河部署北、中、南三段防区：北段米哈乌·维尔霍尔斯基部，中段波尼亚托夫斯基部，南段柯斯丘什科部（5,300人）。"
+      shapes:
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-t", x: 15, y: 37, label: "北防区 · 维尔霍尔斯基部" }
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-t", x: 15, y: 49, label: "中防区 · 波尼亚托夫斯基部" }
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-t", x: 14, y: 65, label: "南防区 · 柯斯丘什科部 5,300" }
+      units:
+        - { side: B, x: 15, y: 40, w: 14, label: "米哈乌·维尔霍尔斯基部", sub: "北防区 · 河西岸" }
+        - { side: B, x: 15, y: 52, w: 15, label: "波尼亚托夫斯基部", sub: "中防区 · 河西岸" }
+        - { side: B, x: 14, y: 68, w: 15, label: "柯斯丘什科部", sub: "南防区 · 5,300人 · 杜宾卡北郊" }
 
+    - date: "7月14—16日"
+      label: 放弃河滩 / 退守杜宾卡以北高地林缘 / 多层工事
+      note: "因干旱西布格河水位大幅下降，柯斯丘什科放弃守卫河滩，退至杜宾卡以北的高地与林缘，修建多层防御工事；守军背北面南，呈东西横向布防。"
+      shapes:
+        - { kind: polyline, class: bf-front, points: [[9,68],[13,67],[18,68]] }
+        - { kind: polyline, class: bf-front, points: [[9,70],[13,69],[18,70]] }
+        - { kind: polyline, class: bf-front, points: [[9,72],[13,71],[18,72]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 14, y: 63, label: "多层防御工事 · 背北面南" }
+      units:
+        - { side: B, x: 14, y: 66, w: 16, label: "柯斯丘什科部", sub: "5,300 · 杜宾卡北郊高地林缘 · 背北面南" }
+      arrows:
+        - { from: [19,76], to: [15,68], type: retreat, label: "放弃河滩退守高地", lx: 18, ly: 72 }
 
+    - date: "7月17日"
+      label: 北面佯攻牵制 / 卡霍夫斯基东南渡河强渡
+      note: "戈列尼谢夫-库图佐夫部、列瓦尼多夫部分别在北面多罗胡斯克和奥帕林方向实施佯攻，牵制波尼亚托夫斯基主力。卡霍夫斯基部（25,000人）于杜宾卡东南架设浮桥涉水强渡西布格河，随后由南向北压迫。"
+      shapes:
+        - { kind: text, rank: 2, class: "bf-lbl-sm bf-lbl-r", x: 20, y: 31, label: "北面佯攻 · 牵制波军主力" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 22, y: 78, label: "杜宾卡东南架浮桥强渡" }
+      units:
+        - { side: A, x: 18, y: 34, w: 14, label: "戈列尼谢夫-库图佐夫部", sub: "多罗胡斯克方向佯攻" }
+        - { side: A, x: 26, y: 28, w: 14, label: "列瓦尼多夫部", sub: "奥帕林方向佯攻" }
+        - { side: A, x: 24, y: 82, w: 16, label: "卡霍夫斯基部", sub: "25,000 · 杜宾卡东南强渡" }
+        - { side: B, x: 15, y: 52, w: 15, label: "波尼亚托夫斯基主力", sub: "中防区 · 被北面佯攻牵制" }
+        - { side: B, x: 14, y: 66, w: 15, label: "柯斯丘什科守军", sub: "杜宾卡北郊高地工事" }
+      arrows:
+        - { from: [18,34], to: [15,49], type: attack, label: "① 多罗胡斯克方向佯攻", lx: 18, ly: 40 }
+        - { from: [26,28], to: [16,44], type: attack, label: "② 奥帕林方向佯攻", lx: 27, ly: 36 }
+        - { from: [24,82], to: [18,78], type: attack, label: "③ 架浮桥涉水强渡", lx: 24, ly: 78 }
+        - { from: [18,78], to: [14,70], type: attack, label: "④ 由南向北压迫", lx: 20, ly: 74 }
 
-
+    - date: "7月18日"
+      label: 炮战 / 冲锋 / 密林包抄 / 波军反击 / 夜撤
+      note: "卡霍夫斯基部与柯斯丘什科守军展开炮战，未能攻破波军工事；下午步兵纵队多次冲锋均被波军骑兵击退。傍晚，卡霍夫斯基派哥萨克骑兵和猎兵纵队穿越杜宾卡西南的波奥边界密林，绕击波军右翼侧后，波军右后翼骑兵旅惊慌溃退，防线被迫，失去两个炮兵阵地；随后波军右翼第5燧发枪兵团及克日什托夫·卡尔维茨基部波兰第1前卫骑兵团迅速反击，击退俄军哥萨克骑兵。夜，柯斯丘什科部向海乌姆、克拉斯内斯塔夫撤退。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 20, y: 72, label: "俄军炮战 / 步兵多次冲锋" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 12, y: 84, label: "哥萨克+猎兵穿越密林包抄右翼侧后" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 8, y: 75, label: "右后翼骑兵旅溃退 / 失两炮兵阵地" }
+      units:
+        - { side: A, x: 23, y: 80, w: 16, label: "卡霍夫斯基部", sub: "东南渡河 · 炮战/步兵冲锋" }
+        - { side: B, x: 14, y: 66, w: 15, label: "柯斯丘什科守军", sub: "杜宾卡北郊高地工事" }
+        - { side: A, x: 9, y: 84, w: 13, label: "哥萨克骑兵与猎兵纵队", sub: "穿越波奥边界密林" }
+        - { side: B, x: 8, y: 72, w: 14, label: "波军右后翼骑兵旅", sub: "惊慌溃退" }
+        - { side: B, x: 11, y: 68, w: 14, label: "第5燧发枪兵团 + 卡尔维茨基第1前卫骑兵团", sub: "迅速反击" }
+      arrows:
+        - { from: [23,80], to: [15,70], type: attack, label: "① 炮战与步兵冲锋", lx: 23, ly: 74 }
+        - { from: [10,84], to: [8,70], type: attack, label: "② 密林包抄右翼侧后", lx: 7, ly: 80 }
+        - { from: [11,69], to: [9,80], type: attack, label: "③ 波军反击击退哥萨克", lx: 12, ly: 76 }
+        - { from: [8,72], to: [5,78], type: retreat, label: "④ 右后翼骑兵旅溃退", lx: 5, ly: 75 }
+        - { from: [14,66], to: [6,58], type: retreat, label: "⑤ 夜撤海乌姆", lx: 12, ly: 62 }
+        - { from: [6,58], to: [4,70], type: retreat, label: "⑥ 续撤克拉斯内斯塔夫", lx: 4, ly: 64 }
         
