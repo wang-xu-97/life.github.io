@@ -1666,3 +1666,148 @@ charleroi_1794:
           - { from: [81,23], to: [77,32], type: co, label: "④ 第四纵队击溃东北翼韦聚师", lx: 85, ly: 29 }
           - { from: [48,51], to: [39,60], type: retreat, label: "⑤ 迈耶师与弗罗芒坦师经马尔谢讷桥南撤", lx: 56, ly: 66 }
           - { from: [71,38], to: [76,55], type: retreat, label: "⑥ 韦聚师向夏特莱撤退渡河", lx: 83, ly: 46 }
+
+
+
+
+
+
+
+# 1794年6月12日—6月16日 朗比萨尔战役（Battle of Lambusart / 第一次弗勒吕斯战役 / 第二次沙勒罗瓦围城战）底图与逐日帧数据
+
+shapes:
+    # ===== 桑布尔河与支流皮耶通河（自西南奥尔讷流向东北马尔谢讷桥/沙勒罗瓦/夏特莱/塔米讷） =====
+    - { kind: polyline, class: bf-river, points: [[2,78],[14,72],[26,65],[38,61],[50,58],[62,57],[76,56],[88,54],[98,52]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 10, y: 71, label: "桑布尔河" }
+    # 皮耶通河（自北向南汇入马尔谢讷桥附近桑布尔河）
+    - { kind: polyline, class: bf-river, points: [[22,16],[30,30],[36,46],[38,61]] }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 29, y: 28, label: "皮耶通河" }
+
+    # ===== 道路网 =====
+    # 蒂安/奥尔讷—方丹莱韦克—特拉泽尼—布鲁塞尔方向
+    - { kind: polyline, class: bf-road, points: [[6,64],[14,54],[20,42],[24,26],[36,10]] }
+    # 方丹莱韦克—马尔谢讷桥—沙勒罗瓦—吉伊—朗比萨尔—弗勒吕斯
+    - { kind: polyline, class: bf-road, points: [[20,42],[38,61],[50,58],[58,47],[76,34],[78,24],[90,12]] }
+    # 戈斯利—洛德兰萨尔—沙勒罗瓦（南北主干道）
+    - { kind: polyline, class: bf-road, points: [[44,24],[47,42],[50,58]] }
+    # 特拉泽尼—戈斯利—埃皮尼—朗萨尔—朗比萨尔—旺费尔塞（北翼交战横线）
+    - { kind: polyline, class: bf-road, points: [[24,26],[44,24],[56,22],[64,28],[76,34],[88,36]] }
+    # 南岸横向营地道路（奥尔讷—沙勒罗瓦南岸—夏特莱—塔米讷）
+    - { kind: polyline, class: bf-road, points: [[6,76],[26,68],[50,62],[76,58],[92,56]] }
+
+    # ===== 沿河渡口与南部要点（西→东） =====
+    - { kind: circle, class: bf-point, x: 14, y: 72, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 14, y: 75.5, label: "奥尔讷修道院" }
+
+    - { kind: circle, class: bf-point, x: 38, y: 61, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 38, y: 64.5, label: "马尔谢讷桥" }
+
+    - { kind: circle, class: bf-point, x: 50, y: 58, r: 1.6 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 50, y: 62, label: "沙勒罗瓦" }
+
+    - { kind: circle, class: bf-point, x: 76, y: 56, r: 1.2 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 76, y: 59.5, label: "夏特莱" }
+
+    - { kind: circle, class: bf-point, x: 90, y: 54, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 90, y: 57.5, label: "塔米讷" }
+
+    # ===== 森林地标 =====
+    # 朗比萨尔森林（右翼马尔索与勒费弗尔接合部核心地标）
+    - { kind: polygon, class: bf-forest, points: [[74,40],[81,38],[85,43],[80,47],[73,45]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm", x: 79, y: 42.5, label: "朗比萨尔森林" }
+
+    # ===== 北岸围城与交战要点（西→东） =====
+    - { kind: circle, class: bf-point, x: 20, y: 42, r: 1.2 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 18, y: 42, label: "方丹莱韦克" }
+
+    - { kind: circle, class: bf-point, x: 24, y: 26, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 22, y: 26, label: "特拉泽尼" }
+
+    - { kind: circle, class: bf-point, x: 44, y: 24, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 21.5, label: "戈斯利" }
+
+    - { kind: circle, class: bf-point, x: 56, y: 22, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 56, y: 19.5, label: "埃皮尼" }
+
+    - { kind: circle, class: bf-point, x: 64, y: 28, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 64, y: 25.5, label: "朗萨尔" }
+
+    - { kind: circle, class: bf-point, x: 76, y: 34, r: 1.5 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 76, y: 31.5, label: "朗比萨尔" }
+
+    - { kind: circle, class: bf-point, x: 78, y: 24, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 78, y: 21.5, label: "弗勒吕斯" }
+
+    - { kind: circle, class: bf-point, x: 88, y: 36, r: 1.2 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 90, y: 36, label: "旺费尔塞" }
+
+    # ===== 河岸方位标注 =====
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 92, y: 49, label: "桑布尔河北岸" }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 92, y: 57, label: "桑布尔河南岸" }
+
+frames:
+    - date: "6月12日—15日"
+      label: 儒尔当率摩泽尔军团汇合 / 第四次强渡桑布尔河 / 第二次围困沙勒罗瓦并展开扇形防线
+      note: "儒尔当率摩泽尔军团4个师抵达桑布尔河战线，与北方军团右翼及阿登军团合并为约70,000人（新组建桑布尔-默兹军团）。6月12日，法军第四次强渡桑布尔河并再次合围沙勒罗瓦：阿特里师（约11,000人）负责围攻沙勒罗瓦要塞，其余主力在城北展开半圆形掩护防线——左翼克莱贝尔指挥蒙泰居师与米勒师守特拉泽尼至皮耶通河一线；中路莫洛师守戈斯利与埃皮尼，尚皮奥内师守朗萨尔；右翼勒费弗尔师守朗比萨尔，阿登军团马尔索部守朗比萨尔森林至旺费尔塞。奥兰治亲王集结约37,600至43,000名奥荷联军，计划分四路向心解围。"
+      shapes:
+        - { kind: polyline, class: bf-ridge, points: [[44,53],[50,51],[56,53],[56,59]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 50, y: 48, label: "阿特里师第二次围城线" }
+      units:
+        - { side: A, x: 50, y: 54, w: 14, label: "阿特里师（11,000人）", sub: "围困沙勒罗瓦要塞" }
+        - { side: A, x: 25, y: 31, w: 15, label: "克莱贝尔左翼（蒙泰居+米勒）", sub: "守特拉泽尼—皮耶通河" }
+        - { side: A, x: 54, y: 27, w: 16, label: "中路（莫洛师 + 尚皮奥内师）", sub: "守戈斯利—埃皮尼—朗萨尔" }
+        - { side: A, x: 81, y: 34, w: 16, label: "右翼（勒费弗尔师 + 马尔索部）", sub: "守朗比萨尔—旺费尔塞" }
+        - { side: B, x: 50, y: 58, w: 11, label: "沙勒罗瓦守军", sub: "要塞据守" }
+        - { side: B, x: 54, y: 11, w: 17, label: "奥兰治亲王联军（约4万人）", sub: "分四路纵队南下解围" }
+      arrows:
+        - { from: [38,63], to: [38,57], type: attack, label: "① 12日法军第四次强渡桑布尔河", lx: 24, ly: 58 }
+        - { from: [65,60], to: [65,54], type: attack, label: "② 东路法军经夏特莱北渡", lx: 66, ly: 63 }
+        - { from: [50,51], to: [50,56], type: attack, label: "③ 阿特里师合围炮击沙勒罗瓦", lx: 63, ly: 49 }
+
+    - date: "6月16日上午（至11时）"
+      label: 晨雾掩护联军四路突击 / 克莱贝尔左翼击溃瓦滕斯莱本 / 尚皮奥内中路受挫露缺口
+      note: "清晨战场大雾弥漫，奥兰治亲王分四路纵队向法军发起奇袭：右路瓦滕斯莱本攻特拉泽尼，中右路库奥斯达诺维奇攻戈斯利与埃皮尼，中左路拉图尔攻朗萨尔与朗比萨尔，左路博利厄攻旺费尔塞与朗比萨尔森林。至上午11时，左翼克莱贝尔指挥蒙泰居师与米勒师在特拉泽尼击溃瓦滕斯莱本纵队并向前推进；中路莫洛师在埃皮尼顶住库奥斯达诺维奇攻势，但尚皮奥内师在朗萨尔遭侧翼包抄被迫后撤，法军防线中央出现缺口。"
+      shapes:
+        - { kind: polygon, class: bf-forest, points: [[20,16],[88,16],[90,34],[20,34]] }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 15, label: "清晨浓雾弥漫 · 联军分四路奇袭" }
+      units:
+        - { side: B, x: 24, y: 20, w: 14, label: "瓦滕斯莱本纵队", sub: "攻特拉泽尼遭击溃" }
+        - { side: B, x: 48, y: 18, w: 14, label: "库奥斯达诺维奇纵队", sub: "攻戈斯利与埃皮尼" }
+        - { side: B, x: 67, y: 20, w: 14, label: "拉图尔纵队", sub: "攻朗萨尔迫退尚皮奥内" }
+        - { side: B, x: 86, y: 24, w: 14, label: "博利厄纵队", sub: "猛攻旺费尔塞与森林" }
+        - { side: A, x: 25, y: 30, w: 15, label: "克莱贝尔左翼两师", sub: "击退瓦滕斯莱本并反推" }
+        - { side: A, x: 52, y: 28, w: 15, label: "莫洛师 + 尚皮奥内师", sub: "莫洛坚守·尚皮奥内后撤露缺口" }
+        - { side: A, x: 80, y: 35, w: 15, label: "勒费弗尔师 + 马尔索部", sub: "苦战抵御拉图尔与博利厄" }
+      arrows:
+        - { from: [24,22], to: [25,28], type: co, label: "① 瓦滕斯莱本攻特拉泽尼", lx: 13, ly: 21 }
+        - { from: [25,28], to: [26,19], type: attack, label: "② 克莱贝尔反推击溃联军右路", lx: 13, ly: 15 }
+        - { from: [67,22], to: [64,28], type: co, label: "③ 拉图尔突破朗萨尔撕开缺口", lx: 69, ly: 16 }
+        - { from: [86,26], to: [86,35], type: co, label: "④ 博利厄猛攻旺费尔塞", lx: 91, ly: 30 }
+
+    - date: "6月16日午后"
+      label: 右翼马尔索与勒费弗尔被击退 / 法军全线被割裂 / 儒尔当有序撤回桑布尔河南岸
+      note: "上午11时后浓雾散去，博利厄纵队迫使马尔索部放弃旺费尔塞与朗比萨尔森林，暴露勒费弗尔师右翼；同时因尚皮奥内师后撤（随后因弹药耗尽继续退却），拉图尔纵队趁势包抄勒费弗尔师左翼。两面受敌的勒费弗尔师被迫退出朗比萨尔向桑布尔河撤退。儒尔当原计划调克莱贝尔左翼向右迂回包抄库奥斯达诺维奇，但因中路与右翼崩溃、全军被割裂为两段且沙勒罗瓦守军获解围，儒尔当下令中止围城并全线有序撤回桑布尔河南岸。此役法军伤亡约3,000人、损失火炮8门，联军伤亡约2,200至3,000人、损失火炮7门。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 37, label: "法军中路与右翼溃退 · 阵线被割裂" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 65, label: "两日后（6月18日）法军即第五次渡河" }
+      units:
+        - { side: B, x: 74, y: 31, w: 16, label: "拉图尔 + 博利厄联军右翼", sub: "攻占旺费尔塞与朗比萨尔" }
+        - { side: B, x: 48, y: 24, w: 15, label: "库奥斯达诺维奇中路", sub: "牵制莫洛师并打通沙勒罗瓦" }
+        - { side: A, x: 28, y: 34, w: 15, label: "克莱贝尔左翼 + 莫洛师", sub: "战线完整·奉命有序南撤" }
+        - { side: A, x: 62, y: 43, w: 15, label: "尚皮奥内师 + 勒费弗尔师", sub: "弹尽受夹击退向河岸" }
+        - { side: A, x: 82, y: 48, w: 14, label: "马尔索部（阿登军团）", sub: "放弃森林退往夏特莱渡口" }
+      arrows:
+        - { from: [85,35], to: [78,43], type: co, label: "① 博利厄逐出马尔索部", lx: 88, ly: 42 }
+        - { from: [68,28], to: [74,34], type: co, label: "② 拉图尔包抄攻克朗比萨尔", lx: 64, ly: 29 }
+        - { from: [31,37], to: [38,60], type: retreat, label: "③ 左翼与中路经马尔谢讷桥有序撤退", lx: 22, ly: 49 }
+        - { from: [65,45], to: [75,55], type: retreat, label: "④ 右翼各部退回桑布尔河南岸", lx: 58, ly: 52 }
+
+
+
+
+
+
+
+
+
+
