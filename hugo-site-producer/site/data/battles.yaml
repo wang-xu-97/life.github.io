@@ -1155,8 +1155,8 @@ brest_krzemien_1792:
 
 
 
-grand_reng_1792:
-  title: 1792年5月桑布尔河—大朗战役
+GrandReng_Erquelinnes_1792:
+  title: 1792年5月桑布尔河—大朗、埃尔克林战役
   date: "1792-05-10/13"
   place: 桑布尔河沿线 · 蒂安西—蒂安东—比耶讷-莱阿帕尔森林—梅尔布勒沙托—大朗—鲁夫鲁瓦—佩尚
   legendA: 法军
@@ -1164,55 +1164,69 @@ grand_reng_1792:
   verdict: 法军夺取桑布尔河北岸桥头堡并攻入大朗村，但右翼误判导致弗罗芒坦师溃退，金迈尔骑兵突击左翼，法军全线撤回桑布尔河南岸
   note: "5月10日法军自莫伯日、博蒙营地向桑布尔河推进，西侧德雅尔丹北方军向蒂安西，东侧沙博尼耶阿登军向蒂安东。11日考尼茨分兵反击，德根席尔德攻洛布，达维多维奇沿比耶讷-莱阿帕尔森林南缘包抄，将弗罗芒坦部逼至河边；迪埃姆前卫回援夹击，双方在森林因大雨弹药哑火展开白刃战，傍晚考尼茨后撤鲁夫鲁瓦高地。12日迪埃姆与弗罗芒坦向西北进攻，金迈尔后卫放弃拉比西埃与梅尔布勒沙托对岸河防营地；工兵在马庞、拉比西埃架浮桥，米勒师、德斯波师、索朗骑兵师渡河，傍晚在梅尔布勒沙托巷战，法军前卫第10、第32轻步兵营刺刀冲锋逐出奥军后卫；沙博尼耶部东北偏离至方丹莱韦克。13日德雅尔丹三路进攻大朗、鲁夫鲁瓦、佩尚；迪埃姆占佩尚，弗罗芒坦越佩尚向鲁夫鲁瓦推进时布瓦塞误判调离掩护骑兵，弗罗芒坦师被金迈尔骑兵击溃；内伊率第4骠骑兵团中队侧翼反冲锋，右翼法军掩护撤退至出发营地；左翼米勒、德斯波三次刺刀冲锋大朗村，村内白刃战；金迈尔骑兵突击左翼右翼，法军全线撤回桑布尔河南岸。"
   shapes:
-    # ===== 桑布尔河（自西南莫伯日流向东北蒂安/奥尔讷） =====
-    - { kind: polyline, class: bf-river, points: [[2,74],[14,68],[26,63],[38,60],[50,59],[62,58],[74,55],[86,51],[98,47]] }
+    # ===== 桑布尔河（自西南莫伯日流向东北蒂安/奥尔讷/沙勒罗瓦） =====
+    - { kind: polyline, class: bf-river, points: [[2,74],[14,68],[26,63],[36,60],[44,57],[54,58],[65,55],[72,56],[84,51],[92,48],[98,46]] }
     - { kind: text, rank: 2, class: bf-lbl-river, x: 9, y: 67, label: "桑布尔河" }
 
-    # ===== 道路 =====
-    # 莫伯日—拉比西埃—大朗
-    - { kind: polyline, class: bf-road, points: [[12,84],[20,72],[28,62],[28,48],[26,34]] }
-    # 莫伯日—梅尔布勒沙托—鲁夫鲁瓦
-    - { kind: polyline, class: bf-road, points: [[12,84],[26,74],[40,66],[44,57],[44,44],[44,34]] }
-    # 博蒙—洛布/蒂安—方丹莱韦克
-    - { kind: polyline, class: bf-road, points: [[58,86],[64,72],[68,57],[74,44],[82,34]] }
-    # 南岸横向营地道路（莫伯日—博蒙）
-    - { kind: polyline, class: bf-road, points: [[12,84],[35,86],[58,86],[76,82]] }
+    # ===== 道路网 =====
+    # 莫伯日—拉比西埃—埃尔克林—大朗
+    - { kind: polyline, class: bf-road, points: [[12,84],[20,72],[30,61],[36,56],[26,34]] }
+    # 莫伯日—维莱尔西尔尼科尔—大朗（联军右翼包抄线）
+    - { kind: polyline, class: bf-road, points: [[12,84],[14,54],[14,44],[26,34]] }
+    # 莫伯日—梅尔布勒沙托—鲁夫鲁瓦—班什
+    - { kind: polyline, class: bf-road, points: [[12,84],[26,74],[40,66],[44,57],[44,44],[44,34],[58,24]] }
+    # 埃尔克林—梅尔布圣玛丽—博讷埃斯佩朗斯—班什（埃尔克林公路主轴）
+    - { kind: polyline, class: bf-road, points: [[36,56],[49,45],[55,30],[58,24]] }
+    # 博蒙—洛布/蒂安—方丹莱韦克—尼韦勒（法军北上袭扰线）
+    - { kind: polyline, class: bf-road, points: [[58,86],[64,72],[65,55],[74,44],[82,34],[78,18],[74,6]] }
+    # 方丹莱韦克—莱尔讷—沙勒罗瓦（东线牵制线）
+    - { kind: polyline, class: bf-road, points: [[82,34],[88,41],[96,43]] }
+    # 南岸横向营地道路（莫伯日—博蒙—蒙蒂尼勒蒂约勒）
+    - { kind: polyline, class: bf-road, points: [[12,84],[35,86],[58,86],[76,82],[94,52]] }
     # 北岸横向连接线（大朗—鲁夫鲁瓦—佩尚—洛布）
     - { kind: polyline, class: bf-road, points: [[26,34],[44,34],[56,38],[65,55]] }
 
-    # ===== 城镇与要点（严格按真实西→东地理排序） =====
+    # ===== 南部大本营与河防渡口（西→东） =====
     - { kind: circle, class: bf-point, x: 12, y: 84, r: 1.4 }
     - { kind: text, rank: 1, class: "bf-lbl-strong", x: 14, y: 87, label: "莫伯日" }
+
     - { kind: circle, class: bf-point, x: 58, y: 86, r: 1.2 }
     - { kind: text, rank: 1, class: "bf-lbl-strong", x: 60, y: 88, label: "博蒙营地" }
 
-    # 沿河渡口与城镇（西→东：马庞 -> 拉比西埃 -> 梅尔布勒沙托 -> 洛布 -> 蒂安 -> 奥尔讷）
     - { kind: circle, class: bf-point, x: 20, y: 65, r: 1.1 }
     - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 18, y: 62.5, label: "马庞" }
 
     - { kind: circle, class: bf-point, x: 30, y: 61, r: 1.1 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 30, y: 58.5, label: "拉比西埃" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 29, y: 58.5, label: "拉比西埃" }
 
-    - { kind: circle, class: bf-point, x: 44, y: 57, r: 1.4 }
-    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 43, y: 54.5, label: "梅尔布勒沙托" }
+    # 【核心新增】埃尔克林（位于拉比西埃与梅尔布勒沙托之间北岸）
+    - { kind: circle, class: bf-point, x: 36, y: 56, r: 1.5 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 35, y: 53.5, label: "埃尔克林" }
 
-    - { kind: circle, class: bf-point, x: 65, y: 55, r: 1.2 }
+    - { kind: circle, class: bf-point, x: 44, y: 57, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 44, y: 60.5, label: "梅尔布勒沙托" }
+
+    - { kind: circle, class: bf-point, x: 65, y: 55, r: 1.3 }
     - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 64, y: 52.5, label: "洛布" }
 
     - { kind: circle, class: bf-point, x: 72, y: 56, r: 1.2 }
     - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 57.5, label: "蒂安" }
 
     - { kind: circle, class: bf-point, x: 84, y: 51, r: 1.0 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 84, y: 48.5, label: "奥尔讷修道院" }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 84, y: 54.5, label: "奥尔讷修道院" }
 
-    # 森林地标
+    # ===== 森林地标 =====
     - { kind: polygon, class: bf-forest, points: [[34,49],[39,46],[43,48],[42,52],[36,52]] }
-    - { kind: text, rank: 3, class: "bf-lbl-sm", x: 36, y: 45, label: "萨利埃蒙森林" }
+    - { kind: text, rank: 3, class: "bf-lbl-sm", x: 37, y: 45, label: "萨利埃蒙森林" }
 
-    - { kind: polygon, class: bf-forest, points: [[50,51],[56,47],[63,48],[64,53],[57,55],[51,54]] }
-    - { kind: text, rank: 2, class: "bf-lbl-sm", x: 57, y: 51, label: "比耶讷-莱阿帕尔森林" }
+    - { kind: polygon, class: bf-forest, points: [[52,51],[57,47],[63,48],[64,53],[57,55],[52,54]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm", x: 58, y: 51, label: "比耶讷-莱阿帕尔森林" }
 
-    # 北部决战高地线（西→东：大朗 -> 鲁夫鲁瓦 -> 佩尚 -> 方丹莱韦克）
+    # ===== 中部交战区与高地线（西→东） =====
+    # 【核心新增】维莱尔西尔尼科尔（韦尔内克包抄出发地）
+    - { kind: circle, class: bf-point, x: 14, y: 44, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 12, y: 44, label: "维莱尔西尔尼科尔" }
+
     - { kind: circle, class: bf-point, x: 26, y: 34, r: 1.4 }
     - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 26, y: 31.5, label: "大朗" }
 
@@ -1221,14 +1235,40 @@ grand_reng_1792:
     - { kind: polyline, class: bf-ridge, points: [[38,28],[44,26],[50,28]] }
     - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 44, y: 24, label: "鲁夫鲁瓦高地" }
 
+    # 【核心新增】梅尔布圣玛丽（米勒师推进线）
+    - { kind: circle, class: bf-point, x: 49, y: 45, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 51, y: 45, label: "梅尔布圣玛丽" }
+
     - { kind: circle, class: bf-point, x: 56, y: 38, r: 1.2 }
     - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 57, y: 35.5, label: "佩尚" }
 
-    - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.1 }
-    - { kind: text, rank: 2, class: "bf-lbl", x: 84, y: 35, label: "方丹莱韦克" }
+    # 【核心新增】博讷埃斯佩朗斯修道院（欧普尔轻骑兵与迈耶师阵地）
+    - { kind: circle, class: bf-point, x: 55, y: 30, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 53, y: 29.5, label: "博讷埃斯佩朗斯" }
 
-    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 44, label: "桑布尔河北岸" }
+    - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl", x: 83, y: 32, label: "方丹莱韦克" }
+
+    # ===== 远端战略要点（北翼与东翼） =====
+    # 【核心新增】班什（联军右翼支撑点）
+    - { kind: circle, class: bf-point, x: 58, y: 24, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 58, y: 21.5, label: "班什" }
+
+    # 【核心新增】尼韦勒（5月23日克莱贝尔分兵北袭目标）
+    - { kind: circle, class: bf-point, x: 74, y: 6, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 76, y: 6.5, label: "尼韦勒" }
+
+    # 【核心新增】莱尔讷与沙勒罗瓦（东线马尔索/韦聚师监视区）
+    - { kind: circle, class: bf-point, x: 88, y: 41, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 88, y: 38.5, label: "莱尔讷" }
+
+    - { kind: circle, class: bf-point, x: 96, y: 43, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 95, y: 40.5, label: "沙勒罗瓦" }
+
+    # ===== 河岸方位标注 =====
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 45, label: "桑布尔河北岸" }
     - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 53, label: "桑布尔河南岸" }
+
 
   phases:
     - date: "5月10日"
@@ -1321,6 +1361,81 @@ grand_reng_1792:
         - { from: [29,56], to: [30,60], type: co, label: "② 15日联军强渡受阻退兵", lx: 15, ly: 56 }
 
 
+    - date: "5月20日"
+      label: 联军前哨后撤 / 法军洛布强渡桑布尔河 / 扇形推进逼近大朗与班什
+      note: "凌晨4时，考尼茨下令埃尔克林以东的联军前哨部队后撤。法军主力从洛布渡河向西及西北推进：欧普尔率轻骑兵前卫抵博讷埃斯佩朗斯修道院，逼近班什；弗罗芒坦师经比耶讷-莱阿帕尔、佩尚推进至大朗联军防线前；米勒师在弗罗芒坦师左侧经梅尔布圣玛丽西进；德斯波师与索朗重骑兵师随后渡河在后方展开为第二道防线；阿登军团迈耶师在修道院附近占领右翼阵地；韦聚师与南岸洛热旅监视沙勒罗瓦。傍晚降雨，法军在开阔地露营。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 67, y: 61, label: "法军主力洛布渡河" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 35, y: 41, label: "傍晚降雨 · 开阔地露营" }
+      units:
+        - { side: A, x: 55, y: 34, w: 14, label: "欧普尔轻骑兵前卫", sub: "抵博讷埃斯佩朗斯·逼班什" }
+        - { side: A, x: 35, y: 37, w: 15, label: "弗罗芒坦师", sub: "右迪埃姆旅 / 左弗鲁瓦萨尔旅" }
+        - { side: A, x: 45, y: 47, w: 14, label: "米勒师", sub: "经梅尔布圣玛丽西进" }
+        - { side: A, x: 58, y: 50, w: 15, label: "德斯波师 + 索朗重骑兵", sub: "第二道防线预备队" }
+        - { side: A, x: 66, y: 32, w: 14, label: "阿登军团迈耶师", sub: "修道院右翼阵地" }
+        - { side: A, x: 87, y: 45, w: 14, label: "韦聚师 + 洛热旅", sub: "北岸莱尔讷·监视沙勒罗瓦" }
+        - { side: B, x: 34, y: 27, w: 16, label: "考尼茨奥荷主力", sub: "退守大朗—鲁夫鲁瓦—班什线" }
+        - { side: B, x: 94, y: 38, w: 12, label: "沙勒罗瓦守军", sub: "东线据守" }
+      arrows:
+        - { from: [65,58], to: [65,53], type: attack, label: "① 法军主力洛布渡河", lx: 73, ly: 59 }
+        - { from: [63,52], to: [56,35], type: attack, label: "② 欧普尔前卫北逼班什", lx: 68, ly: 40 }
+        - { from: [61,51], to: [38,38], type: attack, label: "③ 弗罗芒坦师进逼大朗", lx: 46, ly: 39 }
+        - { from: [61,53], to: [47,47], type: attack, label: "④ 米勒师经梅尔布圣玛丽西进", lx: 50, ly: 53 }
+        - { from: [45,51], to: [36,30], type: retreat, label: "⑤ 凌晨4时联军前哨后撤", lx: 25, ly: 45 }
+
+    - date: "5月21日"
+      label: 韦尔内克包抄攻占埃尔克林 / 克莱贝尔刺刀反击夺村 / 指挥分裂错失包抄
+      note: "上午8时，考尼茨率联军全线反击：右翼达维多维奇沿公路正面进攻，韦尔内克率6个营及2个骑兵中队自维莱尔西尔尼科尔北上包抄法军左翼，炮击后攻占埃尔克林村。克莱贝尔投入索朗重骑兵冲击奥军，随后指挥蓬塞率3个营组成纵队发起刺刀冲锋，击退韦尔内克骑兵并重夺埃尔克林；米勒师里夏尔旅及下午3时抵达的德斯波师接管稳固防线，莫伯日守军法韦罗亦派2,000人袭击阿斯旺。交战期间，迪埃姆向克莱贝尔提议包抄联军左翼，德雅尔丹因迈耶师隶属阿登军团不归其直接指挥，而阿登军团司令沙博尼耶驻留方丹莱韦克，传令往返延误，法军未对联军左翼实施包抄。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 24, y: 52, label: "蓬塞3营纵队刺刀反击" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 75, y: 31, label: "沙博尼耶驻留·传令延误" }
+      units:
+        - { side: A, x: 36, y: 51, w: 15, label: "克莱贝尔 + 蓬塞3营 + 索朗骑兵", sub: "反击重夺埃尔克林" }
+        - { side: A, x: 46, y: 47, w: 14, label: "米勒师里夏尔旅 + 德斯波师", sub: "15时接管稳固防线" }
+        - { side: A, x: 52, y: 36, w: 14, label: "弗罗芒坦师（迪埃姆旅）", sub: "提议包抄联军左翼" }
+        - { side: A, x: 66, y: 33, w: 13, label: "迈耶师（阿登军团）", sub: "待命未获直接调令" }
+        - { side: A, x: 13, y: 76, w: 13, label: "法韦罗纵队（2,000人）", sub: "自莫伯日出击阿斯旺" }
+        - { side: B, x: 23, y: 47, w: 15, label: "韦尔内克包抄纵队", sub: "6营2骑兵中队·一度占埃尔克林" }
+        - { side: B, x: 41, y: 33, w: 15, label: "达维多维奇 + 考尼茨主力", sub: "沿公路正面进攻" }
+      arrows:
+        - { from: [16,44], to: [34,55], type: co, label: "① 韦尔内克北上包抄占埃尔克林", lx: 15, ly: 50 }
+        - { from: [41,35], to: [48,43], type: co, label: "② 达维多维奇正面强攻", lx: 38, ly: 39 }
+        - { from: [41,53], to: [36,55], type: attack, label: "③ 克莱贝尔指挥蓬塞刺刀夺村", lx: 46, ly: 58 }
+        - { from: [55,49], to: [47,48], type: attack, label: "④ 15时德斯波师增援稳固防线", lx: 58, ly: 52 }
+        - { from: [12,82], to: [12,72], type: attack, label: "⑤ 莫伯日派兵牵制", lx: 8, ly: 78 }
+
+
+    - date: "5月23日"
+      label: 克莱贝尔率1.5万人北袭尼韦勒 / 河岸桥头堡兵力削弱 / 考尼茨秘密集结
+      note: "法军决定分兵北上征粮：克莱贝尔率迪埃姆旅、迈耶师、欧普尔轻骑兵等部共约15,000人向北突袭尼韦勒。考尼茨集结约24,000名奥荷联军部署于前线。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 44, y: 45, label: "桥头堡留守兵力削弱" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 83, y: 20, label: "克莱贝尔分兵北上征粮" }
+      units:
+        - { side: A, x: 74, y: 12, w: 16, label: "克莱贝尔北征纵队（15,000人）", sub: "迈耶师 + 迪埃姆旅 + 欧普尔骑兵" }
+        - { side: A, x: 43, y: 49, w: 16, label: "留守主力（弗罗芒坦/米勒/蒙泰居）", sub: "正面兵力单薄" }
+        - { side: B, x: 38, y: 29, w: 17, label: "考尼茨奥荷联军（24,000人）", sub: "秘密集结准备拂晓总攻" }
+      arrows:
+        - { from: [63,32], to: [74,9], type: attack, label: "① 克莱贝尔率1.5万人北袭尼韦勒", lx: 82, ly: 23 }
+
+    - date: "5月24日"
+      label: 凌晨大雾五路奇袭 / 联军突破防线直扑渡口 / 克莱贝尔回援掩护南撤
+      note: "凌晨大雾，考尼茨分五路纵队对桑布尔河北岸法军发起全线进攻。奥荷联军突破弗罗芒坦师与米勒师正面防线，骑兵冲入法军炮兵阵地；联军主力向埃尔克林与洛布渡口推进。法军全线向桑布尔河浮桥撤退，丢弃多门火炮与辎重。克莱贝尔率部南返，在北岸高地阻击追兵，掩护法军余部撤回桑布尔河南岸。法军伤亡及被俘3,000至5,400人，损失约30门火炮及40辆辎重车。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 24, y: 38, label: "凌晨大雾 · 考尼茨五路纵队奇袭" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 57, label: "丢弃火炮30门 · 辎重40辆" }
+      units:
+        - { side: B, x: 38, y: 35, w: 17, label: "考尼茨五路总攻纵队（24,000人）", sub: "大雾突破·骑兵席卷炮阵" }
+        - { side: A, x: 41, y: 49, w: 16, label: "弗罗芒坦师 + 米勒师 + 蒙泰居师", sub: "正面防线崩溃·向浮桥溃退" }
+        - { side: A, x: 62, y: 46, w: 15, label: "克莱贝尔回援纵队", sub: "北岸高地阻击追兵断后" }
+      arrows:
+        - { from: [26,34], to: [35,53], type: co, label: "① 联军右路直扑埃尔克林渡口", lx: 19, ly: 46 }
+        - { from: [38,34], to: [41,47], type: co, label: "② 中左路大雾突破法军正面", lx: 31, ly: 41 }
+        - { from: [48,34], to: [51,48], type: co, label: "③ 骑兵突入炮兵阵地", lx: 49, ly: 40 }
+        - { from: [56,33], to: [63,52], type: co, label: "④ 联军左路压向洛布渡口", lx: 58, ly: 43 }
+        - { from: [74,10], to: [63,44], type: attack, label: "⑤ 克莱贝尔急行军南返阻击断后", lx: 78, ly: 28 }
+        - { from: [38,54], to: [34,65], type: retreat, label: "⑥ 埃尔克林方向溃退南岸", lx: 24, ly: 63 }
+        - { from: [54,53], to: [64,63], type: retreat, label: "⑦ 洛布浮桥掩护余部南撤", lx: 69, ly: 62 }
 
 
 
