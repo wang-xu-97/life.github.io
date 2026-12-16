@@ -1421,7 +1421,7 @@ GrandReng_Erquelinnes_1792:
         - { from: [54,53], to: [64,63], type: retreat, label: "⑦ 洛布浮桥掩护余部南撤", lx: 69, ly: 62 }
 
 glorious_first_of_june_1794:
-  title: 1794年6月1日 · 光荣的六月一日海战（第三次韦桑岛海战）
+  title: 1794年6月1日 · 光荣的（英国命名，因其大胜）六月一日海战（第三次韦桑岛海战）
   date: "1794-05-28/06-01"
   place: 大西洋 · 韦桑岛以西约430海里—布雷斯特外海
   legendA: 英军
