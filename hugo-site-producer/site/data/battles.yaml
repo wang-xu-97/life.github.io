@@ -1518,3 +1518,151 @@ glorious_first_of_june_1794:
         - { from: [65,64], to: [93,51], type: co, label: "⑤ 运粮船队安全驶入布雷斯特", lx: 76, ly: 63 }
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+charleroi_1794:
+  title: 1794年5—6月 · 第一次沙勒罗瓦围城与弗勒吕斯外围战
+  date: "1794-05-26/06-03"
+  place: 桑布尔河—皮耶通河 · 沙勒罗瓦—马尔谢讷桥—戈斯利—朗萨尔—弗勒吕斯
+  legendA: 法军
+  legendB: 联军
+  verdict: 法军合围沙勒罗瓦并攻占马尔谢讷桥，但6月3日奥兰治亲王四路反攻击溃东北翼与北翼，迈耶师险被切断退路，马尔索死守马尔谢讷桥掩护法军退回桑布尔河南岸，第一次围城解除
+  note: "5月26日，圣茹斯特下令次日强攻：舍雷尔率两师留守索尔勒桑布尔至奥尔讷修道院一线，沙博尼耶与德雅尔丹率约3万人进逼沙勒罗瓦；27日法军进攻拉通布营地受挫，但奥军当夜主动撤入城内。29日，法军炮击夺取马尔谢讷桥，马尔索师与弗罗芒坦师北渡推进至城北。30日法军完成合围：迈耶师（8,000人）在城北洛德兰萨尔至吉伊一线挖壕炮击围城，马尔索师、弗罗芒坦师、韦聚师分守西翼方丹莱韦克、北翼戈斯利及东北翼朗萨尔至朗比萨尔掩护。6月1日，奥兰治亲王接替考尼茨指挥联军并增援至3.5万人。6月3日，联军分四路向心反攻，击溃东北翼韦聚师并夹击攻克戈斯利（弗罗芒坦坠马后撤）；迈耶师遭城内外夹击突围，马尔索师死守马尔谢讷桥击退荷军骑兵，掩护法军经马尔谢讷桥与夏特莱撤回南岸。法军伤亡及被俘约2,000人，联军伤亡约430人，第一次沙勒罗瓦围城解除。"
+  # 1794年5月26日—6月3日 戈斯利战役（Battle of Gosselies / 第一次沙勒罗瓦围城战）底图与逐日帧数据
+
+  shapes:
+      # ===== 桑布尔河与支流皮耶通河（自西南蒂安/奥尔讷流向东北马尔谢讷桥/沙勒罗瓦/夏特莱） =====
+      - { kind: polyline, class: bf-river, points: [[2,78],[14,72],[26,65],[38,61],[50,58],[62,57],[76,56],[94,54]] }
+      - { kind: text, rank: 2, class: bf-lbl-river, x: 10, y: 71, label: "桑布尔河" }
+      # 皮耶通河（自北向南汇入马尔谢讷桥附近桑布尔河）
+      - { kind: polyline, class: bf-river, points: [[24,18],[32,32],[38,46],[38,61]] }
+      - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 31, y: 29, label: "皮耶通河" }
+
+      # ===== 道路网 =====
+      # 蒂安/奥尔讷修道院—方丹莱韦克—戈斯利—布鲁塞尔方向
+      - { kind: polyline, class: bf-road, points: [[6,64],[14,54],[22,42],[44,24],[46,8]] }
+      # 方丹莱韦克—马尔谢讷桥—沙勒罗瓦—吉伊—弗勒吕斯
+      - { kind: polyline, class: bf-road, points: [[22,42],[38,61],[50,58],[58,47],[78,26],[92,16]] }
+      # 戈斯利—洛德兰萨尔—沙勒罗瓦（南北主干道）
+      - { kind: polyline, class: bf-road, points: [[44,24],[47,42],[50,58]] }
+      # 戈斯利—朗萨尔—朗比萨尔—弗勒吕斯（北翼横向线）
+      - { kind: polyline, class: bf-road, points: [[44,24],[62,28],[76,34],[78,26]] }
+      # 南岸横向营地道路（索尔勒桑布尔—奥尔讷—拉通布—沙勒罗瓦南岸—夏特莱）
+      - { kind: polyline, class: bf-road, points: [[4,84],[16,74],[34,68],[50,62],[76,58],[94,62]] }
+
+      # ===== 南部与沿河渡口要点（西→东） =====
+      - { kind: circle, class: bf-point, x: 6, y: 76, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 6, y: 79.5, label: "蒂安" }
+
+      - { kind: circle, class: bf-point, x: 16, y: 70, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 16, y: 73.5, label: "奥尔讷修道院" }
+
+      - { kind: circle, class: bf-point, x: 34, y: 66, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 33, y: 69.5, label: "拉通布营地" }
+
+      - { kind: circle, class: bf-point, x: 38, y: 61, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 39, y: 64.5, label: "马尔谢讷桥" }
+
+      - { kind: circle, class: bf-point, x: 50, y: 58, r: 1.6 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 50, y: 62, label: "沙勒罗瓦" }
+
+      - { kind: circle, class: bf-point, x: 76, y: 56, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 76, y: 59.5, label: "夏特莱" }
+
+      # ===== 北岸围城与交战要点（西→东） =====
+      - { kind: circle, class: bf-point, x: 22, y: 42, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 20, y: 42, label: "方丹莱韦克" }
+
+      - { kind: circle, class: bf-point, x: 47, y: 44, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 45, y: 44, label: "洛德兰萨尔" }
+
+      - { kind: circle, class: bf-point, x: 58, y: 47, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 60, y: 47.5, label: "吉伊" }
+
+      - { kind: circle, class: bf-point, x: 44, y: 24, r: 1.5 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 21.5, label: "戈斯利" }
+
+      - { kind: circle, class: bf-point, x: 62, y: 28, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 62, y: 25.5, label: "朗萨尔" }
+
+      - { kind: circle, class: bf-point, x: 76, y: 34, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 78, y: 35, label: "朗比萨尔" }
+
+      - { kind: circle, class: bf-point, x: 78, y: 26, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 78, y: 23.5, label: "弗勒吕斯" }
+
+      # ===== 河岸方位标注 =====
+      - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 92, y: 51, label: "桑布尔河北岸" }
+      - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 92, y: 59, label: "桑布尔河南岸" }
+
+  phases:
+      - date: "5月26日—29日"
+        label: 法军第三次强渡桑布尔河 / 攻占拉通布营地与马尔谢讷桥 / 推进至沙勒罗瓦北郊
+        note: "5月26日，蒂安军事会议上国民代表圣茹斯特下令次日强攻。舍雷尔率蒙泰居师与米勒师留守索尔勒桑布尔至奥尔讷修道院一线，沙博尼耶与德雅尔丹指挥约30,000人向沙勒罗瓦推进。马尔索师进攻南岸拉通布营地，弗罗芒坦师进攻受挫，马尔索部士兵因缺粮拒绝出击，但奥军当夜主动撤出拉通布高地退入沙勒罗瓦。29日，法军炮击并攻占马尔谢讷桥，马尔索师与弗罗芒坦师渡过桑布尔河与皮耶通河，推进至沙勒罗瓦北郊。"
+        shapes:
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 10, y: 66, label: "舍雷尔率两师留守左翼河防" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 26, y: 56, label: "29日炮击夺取马尔谢讷桥" }
+        units:
+          - { side: A, x: 11, y: 74, w: 15, label: "舍雷尔左翼（蒙泰居师+米勒师）", sub: "留守奥尔讷修道院河防" }
+          - { side: A, x: 35, y: 55, w: 15, label: "马尔索师 + 弗罗芒坦师", sub: "夺取拉通布与马尔谢讷桥北渡" }
+          - { side: A, x: 52, y: 49, w: 14, label: "沙博尼耶 + 德雅尔丹主力", sub: "约30,000人推进至城北" }
+          - { side: B, x: 48, y: 56, w: 14, label: "沙勒罗瓦奥荷守军", sub: "放弃拉通布缩入城防" }
+        arrows:
+          - { from: [24,69], to: [33,66], type: attack, label: "① 27日逼退拉通布奥军", lx: 22, ly: 75 }
+          - { from: [36,64], to: [39,58], type: attack, label: "② 29日强渡马尔谢讷桥", lx: 43, ly: 67 }
+          - { from: [41,56], to: [49,51], type: attack, label: "③ 推进至沙勒罗瓦北郊", lx: 31, ly: 50 }
+
+      - date: "5月30日—6月2日"
+        label: 迈耶师合围炮击沙勒罗瓦 / 法军三师展开外围警戒线 / 奥兰治亲王增援集结
+        note: "5月30日法军完成对沙勒罗瓦的合围，由阿登军团迈耶师（约8,000人）在城北洛德兰萨尔至吉伊一线挖掘壕沟实施炮击围城；马尔索师部署于西翼方丹莱韦克与马尔谢讷桥，弗罗芒坦师部署于北翼戈斯利，韦聚师部署于东北翼朗萨尔至朗比萨尔一线掩护围城。6月1日，联军由奥兰治亲王接替考尼茨指挥并获增援至35,000人，在沙勒罗瓦外围集结准备解围。"
+        shapes:
+          - { kind: polyline, class: bf-ridge, points: [[43,49],[48,45],[56,47],[58,53]] }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 54, y: 42, label: "迈耶师围城壕沟与炮兵阵地" }
+        units:
+          - { side: A, x: 51, y: 48, w: 15, label: "阿登军团迈耶师（8,000人）", sub: "洛德兰萨尔—吉伊围城炮击" }
+          - { side: A, x: 24, y: 47, w: 15, label: "马尔索师", sub: "西翼方丹莱韦克—马尔谢讷桥" }
+          - { side: A, x: 44, y: 29, w: 14, label: "弗罗芒坦师", sub: "北翼戈斯利警戒" }
+          - { side: A, x: 68, y: 32, w: 15, label: "韦聚师", sub: "东北翼朗萨尔—朗比萨尔" }
+          - { side: B, x: 50, y: 56, w: 12, label: "沙勒罗瓦守军", sub: "城内据守待援" }
+          - { side: B, x: 54, y: 14, w: 17, label: "奥兰治亲王联军（35,000人）", sub: "6月1日接替考尼茨集结解围" }
+        arrows:
+          - { from: [48,46], to: [50,55], type: attack, label: "① 迈耶师挖掘壕沟炮击围城", lx: 63, ly: 52 }
+          - { from: [54,10], to: [54,16], type: co, label: "② 联军获增援至3.5万人集结", lx: 69, ly: 12 }
+
+      - date: "6月3日"
+        label: 奥兰治亲王四路向心反攻 / 戈斯利与东北翼溃败 / 马尔索死守马尔谢讷桥断后
+        note: "奥兰治亲王率33,500至35,000名奥荷联军分四路向心反攻：第一路攻西翼方丹莱韦克，第二路自北直攻戈斯利，第三路自东北攻朗萨尔，第四路攻弗勒吕斯与朗比萨尔。第三、第四纵队击溃东北翼韦聚师，第二、第三纵队夹击北翼戈斯利，弗罗芒坦坠马后其师迅速后撤（战后国民代表勒瓦瑟尔与居通误判其酗酒将其革职）。迈耶师在沙勒罗瓦守军与联军突击队夹击下险被切断退路，马尔索师死守马尔谢讷桥击退荷军骑兵，掩护法军各部经马尔谢讷桥及夏特莱退回桑布尔河南岸。法军伤亡及被俘约2,000人、损失火炮1门，联军伤亡约424至444人，第一次沙勒罗瓦围城解除。"
+        shapes:
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 34, y: 20, label: "弗罗芒坦坠马 · 戈斯利失守" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 25, y: 63, label: "马尔索死守桥梁击退荷军骑兵" }
+        units:
+          - { side: B, x: 20, y: 31, w: 14, label: "联军第一纵队", sub: "攻西翼方丹莱韦克" }
+          - { side: B, x: 44, y: 16, w: 14, label: "联军第二纵队", sub: "自北直攻戈斯利" }
+          - { side: B, x: 64, y: 18, w: 14, label: "联军第三纵队", sub: "攻朗萨尔夹击戈斯利" }
+          - { side: B, x: 82, y: 21, w: 14, label: "联军第四纵队", sub: "攻弗勒吕斯与朗比萨尔" }
+          - { side: A, x: 44, y: 31, w: 14, label: "弗罗芒坦师", sub: "遭夹击溃退南撤" }
+          - { side: A, x: 69, y: 35, w: 14, label: "韦聚师", sub: "东北翼被击溃向夏特莱撤退" }
+          - { side: A, x: 52, y: 49, w: 14, label: "迈耶师", sub: "遭城内外夹击突围南撤" }
+          - { side: A, x: 35, y: 57, w: 15, label: "马尔索师", sub: "死守马尔谢讷桥掩护全军" }
+        arrows:
+          - { from: [20,33], to: [22,40], type: co, label: "① 第一纵队攻方丹莱韦克", lx: 11, ly: 36 }
+          - { from: [44,18], to: [44,23], type: co, label: "② 第二纵队正面强攻戈斯利", lx: 31, ly: 15 }
+          - { from: [63,20], to: [47,24], type: co, label: "③ 第三纵队击破朗萨尔夹击戈斯利", lx: 56, ly: 14 }
+          - { from: [81,23], to: [77,32], type: co, label: "④ 第四纵队击溃东北翼韦聚师", lx: 85, ly: 29 }
+          - { from: [48,51], to: [39,60], type: retreat, label: "⑤ 迈耶师与弗罗芒坦师经马尔谢讷桥南撤", lx: 56, ly: 66 }
+          - { from: [71,38], to: [76,55], type: retreat, label: "⑥ 韦聚师向夏特莱撤退渡河", lx: 83, ly: 46 }
