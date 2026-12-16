@@ -2006,9 +2006,9 @@ gosselies_and_lambusart_1794:
           - { side: A, x: 52, y: 28, w: 15, label: "莫洛师 + 尚皮奥内师", sub: "莫洛坚守·尚皮奥内后撤露缺口" }
           - { side: A, x: 80, y: 35, w: 15, label: "勒费弗尔师 + 马尔索部", sub: "苦战抵御拉图尔与博利厄" }
         arrows:
-          - { from:, to: [25, 28], type: co, label: "① 瓦滕斯莱本攻特拉泽尼", lx: 13, ly: 21 }
+          - { from: [24,22], to: [25, 28], type: co, label: "① 瓦滕斯莱本攻特拉泽尼", lx: 13, ly: 21 }
           - { from: [25,28], to: [26,19], type: attack, label: "② 克莱贝尔反推击溃联军右路", lx: 13, ly: 15 }
-          - { from: [67], to: [64, 28], type: co, label: "③ 拉图尔突破朗萨尔撕开缺口", lx: 69, ly: 16 }
+          - { from: [67,22], to: [64, 28], type: co, label: "③ 拉图尔突破朗萨尔撕开缺口", lx: 69, ly: 16 }
           - { from: [86,26], to: [86,35], type: co, label: "④ 博利厄猛攻旺费尔塞", lx: 91, ly: 30 }
       - date: "6月16日午后"
         label: 右翼马尔索与勒费弗尔被击退 / 法军全线被割裂 / 儒尔当有序撤回桑布尔河南岸
