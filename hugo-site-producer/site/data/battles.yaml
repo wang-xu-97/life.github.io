@@ -1154,3 +1154,176 @@ brest_krzemien_1792:
         - { from: [46,34], to: [32,22], type: retreat, label: "⑤ 夜转移文格鲁夫", lx: 38, ly: 26 }        
 
 
+
+grand_reng_1792:
+  title: 1792年5月桑布尔河—大朗战役
+  date: "1792-05-10/13"
+  place: 桑布尔河沿线 · 蒂安西—蒂安东—比耶讷-莱阿帕尔森林—梅尔布勒沙托—大朗—鲁夫鲁瓦—佩尚
+  legendA: 法军
+  legendB: 奥军
+  verdict: 法军夺取桑布尔河北岸桥头堡并攻入大朗村，但右翼误判导致弗罗芒坦师溃退，金迈尔骑兵突击左翼，法军全线撤回桑布尔河南岸
+  note: "5月10日法军自莫伯日、博蒙营地向桑布尔河推进，西侧德雅尔丹北方军向蒂安西，东侧沙博尼耶阿登军向蒂安东。11日考尼茨分兵反击，德根席尔德攻洛布，达维多维奇沿比耶讷-莱阿帕尔森林南缘包抄，将弗罗芒坦部逼至河边；迪埃姆前卫回援夹击，双方在森林因大雨弹药哑火展开白刃战，傍晚考尼茨后撤鲁夫鲁瓦高地。12日迪埃姆与弗罗芒坦向西北进攻，金迈尔后卫放弃拉比西埃与梅尔布勒沙托对岸河防营地；工兵在马庞、拉比西埃架浮桥，米勒师、德斯波师、索朗骑兵师渡河，傍晚在梅尔布勒沙托巷战，法军前卫第10、第32轻步兵营刺刀冲锋逐出奥军后卫；沙博尼耶部东北偏离至方丹莱韦克。13日德雅尔丹三路进攻大朗、鲁夫鲁瓦、佩尚；迪埃姆占佩尚，弗罗芒坦越佩尚向鲁夫鲁瓦推进时布瓦塞误判调离掩护骑兵，弗罗芒坦师被金迈尔骑兵击溃；内伊率第4骠骑兵团中队侧翼反冲锋，右翼法军掩护撤退至出发营地；左翼米勒、德斯波三次刺刀冲锋大朗村，村内白刃战；金迈尔骑兵突击左翼右翼，法军全线撤回桑布尔河南岸。"
+  shapes:
+    # ===== 桑布尔河（自西南莫伯日流向东北蒂安/奥尔讷） =====
+    - { kind: polyline, class: bf-river, points: [[2,74],[14,68],[26,63],[38,60],[50,59],[62,58],[74,55],[86,51],[98,47]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 9, y: 67, label: "桑布尔河" }
+
+    # ===== 道路 =====
+    # 莫伯日—拉比西埃—大朗
+    - { kind: polyline, class: bf-road, points: [[12,84],[20,72],[28,62],[28,48],[26,34]] }
+    # 莫伯日—梅尔布勒沙托—鲁夫鲁瓦
+    - { kind: polyline, class: bf-road, points: [[12,84],[26,74],[40,66],[44,57],[44,44],[44,34]] }
+    # 博蒙—洛布/蒂安—方丹莱韦克
+    - { kind: polyline, class: bf-road, points: [[58,86],[64,72],[68,57],[74,44],[82,34]] }
+    # 南岸横向营地道路（莫伯日—博蒙）
+    - { kind: polyline, class: bf-road, points: [[12,84],[35,86],[58,86],[76,82]] }
+    # 北岸横向连接线（大朗—鲁夫鲁瓦—佩尚—洛布）
+    - { kind: polyline, class: bf-road, points: [[26,34],[44,34],[56,38],[65,55]] }
+
+    # ===== 城镇与要点（严格按真实西→东地理排序） =====
+    - { kind: circle, class: bf-point, x: 12, y: 84, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong", x: 14, y: 87, label: "莫伯日" }
+    - { kind: circle, class: bf-point, x: 58, y: 86, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong", x: 60, y: 88, label: "博蒙营地" }
+
+    # 沿河渡口与城镇（西→东：马庞 -> 拉比西埃 -> 梅尔布勒沙托 -> 洛布 -> 蒂安 -> 奥尔讷）
+    - { kind: circle, class: bf-point, x: 20, y: 65, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 18, y: 62.5, label: "马庞" }
+
+    - { kind: circle, class: bf-point, x: 30, y: 61, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 30, y: 58.5, label: "拉比西埃" }
+
+    - { kind: circle, class: bf-point, x: 44, y: 57, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 43, y: 54.5, label: "梅尔布勒沙托" }
+
+    - { kind: circle, class: bf-point, x: 65, y: 55, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 64, y: 52.5, label: "洛布" }
+
+    - { kind: circle, class: bf-point, x: 72, y: 56, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 74, y: 57.5, label: "蒂安" }
+
+    - { kind: circle, class: bf-point, x: 84, y: 51, r: 1.0 }
+    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 84, y: 48.5, label: "奥尔讷修道院" }
+
+    # 森林地标
+    - { kind: polygon, class: bf-forest, points: [[34,49],[39,46],[43,48],[42,52],[36,52]] }
+    - { kind: text, rank: 3, class: "bf-lbl-sm", x: 36, y: 45, label: "萨利埃蒙森林" }
+
+    - { kind: polygon, class: bf-forest, points: [[50,51],[56,47],[63,48],[64,53],[57,55],[51,54]] }
+    - { kind: text, rank: 2, class: "bf-lbl-sm", x: 57, y: 51, label: "比耶讷-莱阿帕尔森林" }
+
+    # 北部决战高地线（西→东：大朗 -> 鲁夫鲁瓦 -> 佩尚 -> 方丹莱韦克）
+    - { kind: circle, class: bf-point, x: 26, y: 34, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 26, y: 31.5, label: "大朗" }
+
+    - { kind: circle, class: bf-point, x: 44, y: 34, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 31.5, label: "鲁夫鲁瓦" }
+    - { kind: polyline, class: bf-ridge, points: [[38,28],[44,26],[50,28]] }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 44, y: 24, label: "鲁夫鲁瓦高地" }
+
+    - { kind: circle, class: bf-point, x: 56, y: 38, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 57, y: 35.5, label: "佩尚" }
+
+    - { kind: circle, class: bf-point, x: 82, y: 34, r: 1.1 }
+    - { kind: text, rank: 2, class: "bf-lbl", x: 84, y: 35, label: "方丹莱韦克" }
+
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 44, label: "桑布尔河北岸" }
+    - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 53, label: "桑布尔河南岸" }
+
+  phases:
+    - date: "5月10日"
+      label: 法军分两路北进 / 夺取洛布与蒂安桥头堡
+      note: "法军从莫伯日及博蒙周边营地出发，分兵两路：西侧德雅尔丹部北方军向蒂安西，东侧沙博尼耶部阿登军向蒂安东，向桑布尔河推进，夺取北岸桥头堡。"
+      units:
+        - { side: A, x: 18, y: 78, w: 15, label: "德雅尔丹部北方军", sub: "自莫伯日向北推进" }
+        - { side: A, x: 42, y: 76, w: 15, label: "弗罗芒坦与迪埃姆", sub: "向洛布河段突击" }
+        - { side: A, x: 66, y: 78, w: 15, label: "沙博尼耶部阿登军", sub: "自博蒙向蒂安推进" }
+      arrows:
+        - { from: [18,75], to: [25,65], type: attack, label: "① 西路受阻于河防营地", lx: 11, ly: 69 }
+        - { from: [45,73], to: [63,56], type: attack, label: "② 强渡并夺取洛布桥头堡", lx: 43, ly: 64 }
+        - { from: [67,75], to: [72,57], type: attack, label: "③ 东路军强渡蒂安", lx: 76, ly: 67 }
+
+    - date: "5月11日"
+      label: 考尼茨分兵反击 / 森林白刃战 / 后撤鲁夫鲁瓦高地
+      note: "考尼茨分兵：德根席尔德纵队攻洛布，达维多维奇纵队沿比耶讷-莱阿帕尔森林南缘包抄，反击桑布尔河防线，将弗罗芒坦部逼至河边。北进中的迪埃姆前卫纵队回援夹击。双方因大雨弹药哑火，在比耶讷-莱阿帕尔森林展开白刃战；傍晚考尼茨部后撤鲁夫鲁瓦高地。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 57, y: 45, label: "大雨 · 弹药哑火 · 白刃战" }
+      units:
+        - { side: B, x: 68, y: 40, w: 14, label: "德根席尔德纵队", sub: "反扑洛布" }
+        - { side: B, x: 46, y: 42, w: 15, label: "考尼茨与达维多维奇", sub: "沿森林南缘包抄反击" }
+        - { side: A, x: 56, y: 57, w: 15, label: "弗罗芒坦师", sub: "被逼至洛布河边" }
+        - { side: A, x: 75, y: 48, w: 14, label: "迪埃姆前卫纵队", sub: "自北侧回援夹击" }
+      arrows:
+        - { from: [68,42], to: [65,53], type: co, label: "① 德根席尔德攻洛布", lx: 76, ly: 43 }
+        - { from: [47,44], to: [54,54], type: co, label: "② 联军主力夹击森林", lx: 34, ly: 49 }
+        - { from: [73,49], to: [62,53], type: attack, label: "③ 迪埃姆回援夹击", lx: 76, ly: 53 }
+        - { from: [46,40], to: [44,35], type: retreat, label: "④ 傍晚联军后撤鲁夫鲁瓦高地", lx: 34, ly: 34 }
+
+    - date: "5月12日"
+      label: 法军全线架浮桥渡河 / 梅尔布勒沙托巷战 / 阿登军团抗命偏离
+      note: "迪埃姆前卫纵队与弗罗芒坦师从比耶讷-莱阿帕尔森林向西北进攻，金迈尔的奥军后卫放弃拉比西埃与梅尔布勒沙托对岸的河防营地。工兵即在马庞和拉比西埃架浮桥，米勒师（11,000人）、德斯波师（9,000人）、索朗骑兵师渡过桑布尔河。傍晚法军向梅尔布勒沙托推进，与断后的奥地利步兵及巴尔科骠骑兵发生巷战；法军前卫包括第10、第32轻步兵营在暮色中发起刺刀冲锋，将奥军后卫逐出城镇。沙博尼耶部向东北偏离战场，停留在方丹莱韦克。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 14, y: 65, label: "马庞浮桥" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 28, y: 65, label: "拉比西埃浮桥" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 45, y: 50, label: "梅尔布勒沙托巷战 · 刺刀冲锋" }
+      units:
+        - { side: A, x: 56, y: 46, w: 15, label: "迪埃姆前卫纵队", sub: "自森林向西北驱逐后卫" }
+        - { side: A, x: 52, y: 54, w: 14, label: "弗罗芒坦师", sub: "向梅尔布勒沙托推进" }
+        - { side: A, x: 15, y: 76, w: 14, label: "米勒师", sub: "11,000人 · 马庞渡河" }
+        - { side: A, x: 31, y: 74, w: 14, label: "德斯波师", sub: "9,000人 · 拉比西埃渡河" }
+        - { side: A, x: 47, y: 72, w: 14, label: "索朗骑兵师", sub: "随西路渡河" }
+        - { side: A, x: 82, y: 39, w: 15, label: "沙博尼耶部", sub: "抗命偏离 · 停方丹莱韦克烤面包" }
+        - { side: B, x: 28, y: 52, w: 14, label: "金迈尔奥军后卫", sub: "放弃河防营地后撤" }
+        - { side: B, x: 41, y: 55, w: 14, label: "奥军步兵与巴尔科骠骑兵", sub: "梅尔布勒沙托断后" }
+      arrows:
+        - { from: [54,45], to: [36,44], type: attack, label: "① 向西北击退后卫", lx: 48, ly: 39 }
+        - { from: [16,73], to: [20,63], type: attack, label: "② 米勒师渡河", lx: 10, ly: 69 }
+        - { from: [31,71], to: [30,59], type: attack, label: "③ 德斯波师渡河", lx: 25, ly: 68 }
+        - { from: [46,69], to: [44,58], type: attack, label: "④ 索朗骑兵渡河", lx: 52, ly: 65 }
+        - { from: [50,55], to: [44,56], type: attack, label: "⑤ 刺刀攻占梅尔布勒沙托", lx: 60, ly: 59 }
+        - { from: [72,54], to: [81,41], type: retreat, label: "⑥ 沙博尼耶部抗命偏离", lx: 83, ly: 49 }
+
+    - date: "5月13日"
+      label: 三路强攻大朗—鲁夫鲁瓦—佩尚 / 右翼遭骑兵突击 / 全线溃退南岸
+      note: "德雅尔丹兵分三路：左翼米勒师、德斯波师、索朗骑兵师进攻大朗；中路弗罗芒坦师进攻鲁夫鲁瓦；右翼迪埃姆部进攻佩尚。迪埃姆部迅速占领佩尚。弗罗芒坦师越过佩尚向鲁夫鲁瓦推进时，法军骑兵指挥官布瓦塞误判右后方有奥军骑兵来袭，将掩护骑兵全部调离，导致弗罗芒坦师步兵被金迈尔部奥军骑兵击溃。弗罗芒坦师第4骠骑兵团上尉米歇尔·内伊率骠骑兵中队向追击过深的奥军轻骑兵侧翼发起反冲锋，右翼法军掩护撤退至出发营地。左翼米勒师和德斯波师发起三次刺刀冲锋强攻大朗村，于村内与奥军展开白刃战。因右翼法军撤退，金迈尔部骑兵突击队冲击米勒师和德斯波师右翼，左翼法军溃败，全线撤回桑布尔河南岸。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 18, y: 38, label: "三次刺刀冲锋 · 村内白刃战" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 44, label: "布瓦塞误判调离掩护骑兵" }
+      units:
+        - { side: A, x: 24, y: 46, w: 16, label: "米勒师 + 德斯波师 + 索朗骑兵", sub: "左翼 · 攻大朗" }
+        - { side: A, x: 43, y: 46, w: 14, label: "弗罗芒坦师", sub: "中路 · 攻鲁夫鲁瓦" }
+        - { side: A, x: 60, y: 47, w: 13, label: "迪埃姆部", sub: "右翼 · 攻佩尚" }
+        - { side: A, x: 56, y: 53, w: 14, label: "内伊第4骠骑兵中队", sub: "逆流反冲锋断后" }
+        - { side: B, x: 24, y: 29, w: 14, label: "韦尔内克奥荷守军", sub: "大朗村内白刃战" }
+        - { side: B, x: 44, y: 29, w: 14, label: "考尼茨主力", sub: "鲁夫鲁瓦高地炮火" }
+        - { side: B, x: 62, y: 33, w: 15, label: "金迈尔与德根席尔德骑兵", sub: "上午击溃弗罗芒坦师 / 17点砸垮左翼" }
+      arrows:
+        - { from: [25,43], to: [26,35], type: attack, label: "① 左翼三次强攻大朗", lx: 13, ly: 41 }
+        - { from: [43,43], to: [44,35], type: attack, label: "② 中路攻鲁夫鲁瓦", lx: 36, ly: 39 }
+        - { from: [59,44], to: [56,39], type: attack, label: "③ 右翼攻佩尚", lx: 67, ly: 41 }
+        - { from: [60,35], to: [46,44], type: co, label: "④ 上午金迈尔骑兵重创第10轻步兵营", lx: 65, ly: 37 }
+        - { from: [56,51], to: [58,42], type: attack, label: "⑤ 内伊骠骑兵反击掩护", lx: 68, ly: 49 }
+        - { from: [58,34], to: [29,44], type: co, label: "⑥ 17点金迈尔骑兵突击左翼结合部", lx: 43, ly: 36 }
+        - { from: [46,49], to: [44,56], type: retreat, label: "⑦ 中右翼退回梅尔布勒沙托营地", lx: 56, ly: 61 }
+        - { from: [24,49], to: [28,64], type: retreat, label: "⑧ 左翼溃败撤回南岸", lx: 14, ly: 57 }
+
+    - date: "5月14日—15日"
+      label: 迪埃姆负伤断后撤离 / 圣茹斯特焚毁修道院 / 拉比西埃三小时炮战
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 75, y: 47, label: "14日下午 · 圣茹斯特下令焚毁两座修道院" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 25, y: 66, label: "15日上午 · 隔河炮战三小时（浮桥未到）" }
+      units:
+        - { side: A, x: 40, y: 49, w: 15, label: "迪埃姆前卫残部", sub: "负伤坚守萨利埃蒙森林至14日晨" }
+        - { side: A, x: 27, y: 71, w: 15, label: "米勒炮兵与第68步兵团", sub: "拉比西埃南岸阻击" }
+        - { side: B, x: 29, y: 54, w: 15, label: "考尼茨追击主力", sub: "15日试图强渡拉比西埃受阻" }
+      arrows:
+        - { from: [41,52], to: [44,61], type: retreat, label: "① 14日晨掩护重炮撤回南岸", lx: 48, ly: 63 }
+        - { from: [29,56], to: [30,60], type: co, label: "② 15日联军强渡受阻退兵", lx: 15, ly: 56 }
+
+
+
+
+
+
+
+
