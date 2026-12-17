@@ -1381,7 +1381,7 @@ GrandReng_Erquelinnes_1792:
         - { side: B, x: 23, y: 47, w: 15, label: "韦尔内克包抄纵队", sub: "6营2骑兵中队·一度占埃尔克林" }
         - { side: B, x: 41, y: 33, w: 15, label: "达维多维奇 + 考尼茨主力", sub: "沿公路正面进攻" }
       arrows:
-        - { from: [16,44], to: [34,55], type: co, label: "① 韦尔内克北上包抄占埃尔克林", lx: 15, ly: 50 }
+        - { from: [16,44], to: [34,55], type: co, label: "① 韦尔内克包抄占埃尔克林", lx: 15, ly: 50 }
         - { from: [41,35], to: [48,43], type: co, label: "② 达维多维奇正面强攻", lx: 38, ly: 39 }
         - { from: [41,53], to: [36,55], type: attack, label: "③ 克莱贝尔指挥蓬塞刺刀夺村", lx: 46, ly: 58 }
         - { from: [55,49], to: [47,48], type: attack, label: "④ 15时德斯波师增援稳固防线", lx: 58, ly: 52 }
