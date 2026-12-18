@@ -2319,7 +2319,116 @@ battle_of_fleurus_1794:
 
 
 
+battle_of_gulf_of_roses_1795:
+  title: 弗勒吕斯战役
+  date: "1794-06-18/26"
+  place: 地中海—加泰罗尼亚布拉瓦海岸北端 · 罗塞斯湾—罗塞斯城—法国边境方向
+  legendA: 法军
+  legendB: 联军
+  note: "1795年2月4日，法军攻克加泰罗尼亚沿海要塞罗萨斯（玫瑰港）。 2月中旬，盖特船长指挥法国32门炮巡防舰“伊菲革涅亚”号与一艘护卫舰在加泰罗尼亚近海巡弋。海上骤起风暴，护卫舰失散失踪，“伊菲革涅亚”号孤舰航行于玫瑰湾外海。2月13日，西班牙海军中将胡安·德·兰加拉分舰队发现该舰，兰加拉随即下令旗舰——拥有112门火炮的三层甲板战列舰“玛丽亚·路易莎王后”号全速追击。法舰试图向东北突围返回法国港口，但西军巨舰航速迅猛，紧咬不舍。双方在强风中展开跨越二十四小时的昼夜追逐，不断以舰艏追击炮与舷侧炮交火。至2月14日清晨，法舰索具与船体在重炮轰击下严重受损，航速锐减且北逃路线被封，被迫折返退入玫瑰湾近岸水域。2月14日日间，双方在玫瑰湾内展开近距炮战。112炮战列舰抵近后倾泻密集齐射，迅速摧毁法舰甲板与炮位，法军官兵伤亡达280人。在舰体濒临沉没、无力再战的境地下，盖特船长下令降旗投降，西班牙舰队几乎无损俘获“伊菲革涅亚”号。一个多月后的3月30日，西班牙74门炮战列舰“蒙塔涅斯”号押解修复后的俘舰航行时，遭8艘法军战列舰与2艘巡防舰围截。“蒙塔涅斯”号抢先冲入圣费柳-德吉绍尔斯港，依托岸炮发弹1,100发，仅阵亡3人便击退法军舰队。"
+  
+  shapes:
+    # ===== 水系与海岸线 =====
+    - { kind: polyline, class: bf-river, points: [[34, 8], [32, 18], [39, 25], [33, 30], [27, 36], [28, 45], [35, 51], [29, 62], [22, 75], [14, 88]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 58, y: 52, label: "地中海 Mediterranean Sea" }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 42, y: 38, label: "玫瑰湾 Gulf of Roses" }
+    - { kind: polyline, class: bf-river, points: [[8, 43], [16, 44], [24, 44], [28, 45]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 17, y: 42.2, label: "弗卢维亚河 Fluvià" }
+    - { kind: polyline, class: bf-river, points: [[10, 56], [19, 55], [27, 54], [33, 53]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 20, y: 57.2, label: "特尔河 Ter" }
 
+    # ===== 道路 =====
+
+    # ===== 港口、岬角与要点 =====
+    # --- 玫瑰湾核心战区 ---
+    - { kind: circle, class: bf-point, x: 33, y: 30, r: 1.5 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 30.8, y: 30.5, label: "罗萨斯（玫瑰港）" }
+    - { kind: circle, class: bf-point, x: 39, y: 25, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 41, y: 25.5, label: "克雷乌斯角" }
+    - { kind: circle, class: bf-point, x: 36, y: 26, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 36, y: 23.3, label: "卡达克斯" }
+    - { kind: circle, class: bf-point, x: 27, y: 36, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 25, y: 36.8, label: "安普里亚斯" }
+    - { kind: circle, class: bf-point, x: 35, y: 51, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 37, y: 51.5, label: "埃斯塔尔蒂特" }
+    - { kind: circle, class: bf-point, x: 37, y: 53, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 39, y: 54.5, label: "梅德斯群岛" }
+
+    # --- 北翼法国鲁西永海岸 ---
+    - { kind: circle, class: bf-point, x: 34, y: 8, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 32, y: 8.8, label: "旺德尔港" }
+    - { kind: circle, class: bf-point, x: 32, y: 18, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 30, y: 18.8, label: "波尔沃" }
+
+    # --- 南翼加泰罗尼亚沿岸（后续追击与护航交战要点） ---
+    - { kind: circle, class: bf-point, x: 29, y: 62, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 27, y: 62.8, label: "帕拉莫斯" }
+    - { kind: circle, class: bf-point, x: 22, y: 75, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 19.8, y: 75.8, label: "圣费柳-德吉绍尔斯" }
+    - { kind: circle, class: bf-point, x: 14, y: 88, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 12, y: 88.8, label: "布拉内斯" }
+
+    # --- 内陆支撑点 ---
+    - { kind: circle, class: bf-point, x: 19, y: 27, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 16.8, y: 27.8, label: "菲格拉斯" }
+    - { kind: circle, class: bf-point, x: 12, y: 53, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 9.8, y: 53.8, label: "赫罗纳" }
+
+  phases:
+    - date: "1795年2月11日—2月13日"
+      label: 罗萨斯要塞易手后法舰巡弋 / 暴风雪打散法军分舰队 / 西班牙舰队发现猎物
+      note: "1795年2月4日，法军刚刚攻克加泰罗尼亚沿海要塞罗萨斯（玫瑰港）。2月中旬，由盖特船长（Captain Guet）指挥的法国32门炮巡防舰“伊菲革涅亚”号（Iphigénie）与一艘护卫舰奉命在加泰罗尼亚近海巡弋，掩护法军沿岸补给线。不料海上骤起剧烈风暴，法军护卫舰在狂风巨浪中与旗舰失散（事后推定沉没），仅剩“伊菲革涅亚”号孤舰在玫瑰湾外海航行。2月13日，正在附近海域巡逻的西班牙海军中将胡安·德·兰加拉（Juan de Lángara）分舰队发现了这艘落单的法军巡防舰，兰加拉当即下令旗舰——拥有112门火炮的三层甲板巨型战列舰“玛丽亚·路易莎王后”号（Reina María Luisa）全速追击。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 31, y: 33.5, label: "2月4日法军已攻占罗萨斯要塞" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 52, y: 31, label: "风暴打散法舰 · 护卫舰失踪" }
+      units:
+        - { side: A, x: 43, y: 29, w: 15, label: "伊菲革涅亚号（32炮巡防舰）", sub: "盖特船长指挥 · 风暴后孤舰巡弋" }
+        - { side: B, x: 56, y: 46, w: 16, label: "玛丽亚·路易莎王后号（112炮）", sub: "兰加拉旗舰 · 奉命全速北上追击" }
+        - { side: B, x: 64, y: 54, w: 15, label: "兰加拉西班牙分舰队主力", sub: "在加泰罗尼亚外海封锁警戒" }
+      arrows:
+        - { from: [46, 20], to: [43, 28], type: co, label: "① 法军巡防舰自克雷乌斯角南下巡弋", lx: 47, ly: 22 }
+        - { from: [58, 52], to: [51, 40], type: co, label: "② 112炮西舰发现法舰全速切入追击", lx: 58, ly: 41 }
+
+    - date: "2月13日午后—2月14日清晨"
+      label: 跨越二十四小时的海上追逐 / 火力悬殊的昼夜拉锯 / 法舰受创被逼入玫瑰湾
+      note: "面对火力与吨位均占绝对压倒性优势的112炮一级战列舰，“伊菲革涅亚”号试图凭借巡防舰的航速与灵巧操纵向北突围返回法国港口，但西军旗舰“玛丽亚·路易莎王后”号在强风中展现出惊人的航速，死死咬住法舰尾迹。追击战持续了整整二十四个小时以上，双方在昼夜交替间不断以舰艏追击炮与舷侧炮交火。至2月14日清晨，法舰索具与船体在重炮轰击下严重受损，航速锐减且已无力绕过克雷乌斯角北逃，被迫折向西南方向退入玫瑰湾（Gulf of Roses）近岸水域。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 55, y: 24, label: "持续逾24小时的昼夜追击战" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 45, y: 36, label: "法舰索具重创被迫退入玫瑰湾" }
+      units:
+        - { side: A, x: 38, y: 34, w: 15, label: "伊菲革涅亚号（重创减速）", sub: "北逃路线被封 · 被逼入玫瑰湾内" }
+        - { side: B, x: 43, y: 31, w: 16, label: "玛丽亚·路易莎王后号（112炮）", sub: "抢占上风位切入湾口截断退路" }
+      arrows:
+        - { from: [45, 28], to: [52, 20], type: retreat, label: "① 法舰试图向东北突围返回旺德尔港", lx: 53, ly: 17 }
+        - { from: [52, 22], to: [41, 32], type: retreat, label: "② 航速受挫被迫折返退入玫瑰湾", lx: 47, ly: 28 }
+        - { from: [50, 38], to: [43, 31], type: co, label: "③ 西军巨舰紧咬不舍并封锁湾口外海", lx: 52, ly: 34 }
+
+    - date: "1795年2月14日日间"
+      label: 玫瑰湾近距炮战 / 盖特船长降旗投降 / 西班牙海军俘获法舰
+      note: "2月14日，双方在玫瑰湾（42°11′N 3°11′E）展开最终决战。尽管“伊菲革涅亚”号背靠法军已占领的罗萨斯海岸，但一艘32门炮巡防舰完全无法抗衡三层甲板战列舰的毁灭性齐射。西军巨舰抵近后倾泻密集炮火，将法舰甲板与炮位摧毁殆尽，法军官兵死伤高达280人。在船体濒临沉没、已无任何抵抗能力的绝境下，盖特船长下令降下法国三色旗投降，西班牙舰队几乎以微乎其微的代价俘获了“伊菲革涅亚”号。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 37, y: 40.5, label: "法军伤亡280人 · 降旗投降" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 52, y: 44, label: "西军押解战利品南撤整修" }
+      units:
+        - { side: A, x: 35, y: 35, w: 15, label: "伊菲革涅亚号（降旗被俘）", sub: "官兵伤亡280人 · 舰体严重破损" }
+        - { side: B, x: 40, y: 36, w: 16, label: "玛丽亚·路易莎王后号（胜）", sub: "几乎无损迫降法舰并派员接管" }
+      arrows:
+        - { from: [41, 35], to: [36, 35], type: co, label: "① 112炮巨舰近距齐射摧毁法舰火力", lx: 45, ly: 35 }
+        - { from: [38, 38], to: [34, 58], type: retreat, label: "② 西军押解被俘法舰南下加泰罗尼亚港口", lx: 43, ly: 49 }
+
+    - date: "1795年3月30日（后续余波）"
+      label: 蒙塔涅斯号押解战利品遭法军主力围截 / 激战突围退入圣费柳-德吉绍尔斯港
+      note: "海战结束一个多月后的3月30日，由西班牙74门炮战列舰“蒙塔涅斯”号（Montañés）押解着修复后的俘舰“伊菲革涅亚”号航行时，在加泰罗尼亚外海遭遇一支由8艘战列舰和2艘巡防舰组成的法国强大舰队（法舰起初挂西班牙旗帜伪装逼近）。凭借卓越的航速，“蒙塔涅斯”号抢先冲入圣费柳-德吉绍尔斯港（Sant Feliu de Guíxols）依托岸防阵地迎战，在激战中发射炮弹1,100发，仅阵亡3人便成功击退法军主力舰队的围攻，迫使法舰撤往梅诺卡岛方向。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 18, y: 79, label: "西舰抢入港口依托岸炮击退法军舰队" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 54, y: 74, label: "法军8艘战列舰围攻未果撤往梅诺卡" }
+      units:
+        - { side: B, x: 24, y: 74, w: 16, label: "蒙塔涅斯号（74炮）+ 俘舰", sub: "发射1,100发炮弹成功守住港口" }
+        - { side: A, x: 42, y: 69, w: 16, label: "法国地中海分舰队（8战列舰）", sub: "伪装逼近围截未果 · 最终退往外海" }
+      arrows:
+        - { from: [35, 62], to: [24, 73], type: retreat, label: "① 蒙塔涅斯号凭高速抢先冲入圣费柳港", lx: 16, ly: 66 }
+        - { from: [45, 64], to: [30, 72], type: co, label: "② 法军8艘战列舰抵近港口猛攻受挫", lx: 45, ly: 61 }
+        - { from: [44, 71], to: [62, 84], type: retreat, label: "③ 法军舰队放弃围攻撤往梅诺卡岛", lx: 54, ly: 80 }
 
 
 
