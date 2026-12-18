@@ -2027,3 +2027,145 @@ gosselies_and_lambusart_1794:
           - { from: [68,28], to: [74,34], type: co, label: "② 拉图尔包抄攻克朗比萨尔", lx: 64, ly: 29 }
           - { from: [31,37], to: [38,60], type: retreat, label: "③ 左翼与中路经马尔谢讷桥有序撤退", lx: 22, ly: 49 }
           - { from: [65,45], to: [75,55], type: retreat, label: "④ 右翼各部退回桑布尔河南岸", lx: 58, ly: 52 }
+
+
+
+siege_of_ypres_1794:
+  title: 伊普尔围城战
+  date: "1794-06-01/18"
+  place: 佛兰德—伊普尔要塞 · 比利时西佛兰德省伊普尔城—伊珀尔河—法比边境低地
+  legendA: 法军
+  legendB: 联军
+  note: "1794年5月中旬图尔宽战役后，反法同盟军主力东移桑布尔河一线，西佛兰德斯防务出现空虚。法军北方军团总司令皮舍格吕挥师西进，于6月1日合围奥属尼德兰要塞伊普尔。伊普尔城内驻有萨利斯少将统率的约6,500名奥地利与黑森-卡塞尔守军，城防工事曾被部分拆除，仅作临时修缮。法军分兵两部：莫罗率围城师掘进平行壕，架设重炮持续轰击城垣；苏昂率阻援师沿鲁瑟拉勒、帕斯尚尔至梅嫩一线布防，拦截北面蒂尔特方向的奥将克莱费特伯爵援军。6月6日与10日，克莱费特先后派兵南下弗赖博斯林地及鲁瑟拉勒试探进攻，均被苏昂防线击退。6月13日，克莱费特集结约1.9万兵力主攻胡格莱德高地，法军前卫麦克唐纳旅依托村落死守六小时，顶住步骑多轮冲锋直至午后苏昂预备队赶到侧击，联军全线溃退北撤托尔豪特。外援断绝后，法军第三平行壕逼近城下，城墙多处坍塌且城内弹尽粮绝。6月17日，守将萨利斯打出白旗；6月18日，约6,000名幸存守军按荣誉军礼出城缴械，法军缴获军旗34面、火炮12门。八天后法军再胜弗勒吕斯，同盟军在比利时的防线就此全面瓦解。"
+  shapes:
+    # ===== 水系 =====
+    - { kind: polyline, class: bf-river, points: [[28.5, 12], [28.8, 20.1], [27.1, 33.6], [27.5, 43.8], [31.4, 51.6]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 24.5, y: 28, label: "伊佩尔运河 Ieperlee" }
+    - { kind: polyline, class: bf-river, points: [[26, 86], [30.7, 80.1], [46.3, 66.1], [51.2, 64.2], [61.8, 61.1], [80.2, 55.7], [94, 46]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 69, y: 61.5, label: "利斯河 Lys" }
+    - { kind: polyline, class: bf-river, points: [[47.9, 30.3], [55, 33], [62.1, 35.3], [78.9, 39.4], [91, 42]] }
+    - { kind: text, rank: 2, class: bf-lbl-river, x: 70.5, y: 34.5, label: "曼德尔河 Mandel" }
+
+    # ===== 道路 =====
+
+    # ===== 城镇与要点 =====
+    # --- 核心围城战区 ---
+    - { kind: circle, class: bf-point, x: 31.4, y: 51.6, r: 1.6 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 29.0, y: 52.5, label: "伊普尔" }
+    - { kind: circle, class: bf-point, x: 10.9, y: 50.9, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 10.9, y: 48.2, label: "波珀灵厄" }
+    - { kind: circle, class: bf-point, x: 27.5, y: 43.8, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 25.5, y: 44.5, label: "伯辛厄" }
+    - { kind: circle, class: bf-point, x: 35.6, y: 40.8, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 37.6, y: 41.2, label: "朗厄马尔克" }
+    - { kind: circle, class: bf-point, x: 44.5, y: 47.9, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 44.5, y: 45.4, label: "宗讷贝克" }
+    - { kind: circle, class: bf-point, x: 41.4, y: 54.5, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 41.4, y: 57.3, label: "海吕费尔德" }
+    - { kind: circle, class: bf-point, x: 48.8, y: 43.1, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 48.8, y: 40.5, label: "帕斯尚尔" }
+
+    # --- 三次外围解围战要点 (6月6日 / 6月10日 / 6月13日) ---
+    - { kind: circle, class: bf-point, x: 35.9, y: 31.8, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 35.9, y: 29.0, label: "弗赖博斯林地" }
+    - { kind: circle, class: bf-point, x: 47.9, y: 30.3, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 47.9, y: 33.0, label: "斯塔登" }
+    - { kind: circle, class: bf-point, x: 56.6, y: 29.6, r: 1.2 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 56.6, y: 26.8, label: "胡格莱德" }
+    - { kind: circle, class: bf-point, x: 62.1, y: 35.3, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 64.2, y: 36.0, label: "鲁瑟拉勒" }
+    - { kind: circle, class: bf-point, x: 54.0, y: 44.5, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 56.0, y: 45.0, label: "莫尔斯莱德" }
+    - { kind: circle, class: bf-point, x: 62.3, y: 51.0, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 62.3, y: 48.5, label: "莱德海姆" }
+
+    # --- 北翼与东翼城镇 ---
+    - { kind: circle, class: bf-point, x: 28.8, y: 20.1, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 26.8, y: 20.8, label: "迪克斯迈德" }
+    - { kind: circle, class: bf-point, x: 59.1, y: 14.3, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 59.1, y: 11.5, label: "托尔豪特" }
+    - { kind: circle, class: bf-point, x: 88.2, y: 25.8, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 90.2, y: 26.5, label: "蒂尔特" }
+    - { kind: circle, class: bf-point, x: 78.9, y: 39.4, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 80.9, y: 40.0, label: "英格尔蒙斯特" }
+
+    # --- 南翼利斯河防线与后方枢纽（与前图衔接） ---
+    - { kind: circle, class: bf-point, x: 46.3, y: 66.1, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 44.3, y: 66.8, label: "科米讷" }
+    - { kind: circle, class: bf-point, x: 51.2, y: 64.2, r: 0.8 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 51.2, y: 61.7, label: "韦尔维克" }
+    - { kind: circle, class: bf-point, x: 61.8, y: 61.1, r: 1.1 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-b", x: 61.8, y: 64.0, label: "梅嫩" }
+    - { kind: circle, class: bf-point, x: 80.2, y: 55.7, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 82.4, y: 56.5, label: "科特赖克" }
+    - { kind: circle, class: bf-point, x: 66.7, y: 73.5, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 68.8, y: 74.2, label: "图尔宽" }
+    - { kind: circle, class: bf-point, x: 53.5, y: 90.0, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 51.3, y: 91.0, label: "里尔" }
+
+  phases:
+    - date: "6月1日—6月5日"
+      label: 皮舍格吕合围伊普尔 / 莫罗师掘壕围城 / 苏昂师东向建立阻援防线
+      note: "图尔宽大捷后，联军主力向东退守桑布尔河一线，西佛兰德斯防务空虚。法军北方军团总司令皮舍格吕挥师西进，于6月1日完成对伊普尔要塞的合围。莫罗指挥围城师在城周掘进平行壕并架设攻城炮兵；苏昂指挥主力阻援师沿鲁瑟拉勒、帕斯尚尔至梅嫩一线展开弧形掩护阵地，以防北面蒂尔特方向的奥地利将领克莱费特伯爵南下解围。伊普尔城内由萨利斯少将率约6,500名奥地利与黑森-卡塞尔联军据守。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 31.4, y: 55.5, label: "城内守军约6,500人（奥军与黑森军）" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 38, label: "法军弧形阻援掩护线" }
+      units:
+        - { side: B, x: 31.4, y: 51.6, w: 14, label: "萨利斯少将（城防司令）", sub: "奥地利与黑森守军 · 闭城固守" }
+        - { side: B, x: 82, y: 22, w: 16, label: "克莱费特伯爵（奥军援军）", sub: "集结于蒂尔特与托尔豪特一线" }
+        - { side: A, x: 25, y: 47, w: 15, label: "莫罗师（围城军团）", sub: "构筑平行壕并炮击要塞城垣" }
+        - { side: A, x: 53, y: 41, w: 16, label: "苏昂师（阻援主力）", sub: "扼守鲁瑟拉勒至帕斯尚尔高地" }
+        - { side: A, x: 64, y: 57, w: 15, label: "法军右翼掩护旅", sub: "依托梅嫩与科特赖克封锁利斯河" }
+      arrows:
+        - { from: [61.8, 61.1], to: [33.5, 52.5], type: co, label: "① 莫罗师自梅嫩西进合围伊普尔", lx: 46, ly: 59 }
+        - { from: [78.5, 54.0], to: [56.0, 42.0], type: co, label: "② 苏昂师北进建立外围阻援阵地", lx: 63, ly: 46 }
+
+    - date: "6月6日—6月10日"
+      label: 克莱费特两次试探解围受挫 / 鲁瑟拉勒与弗赖博斯林地激战 / 法军稳固包围圈
+      note: "为挽救被围的伊普尔，克莱费特伯爵连续发动两次外围攻势。6月6日，联军先遣纵队约5,500人经弗赖博斯林地南下试探，遭法军前哨迎击后退回；6月10日，克莱费特增兵再攻，向鲁瑟拉勒及胡格莱德以南的苏昂防线发起猛攻。双方在曼德尔河谷展开激烈拉锯，法军虽伤亡约1,000人（联军损失约600人），但成功守住关键高地并迫使奥军再次后撤。与此同时，莫罗的攻城炮兵已推进至第二平行壕，对伊普尔城墙造成严重破坏。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 46, y: 26, label: "6月6日与10日两次解围攻势均被击退" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 31.4, y: 56, label: "法军第二平行壕抵近城垣" }
+      units:
+        - { side: B, x: 31.4, y: 51.6, w: 14, label: "萨利斯守军", sub: "城防受损 · 亟待北面援军突围" }
+        - { side: B, x: 56, y: 21, w: 16, label: "克莱费特解围纵队", sub: "分两路南攻鲁瑟拉勒与弗赖博斯" }
+        - { side: A, x: 26, y: 48, w: 15, label: "莫罗围城师", sub: "持续猛烈炮击 · 压制城头火力" }
+        - { side: A, x: 52, y: 36, w: 16, label: "苏昂师主力", sub: "依托林地与河谷击退联军进攻" }
+        - { side: A, x: 75, y: 44, w: 14, label: "皮舍格吕总预备队", sub: "控扼英格尔蒙斯特与科特赖克通道" }
+      arrows:
+        - { from: [52.0, 21.0], to: [37.5, 31.0], type: co, label: "① 6月6日联军试探弗赖博斯林地受阻", lx: 41, ly: 24 }
+        - { from: [60.0, 22.0], to: [61.5, 33.5], type: co, label: "② 6月10日克莱费特猛攻鲁瑟拉勒", lx: 67, ly: 28 }
+        - { from: [62.5, 34.0], to: [60.0, 16.5], type: retreat, label: "③ 攻势受挫后奥军退往托尔豪特休整", lx: 69, ly: 31 }
+
+    - date: "6月13日"
+      label: 胡格莱德决战 / 麦克唐纳旅死守六小时击退克莱费特总攻 / 联军解围彻底失败
+      note: "克莱费特集结约19,000名奥地利与汉诺威精锐，发起第三次也是规模最大的一次解围总攻。联军主力重锤砸向法军防线突出的胡格莱德高地，企图撕开缺口直扑伊普尔。驻守胡格莱德的雅克·麦克唐纳旅在兵力劣势下依托村落与树篱死守长达六小时，顶住联军多轮步骑联合冲锋直至弹药几近告罄；午后苏昂率法军预备队及时赶到侧翼反击，克莱费特全线动摇被迫北撤托尔豪特。此役联军损失逾2,000人，伊普尔外围解围希望彻底破灭。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 56.6, y: 23.5, label: "胡格莱德血战六小时 · 决战转折点" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 64, y: 39, label: "法军预备队侧击扭转战局" }
+      units:
+        - { side: B, x: 31.4, y: 51.6, w: 14, label: "萨利斯守军", sub: "外援断绝 · 城内弹药粮秣濒临耗尽" }
+        - { side: B, x: 57, y: 21, w: 16, label: "克莱费特主力（1.9万人）", sub: "倾力猛攻胡格莱德试图打通走廊" }
+        - { side: A, x: 56.6, y: 30, w: 15, label: "麦克唐纳旅（法军前卫）", sub: "孤军死守胡格莱德高地六小时" }
+        - { side: A, x: 61, y: 41, w: 15, label: "苏昂师援军纵队", sub: "午后赶抵战场实施侧翼反击" }
+        - { side: A, x: 26, y: 48, w: 15, label: "莫罗围城师", sub: "完成第三平行壕准备发动总攻" }
+      arrows:
+        - { from: [56.8, 22.5], to: [56.6, 28.5], type: co, label: "① 克莱费特1.9万大军猛扑胡格莱德", lx: 43, ly: 22 }
+        - { from: [61.5, 39.5], to: [58.0, 31.5], type: co, label: "② 苏昂率援军北上反击联军左翼", lx: 65, ly: 36 }
+        - { from: [57.5, 20.0], to: [59.1, 15.0], type: retreat, label: "③ 联军全线溃退撤回托尔豪特方向", lx: 63, ly: 20 }
+
+    - date: "6月17日—6月18日"
+      label: 伊普尔守军开城投降 / 6,000联军缴械 / 西佛兰德斯防线全面瓦解
+      note: "得知克莱费特在胡格莱德惨败撤退后，伊普尔城内绝望情绪蔓延，主城墙已被法军重炮轰出多处缺口且粮弹耗尽。6月17日，守将萨利斯少将打出白旗请求体面投降；6月18日，约6,000名幸存的奥地利与黑森官兵按荣誉军礼列队出城缴械，法军缴获34面军旗及12门野战炮。伊普尔的陷落彻底打开了法军横扫比利时西翼的大门，仅八天后（6月26日）法军又在东线弗勒吕斯大捷，反法同盟在奥属尼德兰的统治自此全面崩溃。"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 31.4, y: 56, label: "6月18日守军出城缴械 · 法军获34面军旗" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 68, y: 26, label: "联军北撤保卫荷兰与莱茵防线" }
+      units:
+        - { side: B, x: 35, y: 54, w: 15, label: "伊普尔降军（约6,000人）", sub: "6月18日按荣誉军礼出城缴械" }
+        - { side: B, x: 75, y: 18, w: 16, label: "克莱费特残部", sub: "放弃西佛兰德斯退往根特与布鲁日" }
+        - { side: A, x: 30, y: 49, w: 15, label: "莫罗围城师", sub: "正式进驻并接管伊普尔要塞" }
+        - { side: A, x: 58, y: 32, w: 16, label: "皮舍格吕与苏昂主力", sub: "控制胡格莱德与鲁瑟拉勒全线" }
+      arrows:
+        - { from: [27.0, 48.0], to: [31.0, 51.5], type: co, label: "① 莫罗部进驻接管伊普尔要塞", lx: 15, ly: 47 }
+        - { from: [60.0, 31.0], to: [76.0, 22.0], type: co, label: "② 法军乘胜向布鲁日与根特方向推进", lx: 63, ly: 24 }
+        - { from: [76.5, 17.5], to: [90.0, 12.0], type: retreat, label: "③ 联军主力向东北方向全线撤退", lx: 78, ly: 13 }
