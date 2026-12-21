@@ -4372,22 +4372,22 @@ mas_deu_bellegarde_perpignan_1793:
   shapes:
     # ===== 水系与海岸线（自北向南） =====
     - { kind: polyline, class: bf-river, points: [[12, 8], [30, 8], [48, 8], [64, 8], [78, 8]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 34, y: 5.5, label: "阿格利河 Agly" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 34, y: 5.5, label: "阿格利河 Agly" }
     - { kind: polyline, class: bf-river, points: [[10, 19], [28, 18], [46, 17], [64, 16], [80, 16]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 26, y: 15.5, label: "泰特河 Têt" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 26, y: 15.5, label: "泰特河 Têt" }
     - { kind: polyline, class: bf-river, points: [[14, 34], [32, 32], [50, 30], [66, 28], [82, 27]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 28, y: 29.5, label: "雷阿尔河 Réart" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 28, y: 29.5, label: "雷阿尔河 Réart" }
     - { kind: polyline, class: bf-river, points: [[12, 50], [30, 48], [48, 46], [66, 44], [84, 43]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 26, y: 45.5, label: "泰克河 Tech" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 26, y: 45.5, label: "泰克河 Tech" }
     - { kind: polyline, class: bf-river, points: [[18, 85], [34, 87], [52, 89], [70, 91], [88, 93]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 34, y: 84.5, label: "穆加河 Muga" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 34, y: 84.5, label: "穆加河 Muga" }
     - { kind: polyline, class: bf-river, points: [[77, 3], [78, 8], [80, 16], [82, 27], [84, 43], [87, 67], [90, 95]] }
-    - { kind: text, rank: 2, class: bf-lbl-river, x: 93, y: 48, label: "地中海" }
+    - { kind: text, rank: 3, class: bf-lbl-river, x: 93, y: 48, label: "地中海" }
 
     # ===== 城镇、堡垒与要点 =====
     # --- 1. 最北翼：萨尔斯与佩雷斯托尔特战场（阿格利河畔） ---
     - { kind: circle, class: bf-point, x: 70, y: 3, r: 1.2 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 71.8, y: 3.5, label: "萨尔斯（Salses·法军北翼援军基地）" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 71.8, y: 3.5, label: "萨尔斯（Salses·法军北翼援军基地）" }
     - { kind: circle, class: bf-point, x: 63, y: 9, r: 1.1 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 64.8, y: 9.2, label: "里沃萨尔特（Rivesaltes）" }
     - { kind: circle, class: bf-point, x: 53, y: 10, r: 1.5 }
@@ -4419,45 +4419,126 @@ mas_deu_bellegarde_perpignan_1793:
     - { kind: circle, class: bf-point, x: 74, y: 32, r: 1.0 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 75.8, y: 32.5, label: "埃尔讷" }
 
-    # --- 3. 中部：泰克河谷与维勒隆格-德尔蒙战场 ---
-    - { kind: circle, class: bf-point, x: 48, y: 46, r: 1.3 }
-    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 46.2, y: 46.5, label: "勒布卢（Le Boulou）" }
-    - { kind: circle, class: bf-point, x: 28, y: 48, r: 1.1 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 28, y: 50.8, label: "塞雷（Céret）" }
-    - { kind: circle, class: bf-point, x: 56, y: 45, r: 0.9 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 56, y: 42.8, label: "布鲁亚渡口（Brouilla）" }
+    # --- 3. 中部：泰克河谷与一/二次布卢战役、维勒隆格-德尔蒙与科利乌尔战场 ---
+    - { kind: circle, class: bf-point, x: 48, y: 46, r: 1.5 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 49.8, y: 45.2, label: "勒布卢（Le Boulou）" }
+    - { kind: circle, class: bf-point, x: 45, y: 42.5, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 43.2, y: 42.2, label: "普拉德尔雷伊高地（Pla del Rey）" }
+    - { kind: circle, class: bf-point, x: 42, y: 41, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 40.2, y: 40.5, label: "帕萨（Passa）" }
+    - { kind: circle, class: bf-point, x: 51, y: 41.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 51, y: 39.3, label: "特雷塞尔（Tresserre）" }
+    - { kind: circle, class: bf-point, x: 46.5, y: 44.2, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 44.7, y: 44.6, label: "血之炮台（Batterie du Sang）" }
+    - { kind: circle, class: bf-point, x: 51, y: 48, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 52.8, y: 48.2, label: "特龙佩特营地（Trompettes·1794年西军主营）" }
+    - { kind: circle, class: bf-point, x: 54, y: 51.5, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 54, y: 54.0, label: "蒙特斯屈-德阿尔贝雷（Montesquieu-des-Albères）" }
+    - { kind: circle, class: bf-point, x: 65, y: 52.5, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 66.8, y: 53.0, label: "圣克里斯托弗山炮台（Saint-Christophe）" }
+    - { kind: circle, class: bf-point, x: 28, y: 48, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 28, y: 50.8, label: "塞雷（Céret·1794年西军左翼司令部）" }
+    - { kind: circle, class: bf-point, x: 27, y: 45, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 27, y: 42.8, label: "圣费里奥尔隐修院" }
+    - { kind: circle, class: bf-point, x: 56, y: 45, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 56, y: 42.5, label: "布鲁亚渡口（Brouilla）" }
     - { kind: circle, class: bf-point, x: 62, y: 48, r: 1.5 }
-    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-b", x: 62, y: 51.0, label: "维勒隆格-德尔蒙（Villelongue-dels-Monts）" }
-    - { kind: circle, class: bf-point, x: 72, y: 46, r: 0.9 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 63.8, y: 47.8, label: "维勒隆格-德尔蒙（Villelongue-dels-Monts）" }
+    - { kind: circle, class: bf-point, x: 72, y: 46, r: 1.0 }
     - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 73.8, y: 46.5, label: "圣热尼（Saint-Génis）" }
-    - { kind: circle, class: bf-point, x: 82, y: 48, r: 1.1 }
-    - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 83.8, y: 48.5, label: "科利乌尔（Collioure·沿海要塞）" }
+    - { kind: circle, class: bf-point, x: 79, y: 45, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 79, y: 42.8, label: "阿尔热莱斯（Argelès）" }
+    - { kind: circle, class: bf-point, x: 82, y: 48, r: 1.3 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 83.8, y: 47.5, label: "科利乌尔（Collioure）" }
+    - { kind: circle, class: bf-point, x: 83, y: 50.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 84.8, y: 50.5, label: "圣埃尔姆堡（Fort Saint-Elme）" }
+    - { kind: circle, class: bf-point, x: 84.5, y: 53.0, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 86.3, y: 53.2, label: "旺德尔港（Port-Vendres）" }
+    - { kind: circle, class: bf-point, x: 86, y: 57.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 87.8, y: 57.8, label: "巴纽尔斯山口（Col de Banyuls）" }
     - { kind: circle, class: bf-point, x: 37, y: 52, r: 0.9 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 35.2, y: 52.5, label: "莫雷亚斯" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 35.2, y: 52.5, label: "莫雷亚斯（Maureillas）" }
 
-    # --- 4. 南翼核心：贝勒加德围城战区 ---
+    # --- 4. 南翼核心：贝勒加德围城战区与撤退山口 ---
     - { kind: circle, class: bf-point, x: 46, y: 56, r: 1.0 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 44.2, y: 56.5, label: "莱斯克吕斯" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 44.2, y: 56.5, label: "莱斯克吕斯（Les Cluses）" }
     - { kind: circle, class: bf-point, x: 48, y: 63, r: 1.5 }
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 50.2, y: 63.5, label: "贝勒加德堡（Fort de Bellegarde）" }
     - { kind: circle, class: bf-point, x: 47, y: 67, r: 1.0 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 48.8, y: 67.5, label: "勒佩尔蒂斯山口" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 48.8, y: 67.5, label: "勒佩尔蒂斯山口（Col du Perthus）" }
     - { kind: circle, class: bf-point, x: 41, y: 64, r: 1.0 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 39.2, y: 64.5, label: "帕尼萨尔山口" }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 39.2, y: 64.5, label: "帕尼萨尔山口（Col de Panissars）" }
+    - { kind: circle, class: bf-point, x: 35, y: 66, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 33.2, y: 66.5, label: "波尔泰耶山口（Col de la Porteille）" }
 
-    # --- 5. 最南端：西班牙加泰罗尼亚补给基地 ---
-    - { kind: circle, class: bf-point, x: 50, y: 78, r: 1.1 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 51.8, y: 78.5, label: "拉洪克拉（La Jonquera）" }
-    - { kind: circle, class: bf-point, x: 30, y: 84, r: 1.0 }
-    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 28.2, y: 84.5, label: "圣洛伦索-德拉穆加" }
+    # --- 5. 最南端：西班牙加泰罗尼亚补给基地、拉洪克拉与穆加河战场 ---
+    - { kind: circle, class: bf-point, x: 50, y: 78, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 51.8, y: 78.2, label: "拉洪克拉（La Jonquera）" }
+    - { kind: circle, class: bf-point, x: 49, y: 74.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 50.8, y: 74.5, label: "阿古利亚纳（Agullana）" }
+    - { kind: circle, class: bf-point, x: 55, y: 76.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 56.8, y: 76.5, label: "坎普马尼（Capmany）" }
+    - { kind: circle, class: bf-point, x: 48.5, y: 81.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 46.7, y: 81.5, label: "比亚卡尔斯（Biure）" }
+    - { kind: circle, class: bf-point, x: 53, y: 83.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 54.8, y: 83.8, label: "蓬德莫林斯（Pont de Molins）" }
+    - { kind: circle, class: bf-point, x: 24, y: 59, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 22.2, y: 59.5, label: "库斯图日（Coustouges）" }
+    - { kind: circle, class: bf-point, x: 30, y: 84, r: 1.4 }
+    - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 28.2, y: 84.5, label: "圣洛伦索-德拉穆加（Sant Llorenç de la Muga）" }
+    - { kind: circle, class: bf-point, x: 26, y: 81.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 24.2, y: 81.5, label: "拉萨卢德高地（La Salud）" }
+    - { kind: circle, class: bf-point, x: 33.5, y: 83.0, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 33.5, y: 80.8, label: "拉马格达莱纳隐修院（La Magdalena）" }
+    - { kind: circle, class: bf-point, x: 38, y: 85.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 39.8, y: 85.8, label: "泰拉德斯（Terrades）" }
+    - { kind: circle, class: bf-point, x: 46, y: 86.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 46, y: 84.3, label: "博阿德利亚（Boadella）" }
     - { kind: circle, class: bf-point, x: 56, y: 90, r: 1.4 }
     - { kind: text, rank: 1, class: "bf-lbl bf-lbl-b", x: 56, y: 92.8, label: "菲格拉斯（西军补给枢纽）" }
 
+    # --- 6. 黑山防线与第二次圣洛伦索-德拉穆加战役要点 ---
+    - { kind: circle, class: bf-point, x: 43, y: 74.5, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 41.2, y: 74.5, label: "黑山高地（Montagne Noire）" }
+    - { kind: circle, class: bf-point, x: 44, y: 81.0, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 42.2, y: 81.2, label: "圣玛丽亚德尔鲁尔隐修院（Santa Maria del Roure）" }
+    - { kind: circle, class: bf-point, x: 64, y: 75.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 65.8, y: 75.8, label: "埃斯波利亚（Espolla）" }
+    - { kind: circle, class: bf-point, x: 66, y: 82.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 67.8, y: 82.8, label: "圣克莱门特-塞斯塞贝斯（Sant Climent Sescebes）" }
+    - { kind: circle, class: bf-point, x: 60, y: 86.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 61.8, y: 86.8, label: "佩拉拉达（Peralada）" }
+    - { kind: circle, class: bf-point, x: 55, y: 87.5, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 53.2, y: 87.8, label: "圣费尔南多城堡（Castell de Sant Ferran）" }
+
+    # --- 7. 新增（向前兼容追加）：1794年5月第一次圣洛伦索-德拉穆加战役要点 ---
+    - { kind: circle, class: bf-point, x: 22, y: 86.5, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 20.2, y: 86.8, label: "阿尔巴尼亚（Albanyà）" }
+    - { kind: circle, class: bf-point, x: 35, y: 81.0, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 36.8, y: 80.5, label: "达尔尼乌斯（Darnius）" }
+    - { kind: circle, class: bf-point, x: 40, y: 88.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-b", x: 40, y: 90.8, label: "利亚多（Lladó）" }
+
+    # --- 8. 新增（向前兼容追加）：1794—1795年罗萨斯围城战要点（东南海岸） ---
+    - { kind: circle, class: bf-point, x: 87.5, y: 90.5, r: 1.5 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 85.7, y: 90.2, label: "罗萨斯城堡（Ciutadella de Roses）" }
+    - { kind: circle, class: bf-point, x: 89.2, y: 92.2, r: 1.2 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 87.4, y: 92.5, label: "特里尼达堡（Castell de la Trinitat）" }
+    - { kind: circle, class: bf-point, x: 90.0, y: 89.5, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 90.0, y: 87.3, label: "普伊博伊斯高地（Mont Puy-Bois）" }
+    - { kind: circle, class: bf-point, x: 81.5, y: 87.0, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 81.5, y: 84.8, label: "帕劳-萨韦尔德拉（Palau-saverdera）" }
+    - { kind: circle, class: bf-point, x: 75.5, y: 84.0, r: 0.9 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 75.5, y: 81.8, label: "加里格利亚（Garriguella）" }
+    - { kind: circle, class: bf-point, x: 75.5, y: 91.5, r: 1.1 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 73.7, y: 91.8, label: "卡斯特略-德安普里亚斯（Castelló d'Empúries）" }
+    - { kind: circle, class: bf-point, x: 93.0, y: 94.0, r: 1.0 }
+    - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 94.8, y: 94.2, label: "罗萨斯湾（Bahía de Roses·西军舰队锚地）" }
   phases:
     # ==========================================
     # 第一阶段：马斯德乌战役（1793年5月17日—5月19日）
     # ==========================================
-    - date: "马斯德乌战役：1793年5月17日—5月19日凌晨"
+    - date: "马斯德乌战役：1793年5月17日—19日凌晨"
       note: "里卡多斯突入鲁西永北渡泰克河 / 德·弗莱尔依托马斯德乌营垒布防 / 西军三路合围推进"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 54, y: 23.5, label: "德·弗莱尔集结约5,300人（含300骑兵与15门炮）依托马斯德乌阻击" }
@@ -4472,7 +4553,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [46, 45.5], to: [39, 34], type: co, label: "② 西军左翼经特鲁伊拉斯迂回包抄法军右翼", lx: 22, ly: 39.5 }
         - { from: [59, 45], to: [67, 34], type: co, label: "③ 西军右翼骑兵沿巴热向北实施东翼钳形包抄", lx: 69, ly: 40.5 }
 
-    - date: "马斯德乌战役：1793年5月19日上午—午后"
+    - date: "马斯德乌战役：19日上午—午后"
       note: "西军炮火压制与两翼骑兵大迂回 / 法军左翼指挥官负伤 · 右翼遭突破 / 陷入合围危机"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 28, y: 26.5, label: "西军左翼攻占蒂伊尔迂回法军右翼阵地" }
@@ -4486,7 +4567,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [38, 34.5], to: [44, 30], type: co, label: "① 西军左翼攻克蒂伊尔后向东横扫法军右翼侧背", lx: 22, ly: 32.5 }
         - { from: [55, 37.5], to: [54, 33.5], type: co, label: "② 奥苏纳纵队在炮火掩护下正面突入马斯德乌营垒", lx: 58, ly: 37.0 }
 
-    - date: "马斯德乌战役：1793年5月19日傍晚"
+    - date: "马斯德乌战役：19日傍晚"
       note: "法军阵脚崩溃向北撤退 / 骑兵与老兵掩护主力退保佩皮尼昂 / 西军回师南攻贝勒加德"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 44, y: 22.0, label: "法军伤亡430人丢弃3炮 · 退回佩皮尼昂构筑“联合营地”" }
@@ -4501,7 +4582,7 @@ mas_deu_bellegarde_perpignan_1793:
     # ==========================================
     # 第二阶段：第一次贝勒加德围城战（1793年5月23日—6月24日）
     # ==========================================
-    - date: "第一次贝勒加德围城战：1793年5月23日—5月29日"
+    - date: "第一次贝勒加德围城战：1793年5月23日—29日"
       note: "西军南下合围贝勒加德堡 / 占领莱斯克吕斯切断北援通道 / 击退法军补给护送队"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 48, y: 50.5, label: "5月29日西军在北翼击退法军3,350人补给护送队" }
@@ -4515,7 +4596,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [55, 87], to: [51, 68.5], type: co, label: "① 西军攻城重炮与弹药补给自菲格拉斯源源北运", lx: 56, ly: 80.5 }
         - { from: [48, 48], to: [46, 54.5], type: co, label: "② 北路西军回师占领莱斯克吕斯并挫败法军解围补给", lx: 24, ly: 52.0 }
 
-    - date: "第一次贝勒加德围城战：1793年6月1日—6月20日"
+    - date: "第一次贝勒加德围城战：6月1日—20日"
       note: "西军连续炮击摧毁堡内42门火炮 / 主城墙遭轰塌出现缺口 / 法军主力在佩皮尼昂赶修野战营垒"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 14.0, label: "德·弗莱尔在佩皮尼昂构筑“联合营地”并整训海岸炮手" }
@@ -4528,7 +4609,7 @@ mas_deu_bellegarde_perpignan_1793:
       arrows:
         - { from: [51, 66.0], to: [49, 64.0], type: co, label: "① 西军重炮群抵近实施毁灭性轰击轰开城墙缺口", lx: 58, ly: 69.0 }
 
-    - date: "第一次贝勒加德围城战：1793年6月24日"
+    - date: "第一次贝勒加德围城战：24日"
       note: "城墙破损防线彻底无法维系 / 守将布瓦布吕莱正式签署投降协议 / 西军打通东比利牛斯核心补给线"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 48, y: 58.5, label: "6月24日布瓦布吕莱签署投降协议 · 1,450名幸存法军沦为战俘" }
@@ -4542,7 +4623,7 @@ mas_deu_bellegarde_perpignan_1793:
     # ==========================================
     # 第三阶段：佩皮尼昂战役（1793年7月15日—7月17日）
     # ==========================================
-    - date: "佩皮尼昂战役：1793年7月15日—7月16日"
+    - date: "佩皮尼昂战役：1793年7月15日—16日"
       note: "里卡多斯分五路大军北渡雷阿尔河与泰特河 / 企图全方位合围佩皮尼昂 / 法军依托“联合营地”严阵以待"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 13.5, label: "德·弗莱尔集结约1.2万整训法军依托“联合营地”固守省府" }
@@ -4557,7 +4638,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [45, 31], to: [49, 20], type: co, label: "② 左翼纵队渡过泰特河企图包抄佩皮尼昂西侧及北侧", lx: 25, ly: 25.5 }
         - { from: [72, 32], to: [72.5, 23], type: co, label: "③ 第一纵队沿卡贝斯塔尼推进压迫法军左翼阵地", lx: 74, ly: 28.5 }
 
-    - date: "佩皮尼昂战役：1793年7月17日凌晨—午后"
+    - date: "佩皮尼昂战役：17日凌晨—午后"
       note: "西军第三纵队夺占奥尔莱斯高地却孤军深入 / 阿马里利亚斯纵队受阻脱节 / 德·弗莱尔集中兵力反击破敌"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 41, y: 17.5, label: "德·弗莱尔抓住西军脱节战机 · 集中主力重创孤立的第三纵队" }
@@ -4571,7 +4652,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [61, 20.0], to: [55, 22.0], type: co, label: "① 德·弗莱尔率法军主力猛攻孤立在奥尔莱斯的西军纵队", lx: 38, ly: 22.0 }
         - { from: [50, 21.0], to: [53, 23.0], type: co, label: "② 拉乌尼翁纵队回师救援短暂稳住阵脚后仍被法军击退", lx: 74, ly: 23.5 }
 
-    - date: "佩皮尼昂战役：1793年7月17日傍晚"
+    - date: "佩皮尼昂战役：17日傍晚"
       note: "西军各纵队协同失灵全线溃退 / 里卡多斯损失约千人南撤 / 法军赢得保卫鲁西永关键胜利"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 63, y: 13.5, label: "佩皮尼昂战役法军大捷（伤亡800人毙伤西军约千人）· 稳固守住省府" }
@@ -4599,7 +4680,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [38, 32], to: [38, 19], type: co, label: "① 西军两师经西侧绕过佩皮尼昂攻克科尔内亚拉里维耶尔", lx: 20, ly: 26.5 }
         - { from: [38, 17], to: [52, 11], type: co, label: "② 9月8日西军北渡阿格利河占领佩雷斯托尔特与里沃萨尔特完成合围", lx: 22, ly: 12.5 }
 
-    - date: "佩雷斯托尔特战役：1793年9月17日凌晨—傍晚"
+    - date: "佩雷斯托尔特战役：9月17日凌晨—傍晚"
       note: "法军南北两路实施钳形合击 / 萨尔斯援军源源不断投入战场 / 苏莱拉克纵队加入总攻突破西军防线"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 4.5, label: "戈盖率萨尔斯援军南下强攻里沃萨尔特与佩雷斯托尔特北侧" }
@@ -4612,7 +4693,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [69, 4.5], to: [56, 9.0], type: co, label: "① 戈盖与特派员率萨尔斯援军南下收复里沃萨尔特并夹击高地", lx: 70, ly: 6.5 }
         - { from: [63, 17.0], to: [54, 11.5], type: co, label: "② 达乌率佩皮尼昂主力与苏莱拉克纵队北上猛攻佩雷斯托尔特", lx: 66, ly: 15.5 }
 
-    - date: "佩雷斯托尔特战役：1793年9月17日22时（夜战决胜）"
+    - date: "佩雷斯托尔特战役：17日22时（夜战决胜）"
       note: "西军骑兵夜战恐慌溃退 / 法军夜袭突破佩雷斯托尔特高地 / 西军损失惨重狼狈逃回特鲁伊拉斯"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 4.5, label: "佩雷斯托尔特大捷：法军伤亡仅数百人，俘获西军数千及火炮数十门" }
@@ -4627,7 +4708,7 @@ mas_deu_bellegarde_perpignan_1793:
     # ==========================================
     # 第五阶段：特鲁伊拉斯战役（1793年9月21日—9月22日）
     # ==========================================
-    - date: "特鲁伊拉斯战役：1793年9月21日—9月22日凌晨"
+    - date: "特鲁伊拉斯战役：1793年9月21日—22日凌晨"
       note: "新任法军司令达戈贝尔乘胜南下 / 分三路攻打特鲁伊拉斯西军大营 / 企图一举将里卡多斯逐出鲁西永"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 54, y: 22.5, label: "新任法军总司令达戈贝尔率约2.2万大军分三路南下强攻特鲁伊拉斯" }
@@ -4667,7 +4748,34 @@ mas_deu_bellegarde_perpignan_1793:
       arrows:
         - { from: [36, 35.0], to: [62, 19.5], type: retreat, label: "① 戈盖部突围后法军全线向北败退回佩皮尼昂城防", lx: 22, ly: 24.5 }
         - { from: [46, 37.5], to: [48, 44.5], type: retreat, label: "② 西军因补给线暴露在侧翼威胁下，胜后主动南撤至勒布卢", lx: 56, ly: 41.5 }
+    # ==========================================================
+    # 第一次布卢战役（First Battle of Boulou / Pla del Rey，1793年10月）
+    # ==========================================================
+    - date: "第一次布卢战役：1793年10月1日—4日"
+      note: "里卡多斯南撤固守泰克河谷 / 达乌斯特率1.6万法军追击猛攻 / 勒布卢与尼尔斯首轮交锋受挫"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 48, y: 34.5, label: "达乌斯特集结约16,000名法军自特鲁伊拉斯南下追击" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 52, y: 50.5, label: "里卡多斯依托勒布卢及普拉德尔雷伊高地构建半环形壁垒" }
+      units:
+        - { side: A, x: 46, y: 38.5, w: 16, label: "达乌斯特法军主力（约16,000人）", sub: "自特鲁伊拉斯与尼尔斯南进 · 试图将西军逐出泰克河谷" }
+        - { side: B, x: 48, y: 45.5, w: 16, label: "里卡多斯西军防线（约15,000人）", sub: "依托勒布卢北岸高地与壕沟体系固守巴塞罗那补给线" }
+      arrows:
+        - { from: [46, 40.0], to: [47.5, 44.2], type: co, label: "① 10月3—4日达乌斯特率部猛攻勒布卢与尼尔斯前哨阵地", lx: 22, ly: 41.5 }
+        - { from: [48.5, 44.5], to: [47, 41.0], type: co, label: "② 里卡多斯依托交叉炮火与高地工事击退法军首轮强攻", lx: 56, ly: 42.0 }
 
+    - date: "第一次布卢战役：10月14日夜—15日凌晨"
+      note: "蒂罗指挥法军三路夜袭普拉德尔雷伊高地 / “血之炮台”七次拉锯血战 / 法军全线撤退"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 30, y: 39.5, label: "法军伤亡1,200人且1,500人溃散 · 蒂罗被迫下令北撤" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 66, y: 44.5, label: "库尔滕率西军右翼死守“血之炮台” · 连续击退法军七次冲锋" }
+      units:
+        - { side: A, x: 42, y: 40.5, w: 15, label: "蒂罗法军左翼突击纵队（帕萨方向）", sub: "夜袭普拉德尔雷伊高地与“血之炮台” · 一度夺占外围工事" }
+        - { side: A, x: 52, y: 40.5, w: 15, label: "法军中右翼攻势（特雷塞尔方向）", sub: "向勒布卢东侧翼发动钳形突击但遭西军火力压制" }
+        - { side: B, x: 46, y: 44.5, w: 16, label: "库尔滕与里卡多斯西军守备主力", sub: "仅伤亡300人 · 死守“血之炮台”并组织反击夺回高地" }
+      arrows:
+        - { from: [42, 41.5], to: [45.5, 43.8], type: co, label: "① 14日夜法军分三路夜袭普拉德尔雷伊与“血之炮台”", lx: 21, ly: 43.5 }
+        - { from: [51, 41.8], to: [48.5, 44.8], type: co, label: "② 法军沿特雷塞尔压迫西军右翼却陷入壕沟交叉火力网", lx: 56, ly: 40.5 }
+        - { from: [45, 43.2], to: [44, 37.5], type: retreat, label: "③ 15日晨攻势彻底瓦解 · 法军丢弃伤员北撤整补", lx: 25, ly: 36.5 }
     # ==========================================
     # 第六阶段：维勒隆格-德尔蒙战役（1793年12月6日—12月7日）
     # ==========================================
@@ -4683,7 +4791,7 @@ mas_deu_bellegarde_perpignan_1793:
       arrows:
         - { from: [50, 46.5], to: [59, 47.5], type: co, label: "① 库尔滕率西葡联军分四路纵队趁夜自勒布卢向维勒隆格秘密抵近", lx: 30, ly: 49.5 }
 
-    - date: "维勒隆格-德尔蒙战役：1793年12月7日6时（拂晓刺刀夜袭）"
+    - date: "维勒隆格-德尔蒙战役：7日6时（拂晓刺刀夜袭）"
       note: "联军四路纵队拂晓白刃突袭 / 突破外围直扑维勒隆格营垒 / 西班牙骑兵迂回切断法军北撤渡口"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 54, y: 39.5, label: "西班牙骑兵迂回抢占布鲁亚渡口方向，切断法军北渡泰克河退路" }
@@ -4696,7 +4804,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [55, 48.0], to: [61, 48.0], type: co, label: "① 6时拂晓四路纵队刺刀冲锋直扑维勒隆格法军营垒", lx: 34, ly: 52.0 }
         - { from: [53, 45.5], to: [56, 44.5], type: co, label: "② 西班牙骑兵快速穿插切断法军通往布鲁亚渡口的退路", lx: 32, ly: 42.5 }
 
-    - date: "维勒隆格-德尔蒙战役：1793年12月7日上午—午后"
+    - date: "维勒隆格-德尔蒙战役：7日上午—午后"
       note: "法军见退路被断争相夺路狂奔 / 丢弃26门火炮一路逃至佩皮尼昂 / 联军打通东进科利乌尔门户"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 24.5, label: "法军溃兵丢弃武器狂奔二十余公里逃回佩皮尼昂 · 多佩接应无功而返" }
@@ -4708,9 +4816,294 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [61, 46.5], to: [64, 20.0], type: retreat, label: "① 法军强渡布鲁亚渡口后丢盔弃甲，一路狂奔逃回佩皮尼昂", lx: 66, ly: 32.0 }
         - { from: [64, 48.0], to: [80, 48.0], type: co, label: "② 联军大胜后东进门户大开，随即挥师直取沿海重镇科利乌尔", lx: 68, ly: 52.0 }
 
+    # ==========================================================
+    # 科利乌尔战役（Battle of Collioure，1793年12月20日—23日）
+    # ==========================================================
+    - date: "科利乌尔战役：1793年12月20日—21日"
+      note: "库埃斯塔率8,000西军翻越巴纽尔斯山口奇袭沿海 / 圣埃尔姆堡法军守将倒戈 / 旺德尔港陷落"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 75, y: 61.0, label: "库埃斯塔率8,000精锐顶风雪翻越巴纽尔斯山口突袭法军侧背" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 64, y: 50.0, label: "圣埃尔姆堡法军指挥官杜福尔叛变 · 调转炮口轰击科利乌尔守军" }
+      units:
+        - { side: B, x: 84, y: 57.0, w: 15, label: "库埃斯塔西军奇袭纵队（约8,000人）", sub: "自巴纽尔斯山口隐蔽北上 · 突袭旺德尔港与圣埃尔姆堡高地" }
+        - { side: B, x: 72, y: 49.0, w: 15, label: "里卡多斯西军正面牵制主力", sub: "自圣热尼与维勒隆格方向施压 · 阻止法军中路东援沿海" }
+        - { side: A, x: 81, y: 47.0, w: 15, label: "德拉特雷法军沿海守备师（约5,000人）", sub: "驻守科利乌尔与旺德尔港 · 因圣埃尔姆堡反水陷入腹背受敌" }
+      arrows:
+        - { from: [86, 57.5], to: [84.5, 53.5], type: co, label: "① 20日晨库埃斯塔奇袭旺德尔港 · 夺占沿海外围炮台", lx: 63, ly: 57.5 }
+        - { from: [84.5, 52.5], to: [83, 50.5], type: co, label: "② 西军攻占圣埃尔姆堡（守将杜福尔倒戈降西并炮击法军）", lx: 58, ly: 54.0 }
+        - { from: [72, 48.0], to: [78, 46.0], type: co, label: "③ 里卡多斯东翼同步压迫阿尔热莱斯 · 切断科利乌尔陆上增援", lx: 56, ly: 43.0 }
+
+    - date: "科利乌尔战役：22日—23日"
+      note: "科利乌尔要塞被迫投降 / 西军全线北推横扫泰克河防线 / 法军损失4,000人及百炮退回佩皮尼昂"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 76, y: 39.5, label: "法军伤亡被俘约4,000人、丢弃100门火炮 · 沿海两港尽归西班牙" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 46, y: 26.5, label: "法军东比利牛斯军团全线崩溃退回佩皮尼昂过冬 · 达乌斯特遭逮捕" }
+      units:
+        - { side: B, x: 82, y: 48.0, w: 15, label: "库埃斯塔与纳瓦罗西军（占领沿海双港）", sub: "逼降科利乌尔残军并缴获大批海防重炮与军需物资" }
+        - { side: B, x: 64, y: 38.0, w: 16, label: "里卡多斯西军全线追击兵团", sub: "22日发动全线反攻 · 将法军彻底逐出泰克河以北平原" }
+        - { side: A, x: 64, y: 21.0, w: 16, label: "法军东比利牛斯残部（退守佩皮尼昂）", sub: "依托佩皮尼昂与埃尔讷防线过冬 · 静待迪戈米耶援军到来" }
+      arrows:
+        - { from: [83, 50.5], to: [82, 48.5], type: co, label: "① 23日圣埃尔姆堡重炮俯射 · 科利乌尔守军弹尽援绝开城投降", lx: 60, ly: 51.5 }
+        - { from: [79, 45.0], to: [66, 22.5], type: retreat, label: "② 沿海防线崩溃引发连锁反应 · 法军北撤退守佩皮尼昂冬季营地", lx: 68, ly: 32.5 }
+
+    # ==========================================================
+    # 第二次布卢战役（Second Battle of Boulou，1794年4月27日—5月1日）
+    # ==========================================================
+    - date: "第二次布卢战役：1794年4月27日—29日"
+      note: "迪戈米耶重整东比利牛斯军团 / 奥热罗在塞雷西翼佯攻诱敌 / 拉乌尼翁抽调中路兵力西援"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 25, y: 39.5, label: "奥热罗率6,400人依托圣费里奥尔隐修院连续佯攻塞雷" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 67, y: 41.5, label: "拉乌尼翁误判法军主攻西翼 · 抽调2,000精锐增援塞雷" }
+      units:
+        - { side: A, x: 28, y: 44.0, w: 15, label: "奥热罗法军右翼师（约6,400人）", sub: "在圣费里奥尔构筑炮台并发动试探性进攻 · 成功诱使西军调兵" }
+        - { side: A, x: 56, y: 42.0, w: 16, label: "迪戈米耶与佩里尼翁主力集群", sub: "集结约16,800人（含7,000预备队）隐蔽集结于布鲁亚渡口北岸" }
+        - { side: A, x: 74, y: 42.5, w: 14, label: "索雷法军左翼师（约7,400人）", sub: "部署于沿海一线 · 负责牵制科利乌尔方向西军右翼" }
+        - { side: B, x: 28, y: 48.5, w: 15, label: "比韦斯西军左翼（塞雷司令部）", sub: "原守备5,500人 · 获拉乌尼翁增援2,000人后于29日反击奥热罗" }
+        - { side: B, x: 51, y: 48.0, w: 16, label: "阿马里利亚斯西军中路与特龙佩特主营", sub: "约8,300人分散驻守勒布卢与蒙特斯屈 · 中右翼结合部出现空虚" }
+        - { side: B, x: 80, y: 48.5, w: 13, label: "纳瓦罗西军右翼（科利乌尔）", sub: "6,200人孤悬东翼沿海 · 与中路之间留下巨大防御缺口" }
+      arrows:
+        - { from: [28, 45.2], to: [28, 47.5], type: co, label: "① 奥热罗自圣费里奥尔猛攻塞雷阵地成功吸引西军主力注意力", lx: 11, ly: 46.5 }
+        - { from: [49, 48.0], to: [32, 48.5], type: co, label: "② 拉乌尼翁中计自中路抽调2,000人西援 · 削弱勒布卢东侧防线", lx: 34, ly: 51.0 }
+
+    - date: "第二次布卢战役：30日凌晨—午后"
+      note: "佩里尼翁夜渡布鲁亚渡口穿插西军侧背 / 夺占圣克里斯托弗山炮台 / 切断勒佩尔蒂斯退路"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 70, y: 55.5, label: "马丁旅抢占圣克里斯托弗山架设19门重炮 · 俯射特龙佩特西军主营" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 30, y: 56.5, label: "西军4,800步兵与800骑兵反扑受挫 · 塞雷与特龙佩特阵地相继失守" }
+      units:
+        - { side: A, x: 63, y: 51.5, w: 16, label: "佩里尼翁突击纵队（8,500步兵+1,300骑兵）", sub: "凌晨渡过布鲁亚渡口穿插阿尔贝拉山麓 · 攻克圣克里斯托弗山与蒙特斯屈" }
+        - { side: A, x: 72, y: 46.5, w: 14, label: "法军东翼阻援旅（圣热尼阵地）", sub: "在圣热尼构筑工事面朝东方 · 彻底隔绝科利乌尔纳瓦罗部西援" }
+        - { side: A, x: 30, y: 47.5, w: 15, label: "奥热罗全线总攻纵队", sub: "配合中路突破向塞雷发起全面反攻 · 击溃比韦斯左翼" }
+        - { side: B, x: 51, y: 48.5, w: 16, label: "拉乌尼翁与阿马里利亚斯西军中路", sub: "遭前后夹击且炮火俯射 · 增援部队反扑失败后陷入全面混乱" }
+      arrows:
+        - { from: [56, 44.5], to: [64, 51.5], type: co, label: "① 佩里尼翁主力凌晨强渡布鲁亚渡口直插西军中右翼结合部", lx: 58, ly: 43.0 }
+        - { from: [63, 52.5], to: [48, 56.5], type: co, label: "② 马丁旅占领圣克里斯托弗山并西进莱斯克吕斯 · 截断贝勒加德大道", lx: 55, ly: 58.0 }
+        - { from: [62, 51.0], to: [53, 49.0], type: co, label: "③ 法军两旅合围蒙特斯屈与特龙佩特营地 · 瓦解西军核心防线", lx: 56, ly: 46.0 }
+
+    - date: "第二次布卢战役：30日夜—5月1日"
+      note: "西军勒佩尔蒂斯退路遭伏击封死 / 经波尔泰耶山路狼狈溃退西班牙 / 丢弃全部140门火炮与辎重"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 25, y: 63.5, label: "大道被阻被迫改道莫雷亚斯与波尔泰耶险峻山路逃往菲格拉斯" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 66, y: 63.5, label: "西军伤亡2,000人、被俘1,500人 · 全部140门火炮与辎重尽失" }
+      units:
+        - { side: A, x: 47, y: 56.0, w: 16, label: "迪戈米耶与佩里尼翁追击主力", sub: "以阵亡20人、伤300人极微代价收复泰克河谷 · 围困贝勒加德堡" }
+        - { side: B, x: 35, y: 66.0, w: 16, label: "拉乌尼翁西军溃败残部（约16,000人）", sub: "企图经勒佩尔蒂斯撤退遭马丁旅伏击 · 抛弃全部火炮辎重翻越波尔泰耶山口" }
+        - { side: B, x: 82, y: 48.5, w: 13, label: "纳瓦罗孤军（科利乌尔要塞）", sub: "与主力彻底失联 · 陷入法军索雷师陆海包围" }
+      arrows:
+        - { from: [48, 49.5], to: [46.5, 55.0], type: retreat, label: "① 5月1日西军企图沿大道经勒佩尔蒂斯撤退 · 遭莱斯克吕斯法军伏击折返", lx: 52, ly: 53.5 }
+        - { from: [46, 55.0], to: [35, 66.0], type: retreat, label: "② 西军被迫经莫雷亚斯向西南翻越陡峭的波尔泰耶山口溃逃", lx: 18, ly: 58.5 }
+        - { from: [35, 67.0], to: [54, 88.5], type: retreat, label: "③ 溃军翻越比利牛斯山脊逃回西班牙菲格拉斯 · 1793年占领区尽失", lx: 24, ly: 76.5 }
+
+    # ==========================================================
+    # 第一次圣洛伦索-德拉穆加战役（First Battle of Sant Llorenç de la Muga，1794年5月18日—19日）
+    # ==========================================================
+    - date: "第一次圣洛伦索-德拉穆加战役：1794年5月18日夜—5月19日拂晓"
+      note: "布卢大捷后奥热罗孤军南下控制穆加河上游铸造厂 / 拉乌尼翁调集1.5万西葡联军分四路复杂包抄"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 22, y: 72.5, label: "奥热罗师仅约6,000人前出圣洛伦索-德拉穆加 · 与围攻科利乌尔的法军主力脱节" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 64, y: 87.5, label: "拉乌尼翁与葡军福布斯试图利用兵力优势多路合围 · 但山地夜行协同脱节" }
+      units:
+        - { side: A, x: 30, y: 82.0, w: 16, label: "奥热罗法军右翼师（约6,000人）", sub: "驻守圣洛伦索-德拉穆加兵工厂与达尔尼乌斯高地 · 掩护贝勒加德围城西侧" }
+        - { side: B, x: 23, y: 87.5, w: 15, label: "西军极左翼迂回纵队（阿尔巴尼亚方向）", sub: "沿穆加河上游山道向北穿插 · 企图切断法军退往库斯图日山口的后路" }
+        - { side: B, x: 37, y: 88.0, w: 15, label: "拉乌尼翁与福布斯西葡主力（泰拉德斯—利亚多）", sub: "约15,000人分多路仰攻圣洛伦索、拉马格达莱纳与达尔尼乌斯前哨阵地" }
+      arrows:
+        - { from: [22, 86.5], to: [25, 81.5], type: co, label: "① 18日夜西军左翼沿阿尔巴尼亚山道大迂回 · 企图包抄奥热罗侧背", lx: 10, ly: 83.5 }
+        - { from: [39, 88.5], to: [31, 84.0], type: co, label: "② 19日拂晓拉乌尼翁率主力自泰拉德斯渡河仰攻圣洛伦索与铸造厂阵地", lx: 43, ly: 87.5 }
+        - { from: [45, 86.5], to: [36, 81.5], type: co, label: "③ 东翼纵队自博阿德利亚北压达尔尼乌斯 · 试图阻断法军向拉洪克拉求援", lx: 48, ly: 81.0 }
+
+    - date: "第一次圣洛伦索-德拉穆加战役：19日上午—午后"
+      note: "西军各纵队山区迷途未能同步合击 / 奥热罗依托高地各个击破 / 西葡联军攻势瓦解全线南撤"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 24, y: 75.5, label: "奥热罗抓住西军各路抵达时间差果断反冲 · 逐次击溃正面与两翼突击队" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 64, y: 82.0, label: "拉乌尼翁解围试探受挫退回菲格拉斯 · 十日后法军顺利攻克科利乌尔" }
+      units:
+        - { side: A, x: 30, y: 83.5, w: 16, label: "奥热罗法军反击主力（守住穆加河上游）", sub: "依托高地火力击退正面强攻后迅速转入反突击 · 粉碎西军合围企图" }
+        - { side: B, x: 46, y: 89.5, w: 16, label: "拉乌尼翁与福布斯西葡撤退兵团", sub: "复杂分进合击计划破产 · 被迫放弃穆加河上游高地退回菲格拉斯防线" }
+      arrows:
+        - { from: [30, 83.5], to: [23.5, 86.5], type: co, label: "① 奥热罗分兵迎击西翼迟到的迂回纵队 · 将其逐回阿尔巴尼亚山区", lx: 10, ly: 88.5 }
+        - { from: [31, 84.0], to: [38, 86.0], type: co, label: "② 法军主力自高地俯冲反击 · 击溃泰拉德斯方向西葡进攻纵队", lx: 41, ly: 78.5 }
+        - { from: [39, 87.5], to: [54.5, 90.0], type: retreat, label: "③ 19日午后西葡联军全线南撤回菲格拉斯 · 贝勒加德堡陷入彻底孤立", lx: 43, ly: 92.5 }
+    # ==========================================================
+    # 贝勒加德围城战（Siege of Fort de Bellegarde，1793年5月23日—6月24日）
+    # ==========================================================
+    - date: "贝勒加德围城战：1793年5月23日—6月3日"
+      note: "里卡多斯马斯德乌胜后回师南下 / 西军合围勒佩尔蒂斯隘口咽喉 / 抢占周边高地架设攻城重炮"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 58, y: 58.5, label: "里卡多斯率主力南下封锁勒佩尔蒂斯与帕尼萨尔山口 · 彻底切断法军后路" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 32, y: 61.5, label: "法军守将布瓦布吕莱率约1,500名守军依托沃邦星形要塞死守待援" }
+      units:
+        - { side: A, x: 48, y: 63.0, w: 15, label: "布瓦布吕莱法军守备队（约1,536人）", sub: "依托贝勒加德五边形星形要塞与100门火炮据险固守 · 控扼法西边境大道" }
+        - { side: B, x: 47, y: 57.5, w: 16, label: "里卡多斯西军北翼封锁兵团", sub: "自勒布卢与莱斯克吕斯南压 · 切断贝勒加德与佩皮尼昂法军主力的联系" }
+        - { side: B, x: 44, y: 67.5, w: 16, label: "西军攻城重炮群（勒佩尔蒂斯与帕尼萨尔高地）", sub: "自菲格拉斯运抵34门重型攻城炮与迫击炮 · 在要塞四周构筑炮兵阵地" }
+      arrows:
+        - { from: [52, 48.0], to: [48, 56.5], type: co, label: "① 5月23日西军主力自马斯德乌回师南下 · 进占莱斯克吕斯封锁北麓", lx: 56, ly: 52.5 }
+        - { from: [51, 76.5], to: [47.5, 67.5], type: co, label: "② 重炮纵队自菲格拉斯经拉洪克拉北上 · 抢占勒佩尔蒂斯与帕尼萨尔高地", lx: 54, ly: 72.5 }
+
+    - date: "贝勒加德围城战：6月4日—6月24日"
+      note: "西军34门重炮昼夜轰击城墙塌陷 / 6月24日法军援军受阻无望 / 守军弹尽粮绝开城投降"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 60, y: 64.5, label: "西军持续炮击20余日摧毁大部分火炮并轰塌主城墙 · 法军伤亡近500人" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 28, y: 55.5, label: "佩皮尼昂法军整补未完无力南援 · 西军完全打通入侵鲁西永的补给命脉" }
+      units:
+        - { side: B, x: 48, y: 62.5, w: 16, label: "里卡多斯西军受降主力（约14,000人）", sub: "经持续重炮轰击迫使要塞开城 · 俘获法军千余人及百门火炮" }
+        - { side: A, x: 48, y: 65.5, w: 15, label: "贝勒加德残存守军（6月24日投降）", sub: "阵亡30人、伤56人、被俘1,450人（含伤病员） · 要塞正式易手" }
+      arrows:
+        - { from: [42, 64.5], to: [47, 63.2], type: co, label: "① 西军炮台连续三周猛轰要塞西侧棱堡 · 轰开突破口并瘫痪城防火力", lx: 18, ly: 64.0 }
+        - { from: [48, 63.5], to: [51, 77.5], type: retreat, label: "② 6月24日法军守备队正式投降 · 1,450名战俘被押送经拉洪克拉南下", lx: 54, ly: 70.0 }
+
+
+    # ==========================================================
+    # 拉洪克拉战役（Battle / Combat of La Junquera，1794年6月7日）
+    # ==========================================================
+    - date: "拉洪克拉战役：1794年6月7日上午"
+      note: "科利乌尔收复后法军南下巩固封锁圈 / 佩里尼翁进驻拉洪克拉 / 拉乌尼翁发兵北上试探解围贝勒加德"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 60, y: 71.5, label: "佩里尼翁师南越勒佩尔蒂斯控制拉洪克拉 · 掩护后方围困贝勒加德堡" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 26, y: 88.5, label: "拉乌尼翁整补加泰罗尼亚军团后北进 · 试图打通往贝勒加德的补给线" }
+      units:
+        - { side: A, x: 50, y: 76.5, w: 16, label: "佩里尼翁法军中路师与拉巴尔骑兵旅", sub: "依托拉洪克拉、阿古利亚纳与坎普马尼丘陵布防 · 阻绝西军北援" }
+        - { side: B, x: 52, y: 84.5, w: 16, label: "拉乌尼翁西军北进解围纵队", sub: "自菲格拉斯与蓬德莫林斯沿大道北上 · 向比亚卡尔斯与拉洪克拉推进" }
+      arrows:
+        - { from: [48.5, 67.5], to: [50, 75.5], type: co, label: "① 佩里尼翁师南越山口推进至拉洪克拉一线 · 建立贝勒加德南侧外围防线", lx: 54, ly: 70.0 }
+        - { from: [55, 89.0], to: [50.5, 79.0], type: co, label: "② 6月7日晨西军沿大道北攻比亚卡尔斯与拉洪克拉前哨 · 试探法军虚实", lx: 56, ly: 86.0 }
+
+    - date: "拉洪克拉战役：7日午后"
+      note: "拉巴尔率法军骑兵猛烈反冲驱逐西军 / 骑兵指挥官拉巴尔阵亡 / 双方各自后撤形成僵持"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 60, y: 78.5, label: "拉巴尔骑兵冲锋击退西军前锋 · 但拉巴尔本人中弹阵亡" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 25, y: 81.5, label: "西军解围试探受挫退回穆加河防线 · 贝勒加德堡继续陷入孤立围困" }
+      units:
+        - { side: A, x: 50, y: 77.5, w: 16, label: "佩里尼翁法军防线（守住山地隘口）", sub: "成功粉碎西军打通大道企图 · 骑兵师长拉巴尔阵亡后稳守高地" }
+        - { side: B, x: 53, y: 85.5, w: 16, label: "拉乌尼翁西军主力（退守穆加河一线）", sub: "见法军山地防御严密无隙可乘 · 撤回蓬德莫林斯与菲格拉斯构建工事" }
+      arrows:
+        - { from: [50, 77.5], to: [49, 81.5], type: co, label: "① 拉巴尔亲率骑兵预备队沿大道反冲 · 将西军逐出比亚卡尔斯（拉巴尔阵亡）", lx: 22, ly: 76.5 }
+        - { from: [50, 82.0], to: [55.5, 89.0], type: retreat, label: "② 西军停止北攻退回穆加河南岸 · 双方在安普尔丹平原转入夏季对峙", lx: 56, ly: 83.0 }
 
 
 
+    # ==========================================================
+    # 第二次圣洛伦索-德拉穆加战役（First Battle of Sant Llorenç de la Muga，1794年8月13日）
+    # ==========================================================
+    - date: "第二次圣洛伦索-德拉穆加战役：1794年8月13日凌晨"
+      note: "西军援救贝勒加德堡发动全线反攻 / 拉乌尼翁亲率两纵队奇袭穆加河上游奥热罗右翼师"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 58, y: 74.5, label: "贝勒加德堡粮尽告急 · 拉乌尼翁调集45,000西军全线北攻解围" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 24, y: 74.5, label: "奥热罗仅率约9,000法军孤悬穆加河上游 · 依托山区铸造厂布防" }
+      units:
+        - { side: A, x: 30, y: 81.5, w: 16, label: "奥热罗法军右翼师（约9,000人）", sub: "驻守圣洛伦索-德拉穆加与拉马格达莱纳高地 · 掩护贝勒加德围城西翼" }
+        - { side: B, x: 26, y: 86.5, w: 15, label: "拉乌尼翁与蒙塔古西军左翼纵队", sub: "约14,000人凌晨渡过穆加河 · 仰攻拉萨卢德山顶营垒与法军左翼阵地" }
+        - { side: B, x: 40, y: 87.5, w: 15, label: "库尔滕与利马西军中路纵队", sub: "约8,000人自泰拉德斯与博阿德利亚北进 · 钳击法军正面与补给线" }
+        - { side: B, x: 54, y: 83.0, w: 15, label: "西军东翼牵制兵团（拉洪克拉方向）", sub: "约23,000人沿大道北压拉洪克拉 · 牵制迪戈米耶与佩里尼翁主力" }
+      arrows:
+        - { from: [26, 85.5], to: [27, 81.8], type: co, label: "① 13日凌晨拉乌尼翁亲率左翼强攻拉萨卢德高地 · 突破法军前沿哨所", lx: 10, ly: 87.5 }
+        - { from: [39, 86.2], to: [33.5, 83.2], type: co, label: "② 库尔滕中路沿泰拉德斯北进夺占拉马格达莱纳隐修院高地", lx: 43, ly: 80.5 }
+        - { from: [54, 88.5], to: [50.5, 78.5], type: co, label: "③ 西军东翼主力沿大道北攻拉洪克拉 · 阻止法军主力西援穆加河", lx: 56, ly: 84.5 }
+
+    - date: "第二次圣洛伦索-德拉穆加战役：13日上午—午后"
+      note: "勒穆瓦纳与米拉贝尔顽强阻击 / 法军山谷反突击分割西军 / 拉乌尼翁攻势受挫全线南撤"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 24, y: 72.0, label: "奥热罗集结预备队反扑拉萨卢德 · 击毙蒙塔古将军并夺回制高点" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 58, y: 88.0, label: "西军伤亡1,300余人（法军伤亡约800人） · 解救贝勒加德彻底破产" }
+      units:
+        - { side: A, x: 31, y: 82.5, w: 16, label: "奥热罗与米拉贝尔法军反击集群", sub: "勒穆瓦纳旅死守防线后由米拉贝尔率部反冲 · 逐出拉马格达莱纳西军" }
+        - { side: B, x: 35, y: 88.5, w: 16, label: "拉乌尼翁西军撤退主力（退回菲格拉斯）", sub: "左翼突击纵队失去指挥与配合被迫退过穆加河 · 贝勒加德孤城难援" }
+      arrows:
+        - { from: [31, 82.0], to: [26.5, 82.0], type: co, label: "① 奥热罗亲率反击纵队夺回拉萨卢德山顶 · 西军指挥官蒙塔古阵亡", lx: 10, ly: 77.5 }
+        - { from: [32, 83.5], to: [38, 86.0], type: co, label: "② 米拉贝尔纵队俯冲夺回拉马格达莱纳 · 将库尔滕部逐回泰拉德斯", lx: 42, ly: 77.5 }
+        - { from: [34, 87.5], to: [54, 90.0], type: retreat, label: "③ 西军两翼协同瓦解 · 傍晚全线撤过穆加河退回菲格拉斯营地", lx: 28, ly: 91.5 }
+
+    # ==========================================================
+    # 黑山战役
+    # （Battle of the Black Mountain，1794年11月17日—20日）
+    # ==========================================================
+    - date: "黑山战役：1794年11月17日"
+      note: "贝勒加德堡易手后迪戈米耶发动总攻 / 奥热罗右翼奇袭横扫西军左翼铸造厂与营垒 / 东翼攻势受挫"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 24, y: 76.5, label: "奥热罗率11,000精锐夜袭穆加河上游 · 连续攻克西军7座堡垒并缴获全数重炮" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 66, y: 78.5, label: "索雷左翼进攻圣克莱门特受阻 · 佩里尼翁中路面对庞大堡垒群暂缓强攻" }
+      units:
+        - { side: A, x: 29, y: 81.5, w: 16, label: "奥热罗法军右翼师（约11,000人）", sub: "自圣洛伦索-德拉穆加全线南突 · 击溃库尔滕部并夺占西军铸造厂营地" }
+        - { side: A, x: 46, y: 74.5, w: 16, label: "迪戈米耶与佩里尼翁中路主力（约14,000人）", sub: "集结于黑山高地与拉洪克拉 · 准备正面突破圣玛丽亚德尔鲁尔防线" }
+        - { side: A, x: 65, y: 76.0, w: 15, label: "索雷法军左翼师（约9,000人）", sub: "自埃斯波利亚南下猛攻西军东翼 · 遭密集交叉火力阻滞于堡垒前" }
+        - { side: B, x: 35, y: 85.5, w: 15, label: "库尔滕西军左翼防线（穆加河上游）", sub: "侧翼遭奥热罗包抄崩溃 · 残部退向圣玛丽亚德尔鲁尔与泰拉德斯" }
+        - { side: B, x: 52, y: 83.5, w: 16, label: "拉乌尼翁西军主力与90座碉堡群（约46,000人）", sub: "依托圣玛丽亚德尔鲁尔隐修院、蓬德莫林斯至圣克莱门特构筑坚固防线" }
+      arrows:
+        - { from: [28, 81.5], to: [32, 85.5], type: co, label: "① 17日凌晨奥热罗右翼突袭圣洛伦索与拉萨卢德 · 粉碎西军左翼营垒", lx: 10, ly: 86.5 }
+        - { from: [64, 76.5], to: [65.5, 81.5], type: co, label: "② 索雷左翼自埃斯波利亚南攻圣克莱门特堡垒群 · 遇重炮反击受挫", lx: 67, ly: 72.5 }
+
+    - date: "黑山战役：18日—19日"
+      note: "迪戈米耶在黑山指挥所遭西军炮弹击中阵亡 / 佩里尼翁临危接掌全军帅印 / 整顿重炮准备决战"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 38, y: 71.5, label: "18日晨迪戈米耶在黑山观测战局时遭西军榴弹击中阵亡 · 佩里尼翁继任总司令" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 64, y: 85.0, label: "拉乌尼翁急调预备队增援圣玛丽亚德尔鲁尔核心堡垒 · 企图稳住防线" }
+      units:
+        - { side: A, x: 45, y: 75.5, w: 16, label: "佩里尼翁新任法军统帅部（黑山高地）", sub: "接替阵亡的迪戈米耶 · 集中重炮群瞄准圣玛丽亚德尔鲁尔修道院实施轰击" }
+        - { side: A, x: 34, y: 83.5, w: 15, label: "奥热罗右翼包抄兵团（侧击泰拉德斯）", sub: "巩固穆加河上游战果 · 随时准备从西侧配合中路夹击西军核心阵地" }
+        - { side: B, x: 48, y: 82.0, w: 16, label: "拉乌尼翁西军中路防御核心", sub: "重点加固圣玛丽亚德尔鲁尔隐修院与25门重炮阵地 · 死守菲格拉斯北大门" }
+      arrows:
+        - { from: [48, 82.5], to: [43.5, 75.0], type: co, label: "① 18日西军炮兵齐射黑山高地 · 法军主帅迪戈米耶当场中弹牺牲", lx: 52, ly: 72.5 }
+        - { from: [35, 84.5], to: [43, 81.5], type: co, label: "② 奥热罗右翼向东侧压迫泰拉德斯 · 与佩里尼翁中路形成钳形合围态势", lx: 12, ly: 82.0 }
+
+    - date: "黑山战役：20日"
+      note: "佩里尼翁与奥热罗两路夹击攻克圣玛丽亚德尔鲁尔 / 西军主帅拉乌尼翁亲自反冲中弹阵亡 / 西军全线大溃败"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 26, y: 89.5, label: "西军全线崩溃遗弃90座堡垒与全部火炮 · 圣费尔南多城堡万名守军不久投降" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 66, y: 89.5, label: "拉乌尼翁在圣玛丽亚德尔鲁尔前线督战中弹阵亡 · 西军损失逾万人" }
+      units:
+        - { side: A, x: 45, y: 81.5, w: 16, label: "佩里尼翁与奥热罗法军决胜集群", sub: "三小时激战攻破圣玛丽亚德尔鲁尔要塞 · 随后长驱直入包围菲格拉斯" }
+        - { side: B, x: 56, y: 89.0, w: 16, label: "加泰罗尼亚西军溃散残部（退往赫罗纳）", sub: "主帅拉乌尼翁及三名将军阵亡 · 丢弃圣费尔南多城堡与200余门火炮南逃" }
+      arrows:
+        - { from: [45, 76.5], to: [44.5, 80.5], type: co, label: "① 20日拂晓佩里尼翁中路猛攻圣玛丽亚德尔鲁尔 · 击毙督战的西军主帅拉乌尼翁", lx: 50, ly: 77.5 }
+        - { from: [35, 83.5], to: [43.5, 81.5], type: co, label: "② 奥热罗右翼同步侧击修道院西侧 · 西军核心防线在三小时内彻底瓦解", lx: 11, ly: 80.0 }
+        - { from: [46, 82.5], to: [56, 90.0], type: retreat, label: "③ 西军余部经蓬德莫林斯与菲格拉斯向南大溃退 · 法军一举席卷北加泰罗尼亚", lx: 57, ly: 84.5 }
+    
+    # ==========================================
+    # 罗萨斯围城战（1794年11月28日—1795年2月4日）
+    # ==========================================
+    - date: "罗萨斯围城战：1794年11月28日—12月中旬"
+      note: "圣费尔南多城堡降服当日法军合围罗萨斯 / 索雷与佩里尼翁封锁陆路 / 格拉维纳舰队海路支援"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 74.0, y: 82.0, label: "佩里尼翁攻克菲格拉斯后挥师东南 · 索雷率1.3万法军封锁罗萨斯" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 94.0, y: 95.8, label: "格拉维纳率13艘战列舰与45艘舰船泊驻罗萨斯湾提供炮火与补给" }
+      units:
+        - { side: A, x: 78.5, y: 85.5, w: 15, label: "索雷法军围城主力（约13,261人）", sub: "1个师与6个旅自加里格利亚、帕劳-萨韦尔德拉向海岸展开陆上合围" }
+        - { side: A, x: 75.5, y: 91.5, w: 14, label: "法军西南翼掩护阵地（卡斯特略）", sub: "依托穆加河下游与卡斯特略-德安普里亚斯阻断南岸西军援军" }
+        - { side: B, x: 87.5, y: 90.5, w: 15, label: "伊斯基耶多西军守备队（约4,800人）", sub: "依托五边形沃邦式罗萨斯城堡与东南岬角特里尼达堡固守" }
+        - { side: B, x: 93.0, y: 94.0, w: 15, label: "格拉维纳西班牙分舰队（58艘舰船）", sub: "控制罗萨斯湾制海权 · 舰炮轰击法军堑壕并维持海上补给" }
+      arrows:
+        - { from: [56.0, 90.0], to: [75.5, 84.5], type: co, label: "① 佩里尼翁部自菲格拉斯东进 · 11月28日完成对罗萨斯合围", lx: 63.0, ly: 88.5 }
+        - { from: [76.5, 85.0], to: [85.5, 89.5], type: co, label: "② 索雷围城军团自西北高地推进并挖掘第一道平行堑壕", lx: 79.0, ly: 83.0 }
+        - { from: [92.5, 93.8], to: [88.5, 91.2], type: co, label: "③ 格拉维纳舰队自海湾向罗萨斯城堡输送弹药与补给", lx: 93.5, ly: 91.8 }
+
+    - date: "罗萨斯围城战：1794年12月25日—1795年1月1日"
+      note: "法军艰难拖运重炮登上普伊博伊斯高地 / 轰塌特里尼达堡城墙 / 西军守兵乘船海路撤离"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 89.5, y: 85.5, label: "12月25日法军将3座重炮台拖上300米高的普伊博伊斯山顶" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 84.5, y: 94.8, label: "1月1日特里尼达堡城墙被轰塌 · 西军残部乘小艇撤回城堡" }
+      units:
+        - { side: A, x: 90.0, y: 89.5, w: 15, label: "普伊博伊斯高地法军重炮群", sub: "自东北制高点居高临下猛轰特里尼达堡（法军戏称“玫瑰花蕾”）" }
+        - { side: A, x: 82.0, y: 87.5, w: 15, label: "索雷法军近迫作业主力", sub: "在帕劳-萨韦尔德拉一线推进堑壕并掩护山顶炮兵阵地" }
+        - { side: B, x: 89.2, y: 92.2, w: 14, label: "特里尼达堡西军前哨守军", sub: "60米岬角星形卫堡遭重炮持续轰击 · 1月1日被迫弃守撤离" }
+        - { side: B, x: 87.5, y: 90.5, w: 14, label: "罗萨斯城堡西军主守备队", sub: "收容特里尼达堡撤回守军 · 继续依托主堡垒顽抗" }
+      arrows:
+        - { from: [82.5, 87.0], to: [89.5, 89.2], type: co, label: "① 法军工兵开山修路将3座攻城炮台拖上普伊博伊斯山顶", lx: 84.0, ly: 86.2 }
+        - { from: [90.0, 89.8], to: [89.3, 91.9], type: co, label: "② 山顶重炮居高临下猛烈轰击并打开特里尼达堡缺口", lx: 92.5, ly: 90.5 }
+        - { from: [89.2, 92.5], to: [88.0, 91.2], type: co, label: "③ 1月1日特里尼达堡守军乘小艇经海路撤往主城堡", lx: 85.0, ly: 93.8 }
+
+    - date: "罗萨斯围城战：1795年1月25日—2月4日"
+      note: "隆冬暴风雪一度迫使围城暂停 / 佩里尼翁强攻前沿并架设云梯心理威慑 / 2月3—4日西军夜渡撤离罗萨斯陷落"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 72.0, y: 95.5, label: "乌鲁蒂亚西军主力集结南岸弗卢维亚河后方 · 威胁北上解围" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 88.5, y: 86.8, label: "2月1日法军夺取前沿阵地并摆出云梯佯攻 · 击溃守军士气" }
+      units:
+        - { side: A, x: 89.8, y: 89.8, w: 15, label: "法军高地与前沿炮兵阵地", sub: "利用特里尼达堡与普伊博伊斯高地交叉火力封锁城堡与海湾" }
+        - { side: A, x: 84.5, y: 89.5, w: 15, label: "佩里尼翁与索雷突击纵队", sub: "2月1日攻占前沿外壕 · 堑壕内公开列阵云梯制造总攻假象" }
+        - { side: B, x: 87.5, y: 90.5, w: 15, label: "伊斯基耶多守备队（伤病逾1,700人）", sub: "防御崩溃 · 2月3日夜留300人断后掩护主力登船撤往海湾" }
+        - { side: B, x: 93.0, y: 94.0, w: 14, label: "格拉维纳舰队接应撤退船队", sub: "冒法军岸炮火力连夜撤走罗萨斯守军主力 · 2月4日要塞陷落" }
+      arrows:
+        - { from: [89.8, 90.0], to: [87.8, 90.5], type: co, label: "① 法军自特里尼达堡方向炮击罗萨斯城堡与海湾舰队", lx: 91.5, ly: 91.5 }
+        - { from: [84.5, 89.5], to: [87.0, 90.3], type: co, label: "② 2月1日法军强夺前沿阵地并陈列云梯实施强攻威慑", lx: 79.0, ly: 88.8 }
+        - { from: [87.8, 90.8], to: [92.5, 93.8], type: co, label: "③ 2月3日夜西军主力乘船撤离 · 次日断后300人向法军投降", lx: 88.5, ly: 94.8 }
 
 
 
