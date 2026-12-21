@@ -4368,7 +4368,7 @@ mas_deu_bellegarde_perpignan_1793:
   place: 法西边境 东比利牛斯战区（菲格拉斯至萨尔斯一线）
   legendA: 法军
   legendB: 联军
-  note: 1793年5月至9月，西军先胜马斯德乌、攻克贝勒加德堡，北攻佩皮尼昂受挫并在佩雷斯托尔特大败，随后在特鲁伊拉斯击退法军反攻并退守泰克河谷。10月西军接连击退法军对勒布卢与普拉德尔雷伊的进攻，并获5,000名葡萄牙援军加强；12月7日，西葡联军突袭攻破泰克河东岸的维勒隆格-德尔蒙法军营地，为随后夺取科利乌尔沿海要塞打开门户。
+  note: 1793年4月，里卡多斯率西军入侵鲁西永，先后于圣洛朗德塞尔当（4月17日）、塞雷（4月20日）、马斯德（5月19日）击败法军，并在第一次贝勒加德围城战（5月23日—6月25日）攻占该要塞；法军随后在佩皮尼昂（7月17日）、普伊格塞达（8月28日）及佩尔斯托特（9月17日）获胜，但于特鲁伊亚斯战役（9月22日）败北，12月又在科利尤尔战役（12月14日—22日）失守港口。1794年4月29日至5月1日，杜戈梅率法军在布卢战役击败西军，随后在第二次科利尤尔围城战（5月5日—29日）收复港口；在第二次贝勒加德围城战（5月6日—9月17日）期间，法军于拉洪克拉（6月7日）与圣洛伦索德拉穆加（8月13日）击退西军援兵并最终收复贝勒加德；11月17日至20日，法军在黑山战役击败西军（双方主帅杜戈梅与德拉乌尼翁阵亡），11月28日迫降菲格拉斯。1795年2月3日，法军经罗萨斯围城战（1794年11月21日始）攻占罗萨斯；此后双方沿弗卢维亚河对峙，爆发4至5月数次弗卢维亚河战斗及6月14日西军获胜的巴斯卡拉战役，直至7月22日法西签署《巴塞尔和约》停战。
   shapes:
     # ===== 水系与海岸线（自北向南） =====
     - { kind: polyline, class: bf-river, points: [[12, 8], [30, 8], [48, 8], [64, 8], [78, 8]] }
@@ -4723,7 +4723,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [47, 29.0], to: [44, 35.5], type: co, label: "② 达戈贝尔中路主力正面猛攻特鲁伊拉斯西军大营", lx: 46, ly: 31.5 }
         - { from: [60, 29.0], to: [56, 33.5], type: co, label: "③ 达乌左翼纵队向马斯德乌方向推进牵制西军右翼", lx: 64, ly: 31.5 }
 
-    - date: "特鲁伊拉斯战役：1793年9月22日上午—午后"
+    - date: "特鲁伊拉斯战役：22日上午—午后"
       note: "戈盖右翼一度攻占圣科隆布高地 / 法军中路正面强攻遭西军炮火重创 / 里卡多斯调集预备队反包围戈盖部"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 26, y: 32.5, label: "戈盖攻占圣科隆布却孤军深入 · 遭里卡多斯亲率预备队反包围" }
@@ -4737,7 +4737,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [45, 37.5], to: [36, 36.5], type: co, label: "① 里卡多斯调集主力与骑兵反击，将戈盖纵队合围于圣科隆布", lx: 22, ly: 40.5 }
         - { from: [54, 34.0], to: [56, 30.5], type: co, label: "② 西军右翼重炮轰击击退达乌部，切断法军左右两翼联系", lx: 64, ly: 35.5 }
 
-    - date: "特鲁伊拉斯战役：1793年9月22日傍晚"
+    - date: "特鲁伊拉斯战役：22日傍晚"
       note: "戈盖部突围损失惨重 / 法军全线败退回佩皮尼昂 / 里卡多斯赢得战术大胜但因补给线受威胁被迫南撤"
       shapes:
         - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 56, y: 15.0, label: "法军伤亡被俘逾3,000人丢炮10门败退佩皮尼昂 · 达戈贝尔随后遭撤职" }
@@ -5013,8 +5013,7 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [34, 87.5], to: [54, 90.0], type: retreat, label: "③ 西军两翼协同瓦解 · 傍晚全线撤过穆加河退回菲格拉斯营地", lx: 28, ly: 91.5 }
 
     # ==========================================================
-    # 黑山战役
-    # （Battle of the Black Mountain，1794年11月17日—20日）
+    # 黑山战役（Battle of the Black Mountain，1794年11月17日—20日）
     # ==========================================================
     - date: "黑山战役：1794年11月17日"
       note: "贝勒加德堡易手后迪戈米耶发动总攻 / 奥热罗右翼奇袭横扫西军左翼铸造厂与营垒 / 东翼攻势受挫"
@@ -5106,5 +5105,215 @@ mas_deu_bellegarde_perpignan_1793:
         - { from: [87.8, 90.8], to: [92.5, 93.8], type: co, label: "③ 2月3日夜西军主力乘船撤离 · 次日断后300人向法军投降", lx: 88.5, ly: 94.8 }
 
 
+western_pyrenees:
+  title: 西比利牛斯战线
+  date: 
+  place: 
+  legendA: 法军
+  legendB: 联军
+  note: 1793年4月30日文图拉·卡罗率西军跨过比达索阿河攻占若利蒙营地（Camp de Jolimont），6月6日法军在皮尼翁城堡（Château-Pignon）及阿尔迪德（Aldudes）与西军交火，7月23日在圣让德吕兹（Saint-Jean-de-Luz）发生小规模冲突。1794年2月5日，法军在无套裤汉营地之战（Sans Culottes Camp）击退乌鲁蒂亚率领的西军；6月3日法军攻占伊兹佩吉山口（Col d'Ispeguy）与玛雅山口（Maya Pass），并于6月23日在卡尔瓦里奥山（Mont Calvaire）击退卡罗的反扑，7月10日又在阿金苏山（Mont Argintzu）击败西军及法国保王党武装。7月23日至8月1日，米勒与蒙塞率法军发动巴斯坦山谷战役（Battle of the Baztan Valley），突破防线后顺比达索阿河北上，于8月1日攻占圣马夏尔高地与丰特拉维亚（Hondarribia），8月3日占领圣塞瓦斯蒂安，8月9日占领托洛萨；10月15日至17日，蒙塞在奥尔拜采塔战役（Battle of Orbaitzeta）击溃奥苏纳公爵率领的西军，摧毁奥尔拜采塔与欧吉军工厂，11月7日在贝尔加拉（Bergara）再胜西军后因严冬与疫病休整。1795年6月28日，蒙塞获得增援后重启攻势，击退克雷斯波所部西军，于7月17日攻占维多利亚、7月19日攻占毕尔巴鄂，并在推进至埃布罗河准备围攻潘普洛纳时，于8月初接获7月22日法西签署《巴塞尔和约》的消息而正式停火
+  shapes:
+      # ===== 水系与海岸线 =====
+      - { kind: polyline, class: bf-river, points: [[34, 8], [32, 22], [30, 36], [28, 48], [26, 60], [22, 74], [18, 88]] }
+      - { kind: text, rank: 2, class: bf-lbl-river, x: 16, y: 46, label: "比斯开湾 / 大西洋" }
+      - { kind: polyline, class: bf-river, points: [[28, 48], [38, 52], [46, 58], [52, 68], [56, 82]] }
+      - { kind: text, rank: 2, class: bf-lbl-river, x: 41, y: 57, label: "比达索阿河 Bidassoa" }
+      - { kind: polyline, class: bf-river, points: [[34, 24], [48, 28], [62, 34], [74, 42], [84, 52]] }
+      - { kind: text, rank: 2, class: bf-lbl-river, x: 64, y: 31, label: "尼韦勒河 Nivelle" }
 
+      # ===== 道路 =====
 
+      # ===== 城镇、营垒与要点 =====
+      # --- 无套裤汉营地核心战区（比达索阿河与圣让德吕兹之间） ---
+      - { kind: circle, class: bf-point, x: 38, y: 36, r: 1.6 }
+      - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 38, y: 33.0, label: "无套裤汉营地（圣安娜山丘）" }
+      - { kind: circle, class: bf-point, x: 35, y: 42, r: 1.1 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 33, y: 42.8, label: "于吕涅（Urrugne）" }
+      - { kind: circle, class: bf-point, x: 30, y: 47, r: 1.1 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 28, y: 47.8, label: "昂代（Hendaye）" }
+      - { kind: circle, class: bf-point, x: 38, y: 47, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 40, y: 47.5, label: "路易十四堡（前沿哨垒）" }
+      - { kind: circle, class: bf-point, x: 42, y: 50, r: 0.9 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 44, y: 50.5, label: "贝奥比亚渡口" }
+      - { kind: circle, class: bf-point, x: 45, y: 40, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 47, y: 40.5, label: "十字架山（Montagne des Croix）" }
+
+      # --- 北翼法军后方基地 ---
+      - { kind: circle, class: bf-point, x: 40, y: 24, r: 1.4 }
+      - { kind: text, rank: 1, class: "bf-lbl bf-lbl-t", x: 40, y: 21.0, label: "圣让德吕兹（法军基地）" }
+      - { kind: circle, class: bf-point, x: 54, y: 29, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-t", x: 54, y: 26.3, label: "阿斯坎" }
+      - { kind: circle, class: bf-point, x: 64, y: 38, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 66, y: 38.5, label: "萨尔（Sare）" }
+
+      # --- 南翼与东翼西班牙进攻出发地 ---
+      - { kind: circle, class: bf-point, x: 34, y: 56, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl bf-lbl-l", x: 31.8, y: 56.5, label: "伊伦（Irun · 西军左翼基地）" }
+      - { kind: circle, class: bf-point, x: 26, y: 54, r: 1.1 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 24, y: 54.8, label: "丰塔拉维亚" }
+      - { kind: circle, class: bf-point, x: 50, y: 56, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 52, y: 56.5, label: "比里亚图" }
+      - { kind: circle, class: bf-point, x: 62, y: 66, r: 1.2 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 64, y: 66.5, label: "巴斯坦山谷（西军中路基地）" }
+      - { kind: circle, class: bf-point, x: 46, y: 74, r: 1.1 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 44, y: 74.8, label: "圣马夏尔高地" }
+
+      # --- 新增：巴斯坦山谷战役（1794年7月）关键要点 ---
+      - { kind: circle, class: bf-point, x: 74, y: 58, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 76, y: 58.5, label: "马亚山口（Col de Maya）" }
+      - { kind: circle, class: bf-point, x: 84, y: 64, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 86, y: 64.5, label: "伊斯佩吉山口（Col d'Ispeguy）" }
+      - { kind: circle, class: bf-point, x: 70, y: 68, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 72, y: 68.5, label: "埃利松多（Elizondo）" }
+      - { kind: circle, class: bf-point, x: 57, y: 71, r: 1.1 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 55, y: 71.5, label: "多内斯特韦（Doneztebe）" }
+      - { kind: circle, class: bf-point, x: 72, y: 75, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 74, y: 75.5, label: "阿尔金佐山（Monte Argintzo）" }
+
+      # --- 新增：奥尔拜泽塔战役（1794年10月）关键要点 ---
+      - { kind: circle, class: bf-point, x: 54, y: 81, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 52, y: 81.5, label: "莱萨（Leitza）" }
+      - { kind: circle, class: bf-point, x: 52, y: 90, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 50, y: 90.5, label: "莱昆贝里（Lekunberri）" }
+      - { kind: circle, class: bf-point, x: 66, y: 84, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 68, y: 84.5, label: "贝拉特山口（Puerto de Belate）" }
+      - { kind: circle, class: bf-point, x: 88, y: 79, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 90, y: 79.5, label: "龙塞斯瓦耶斯（Roncesvalles）" }
+      - { kind: circle, class: bf-point, x: 83, y: 85, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-l", x: 81, y: 85.5, label: "梅斯基里茨（Mezkiritz）" }
+      - { kind: circle, class: bf-point, x: 94, y: 86, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl bf-lbl-r", x: 96, y: 86.5, label: "奥尔拜泽塔及军工厂（Orbaizeta）" }
+      - { kind: circle, class: bf-point, x: 78, y: 91, r: 1.0 }
+      - { kind: text, rank: 3, class: "bf-lbl bf-lbl-r", x: 80, y: 91.5, label: "埃吉军工厂（Eugui）" }
+
+  phases:    
+    # ==========================================================
+    # 无套裤汉营地之战
+    # （Battle of the Sans-Culottes Camp，1794年2月5日）
+    # ==========================================================
+    - date: "无套裤汉营地之战：1794年2月5日拂晓"
+      note: "卡罗命乌鲁蒂亚北渡比达索阿河突袭 / 1.37万西军进攻于吕涅与无套裤汉营地 / 夺占外围前沿哨垒"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 38, y: 29, label: "无套裤汉营地依托圣安娜山丘三座棱堡与深壑固守 · 护卫圣让德吕兹门户" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 46, y: 62, label: "西军统帅卡罗命乌鲁蒂亚率1.3万步兵与700骑炮兵趁冬歇期拂晓渡河奇袭" }
+      units:
+        - { side: A, x: 38, y: 36, w: 16, label: "法军营地守备队（莱斯皮纳斯 + 蒙塞）", sub: "依托圣安娜山丘三座互为犄角的主棱堡与梯次胸墙严阵以待" }
+        - { side: A, x: 41, y: 25, w: 15, label: "弗雷热维尔援军纵队（圣让德吕兹）", sub: "闻警紧急集结 · 沿海岸大道向南驰援主营垒防线" }
+        - { side: B, x: 36, y: 47, w: 16, label: "乌鲁蒂亚西军左翼主力（伊伦纵队）", sub: "强渡贝奥比亚与昂代 · 迅速拔除路易十四堡前沿哨垒" }
+        - { side: B, x: 54, y: 50, w: 15, label: "西军中路纵队（巴斯坦山谷纵队）", sub: "经比里亚图与萨尔方向北进 · 夺占十字架山迂回法军左翼" }
+      arrows:
+        - { from: [36, 54], to: [37, 43], type: co, label: "① 乌鲁蒂亚左翼自伊伦渡河拔除昂代与路易十四堡外哨 · 逼近主营垒", lx: 14, ly: 49 }
+        - { from: [60, 63], to: [47, 42], type: co, label: "② 西军中路自巴斯坦山谷北进夺占十字架山 · 企图包抄营地东侧", lx: 56, ly: 53 }
+
+    - date: "无套裤汉营地之战：5日上午—午后"
+      note: "莱斯皮纳斯主动放弃外围收缩兵力 / 密集重炮居高轰击仰攻西军 / 蒙塞旅级表现阻遏白刃攻势"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 24, y: 37, label: "莱斯皮纳斯果断放弃外围散兵壕 · 集中全部火炮与守军死守三座主棱堡" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 52, y: 43, label: "营地两侧受悬崖海岸与深谷阻隔 · 西军无法包抄被迫在开阔坡地正面仰攻" }
+      units:
+        - { side: A, x: 38, y: 36, w: 16, label: "莱斯皮纳斯 + 蒙塞核心守军", sub: "居高临下倾泻密集葡萄弹 · 蒙塞身先士卒打退西军多轮白刃冲锋" }
+        - { side: A, x: 40, y: 29, w: 15, label: "弗雷热维尔增援部队（抵达战场）", sub: "由圣让德吕兹南下进入主营垒 · 及时充实各棱堡防御兵力" }
+        - { side: B, x: 40, y: 43, w: 16, label: "乌鲁蒂亚西军突击主力（攻势受挫）", sub: "在交叉炮火下连续仰攻八小时无法撼动主棱堡 · 伤亡不断攀升" }
+      arrows:
+        - { from: [40, 26], to: [39, 34], type: co, label: "① 弗雷热维尔率援军赶抵营地投入防御 · 稳固北侧防线", lx: 46, ly: 29 }
+        - { from: [41, 44], to: [39, 38], type: co, label: "② 西军冒葡萄弹火网强攻圣安娜山丘 · 激战八小时终未突破", lx: 50, ly: 44 }
+
+    - date: "无套裤汉营地之战：5日傍晚"
+      note: "激战八小时西军攻势彻底衰竭 / 乌鲁蒂亚下令全线撤回比达索阿河南岸 / 法军守垒大捷"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 38, y: 31, label: "法军仅伤亡235人成功守住无套裤汉营地 · 蒙塞因战功破格晋升为准将" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 46, y: 58, label: "西军伤亡335人无功而返 · 放弃已夺外哨退回比达索阿河南岸基地" }
+      units:
+        - { side: A, x: 38, y: 36, w: 16, label: "弗雷热维尔 + 莱斯皮纳斯（守营大捷）", sub: "全线收复昂代与路易十四堡前沿 · 牢牢守住通往巴约讷的西南屏障" }
+        - { side: B, x: 35, y: 56, w: 15, label: "乌鲁蒂亚西军左翼（撤回伊伦）", sub: "锐气耗尽且恐遭北岸反包围 · 傍晚放弃外围据点退回伊伦防线" }
+        - { side: B, x: 58, y: 63, w: 15, label: "西军中路纵队（退回巴斯坦山谷）", sub: "全军伤亡335人 · 西班牙军团1794年冬季突袭行动彻底告终" }
+      arrows:
+        - { from: [37, 42], to: [34, 54], type: retreat, label: "① 西军左翼放弃外围哨垒退回比达索阿河南岸伊伦基地", lx: 15, ly: 51 }
+        - { from: [45, 42], to: [60, 63], type: retreat, label: "② 西军中路纵队撤出十字架山退回巴斯坦山谷", lx: 54, ly: 53 }
+
+    # ==========================================================
+    # 巴斯坦山谷战役
+    # （Battle of the Baztan Valley，1794年7月23日—8月1日）
+    # ==========================================================
+    - date: "巴斯坦山谷战役：1794年6月3日—7月10日"
+      note: "法军夏季转入战略反攻 / 连续夺占伊斯佩吉与马亚山口 / 迪戈内强攻阿尔金佐山打开山谷门户"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 76, y: 54, label: "6月3日法军突袭连克马亚与伊斯佩吉两大山口 · 敞开进入巴斯坦山谷通道" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 76, y: 78, label: "7月10日迪戈内率4,000人攻克阿尔金佐山 · 重创圣西蒙侯爵部锁定制高点" }
+      units:
+        - { side: A, x: 74, y: 58, w: 15, label: "法军前锋旅（拉维克图瓦尔）", sub: "攻克卡萨富尔特要塞 · 歼俘西班牙萨莫拉步兵团及流亡王党军400余人" }
+        - { side: A, x: 72, y: 73, w: 15, label: "迪戈内突击纵队（4,000人）", sub: "猛攻埃利松多以南阿尔金佐山 · 击伤守将圣西蒙侯爵并站稳山谷腹地" }
+        - { side: B, x: 68, y: 67, w: 15, label: "西军巴斯坦山谷守备队（圣西蒙侯爵）", sub: "外围山口与制高点接连失守 · 伤亡314人被迫退守埃利松多谷底防线" }
+      arrows:
+        - { from: [84, 62], to: [72, 74], type: co, label: "① 迪戈内纵队自伊斯佩吉山口南下强攻阿尔金佐山 · 夺占山谷南侧制高点", lx: 78, ly: 69 }
+        - { from: [74, 58], to: [70, 66], type: co, label: "② 法军前锋由马亚山口向南推进 · 正面压迫埃利松多西军防线", lx: 56, ly: 60 }
+
+    - date: "巴斯坦山谷战役：7月23日—28日"
+      note: "蒙塞统率三个师发动全面总攻 / 接连突破埃利松多与多内斯特韦 / 瓦解山谷防线并沿河谷北插"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 74, y: 64, label: "蒙塞统一指挥三个师多路并进 · 彻底粉碎西军在巴斯坦山谷的加固壁垒" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 52, y: 68, label: "法军占领多内斯特韦后顺比达索阿河谷北上 · 直插海岸西军侧背" }
+      units:
+        - { side: A, x: 70, y: 68, w: 16, label: "蒙塞主力师 + 德拉博尔德师", sub: "7月23日起强攻埃利松多核心阵地 · 歼俘西军数百人并缴获多门火炮" }
+        - { side: A, x: 57, y: 71, w: 15, label: "弗雷热维尔师（多内斯特韦）", sub: "攻克多内斯特韦交通枢纽 · 转锋沿比达索阿河谷向西北疾进包抄" }
+        - { side: B, x: 52, y: 62, w: 15, label: "卡罗西军残部（向西与向北溃退）", sub: "山谷防御体系彻底崩溃 · 伊伦与丰塔拉维亚海岸防线侧背完全暴露" }
+      arrows:
+        - { from: [74, 60], to: [69, 68], type: co, label: "① 蒙塞与德拉博尔德两师正面突击 · 攻破埃利松多核心壁垒", lx: 73, ly: 63 }
+        - { from: [68, 69], to: [57, 71], type: co, label: "② 法军西进夺占多内斯特韦 · 随后沿比达索阿河谷北插西军后路", lx: 58, ly: 75 }
+
+    - date: "巴斯坦山谷战役：8月1日—3日"
+      note: "蒙塞1.2万法军奇袭圣马夏尔高地 / 德洛斯雷耶斯率2,000西军投降 / 乘胜西进连克圣塞巴斯蒂安"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 32, y: 63, label: "圣马夏尔高地陷落 · 2,000西军及300门火炮投降 · 西军海岸防线全线崩盘" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 18, y: 68, label: "法军乘胜西进连克帕萨亚、圣塞巴斯蒂安与托洛萨 · 蒙塞升任军团司令" }
+      units:
+        - { side: A, x: 46, y: 73, w: 16, label: "蒙塞突击兵团（12,000人）", sub: "沿比达索阿河谷疾进 · 从侧后方奇袭伊伦南侧的圣马夏尔高地" }
+        - { side: A, x: 31, y: 58, w: 15, label: "法军追击纵队（西进吉普斯夸）", sub: "8月2日克帕萨亚 · 3日迫降重镇圣塞巴斯蒂安（再俘1,700人、缴炮90门）" }
+        - { side: B, x: 34, y: 56, w: 15, label: "德洛斯雷耶斯西军（伊伦/丰塔拉维亚）", sub: "退路被彻底切断 · 率2,000名官兵、300门火炮及5面军旗向法军投降" }
+      arrows:
+        - { from: [56, 71], to: [46, 74], type: co, label: "① 8月1日蒙塞率1.2万大军沿河谷突进 · 侧击夺占圣马夏尔高地", lx: 49, ly: 67 }
+        - { from: [45, 73], to: [33, 57], type: co, label: "② 法军俯冲包抄伊伦与丰塔拉维亚逼降海岸西军 · 随即横扫吉普斯夸", lx: 20, ly: 64 }
+    # ==========================================================
+    # 奥尔拜泽塔战役
+    # （Battle of Orbaitzeta，1794年10月15日—17日）
+    # ==========================================================
+    - date: "奥尔拜泽塔战役：1794年10月15日"
+      note: "蒙塞率4.6万大军分三路宽正面总攻纳瓦拉 / 德拉博尔德师重创梅斯基里茨西军 / 战线全线南压"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 68, y: 80, label: "蒙塞统率五个师共4.6万大军分西、中、东三路越过山脊 · 企图合围奥苏纳公爵1.3万西军" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 86, y: 82, label: "德拉博尔德师自龙塞斯瓦耶斯突击梅斯基里茨 · 歼俘菲兰杰里所部西军900余人" }
+      units:
+        - { side: A, x: 54, y: 81, w: 14, label: "法军西路纵队（莱萨方向）", sub: "自莱萨向南压迫莱昆贝里西军右翼 · 牵制敌军向中路增援" }
+        - { side: A, x: 66, y: 84, w: 15, label: "法军中路主力（贝拉特山口）", sub: "自多内斯特韦与埃利松多翻越贝拉特山口 · 直插潘普洛纳北面门户" }
+        - { side: A, x: 83, y: 85, w: 15, label: "德拉博尔德东路师（梅斯基里茨）", sub: "辖13个步兵营与640名骑兵 · 击溃菲兰杰里部4,000人（毙伤200、俘724人）" }
+        - { side: B, x: 75, y: 88, w: 15, label: "奥苏纳公爵纳瓦拉防线（约13,000人）", sub: "宽正面多点遭法军突破 · 东翼梅斯基里茨防线动摇后全线陷入被动" }
+      arrows:
+        - { from: [54, 81], to: [52, 89], type: co, label: "① 西路法军自莱萨南下猛攻莱昆贝里 · 压迫西军右翼阵地", lx: 36, ly: 85 }
+        - { from: [69, 70], to: [66, 84], type: co, label: "② 中路主力由埃利松多翻越贝拉特山口 · 正面突破纳瓦拉山地防线", lx: 56, ly: 77 }
+        - { from: [88, 79], to: [83, 85], type: co, label: "③ 德拉博尔德师自龙塞斯瓦耶斯西南出击 · 重创梅斯基里茨西军", lx: 84, ly: 76 }
+
+    - date: "奥尔拜泽塔战役：16日"
+      note: "西路法军攻克莱昆贝里 / 东路主力攻陷奥尔拜泽塔及西班牙皇家加农炮铸造厂 / 缴获大量军需"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 38, y: 90, label: "法军西路师强攻夺占交通要点莱昆贝里 · 彻底切断西军西翼横向联系" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 88, y: 83, label: "法军东路攻陷奥尔拜泽塔及皇家加农炮铸造厂 · 并缴获伊拉蒂河海军桅杆储木场" }
+      units:
+        - { side: A, x: 52, y: 90, w: 14, label: "法军西路师（占领莱昆贝里）", sub: "16日攻克莱昆贝里并继续向比利亚努埃瓦推进 · 压缩西军右翼空间" }
+        - { side: A, x: 94, y: 86, w: 15, label: "法军东路突击集群（奥尔拜泽塔）", sub: "攻占奥尔拜泽塔及其北侧4公里皇家炮厂 · 摧毁西班牙重要军工基地" }
+        - { side: B, x: 72, y: 90, w: 15, label: "奥苏纳西军主力（向南收缩）", sub: "两翼防线接连崩塌 · 急调残部向潘普洛纳方向收缩企图避免合围" }
+      arrows:
+        - { from: [52, 88], to: [52, 91], type: co, label: "① 西路法军攻占莱昆贝里并向南扩大战果", lx: 35, ly: 89 }
+        - { from: [88, 80], to: [94, 86], type: co, label: "② 东路法军攻陷奥尔拜泽塔皇家炮厂及海军桅杆储木场", lx: 87, ly: 81 }
+
+    - date: "奥尔拜泽塔战役：17日"
+      note: "法军再克比利亚努埃瓦与埃吉军工厂 / 西军损失4,000人撤往潘普洛纳 / 国民公会代表叫停追击"
+      shapes:
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 84, y: 94, label: "法军攻占埃吉第二座皇家军工厂 · 此役西军共损失约4,000人及50门火炮" }
+        - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-b", x: 64, y: 95, label: "德拉博尔德未能及时截断退路 · 奥苏纳率主力撤回潘普洛纳 · 蒙塞奉命停止推进" }
+      units:
+        - { side: A, x: 52, y: 92, w: 14, label: "法军西路师（占领比利亚努埃瓦）", sub: "17日再克莱昆贝里以南9公里的比利亚努埃瓦 · 兵锋直指潘普洛纳西北" }
+        - { side: A, x: 78, y: 91, w: 15, label: "法军东路主力（占领埃吉军工厂）", sub: "横扫埃吉皇家军工设施 · 因国民公会代表未批准围城遂在潘普洛纳北侧止步" }
+        - { side: B, x: 66, y: 96, w: 15, label: "奥苏纳西军残部（退守潘普洛纳）", sub: "全役损失4,000人及50门火炮 · 趁法军合围圈未完全闭合成功撤入要塞" }
+      arrows:
+        - { from: [83, 86], to: [78, 91], type: co, label: "① 法军向西南横扫夺占埃吉军工厂 · 彻底摧毁纳瓦拉边境军工体系", lx: 80, ly: 88 }
+        - { from: [72, 90], to: [65, 96], type: retreat, label: "② 奥苏纳公爵趁法军东路合围未合拢 · 率主力向南撤往潘普洛纳城下", lx: 43, ly: 95 }
