@@ -1819,7 +1819,7 @@ ranbissart_1794:
 
 
 gosselies_and_lambusart_1794:
-  title: 戈斯利（沙勒罗瓦）、朗比萨尔战役
+  title: 戈斯利（沙勒罗瓦）、朗比萨尔、弗勒吕斯战役
   date: "1794-05-26/06-16"
   place: 桑布尔河—沙勒罗瓦外围 · 特拉泽尼—戈斯利—埃皮尼—朗萨尔—朗比萨尔—旺费尔塞
   legendA: 法军
@@ -1828,36 +1828,23 @@ gosselies_and_lambusart_1794:
   note: "5月26日，圣茹斯特下令次日强攻：舍雷尔率两师留守索尔勒桑布尔至奥尔讷修道院一线，沙博尼耶与德雅尔丹率约3万人进逼沙勒罗瓦。27日法军进攻拉通布营地受挫，奥军当夜主动退入城内。29日，法军炮击夺取马尔谢讷桥并北渡；30日完成合围，迈耶师（8,000人）在城北洛德兰萨尔至吉伊挖壕围城，马尔索师、弗罗芒坦师、韦聚师分守西翼方丹莱韦克、北翼戈斯利及东北翼朗萨尔至朗比萨尔掩护。6月1日，奥兰治亲王接替考尼茨指挥联军并增援至3.5万人。6月3日，联军分四路反攻，击溃东北翼韦聚师并攻克戈斯利（弗罗芒坦坠马后撤）；马尔索师死守马尔谢讷桥掩护全军撤回南岸。此役法军伤亡及被俘约2,000人，联军约430人，第一次围城解除。6月12日，儒尔当率摩泽尔军团4师与原部合并为约7万人的桑布尔-默兹军团，第四次渡河再围沙勒罗瓦：阿特里师（1.1万人）围城，克莱贝尔左翼（两师）、中路（莫洛师、尚皮奥内师）、右翼（勒费弗尔师、马尔索部）沿特拉泽尼—戈斯利—朗萨尔—朗比萨尔—旺费尔塞布防。16日晨大雾，奥兰治亲王率约4万人分四路突击。至11时，克莱贝尔左翼击溃瓦滕斯莱本纵队，但尚皮奥内师在朗萨尔后撤致中央出现缺口。午后雾散，博利厄纵队迫退马尔索部，拉图尔纵队包抄勒费弗尔师，法军中右翼崩溃并被割裂。儒尔当下令中止围城，全线有序撤回南岸。法军伤亡约3,000人、失炮8门，联军伤亡约2,600人、失炮7门。"
   # 1794年5月26日—6月16日 戈斯利战役与朗比萨尔战役（第三次及第四次强渡桑布尔河 / 沙勒罗瓦围城战）合并底图与连续帧数据
   shapes:
-      # ===== 桑布尔河与支流皮耶通河（自西南蒂安/奥尔讷流向东北马尔谢讷桥/沙勒罗瓦/夏特莱/塔米讷） =====
+      # ===== 桑布尔河与支流皮耶通河（西南→东北） =====
       - { kind: polyline, class: bf-river, points: [[2,78],[14,72],[26,65],[38,61],[50,58],[62,57],[76,56],[88,54],[98,52]] }
       - { kind: text, rank: 2, class: bf-lbl-river, x: 10, y: 71, label: "桑布尔河" }
-      # 皮耶通河（自北向南汇入马尔谢讷桥附近桑布尔河）
-      - { kind: polyline, class: bf-river, points: [[22,16],[30,30],[36,46],[38,61]] }
-      - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 30, y: 29, label: "皮耶通河" }
-
-      # ===== 道路网（兼容戈斯利战役与朗比萨尔战役全路线） =====
-      # 蒂安/奥尔讷修道院—方丹莱韦克—特拉泽尼—布鲁塞尔方向
-      - { kind: polyline, class: bf-road, points: [[6,64],[14,54],[22,42],[24,26],[36,10]] }
-      # 方丹莱韦克—戈斯利（戈斯利战役西翼联络线）
-      - { kind: polyline, class: bf-road, points: [[22,42],[44,24]] }
-      # 方丹莱韦克—马尔谢讷桥—沙勒罗瓦—吉伊—朗比萨尔—弗勒吕斯
-      - { kind: polyline, class: bf-road, points: [[22,42],[38,61],[50,58],[58,47],[76,34],[78,24],[90,12]] }
-      # 戈斯利—洛德兰萨尔—沙勒罗瓦（南北主干道）
-      - { kind: polyline, class: bf-road, points: [[44,24],[47,42],[50,58]] }
-      # 特拉泽尼—戈斯利—埃皮尼—朗萨尔—朗比萨尔—旺费尔塞（北翼交战横线）
-      - { kind: polyline, class: bf-road, points: [[24,26],[44,24],[56,22],[64,28],[76,34],[88,36]] }
-      # 南岸横向营地道路（索尔勒桑布尔—奥尔讷—拉通布—沙勒罗瓦南岸—夏特莱—塔米讷）
-      - { kind: polyline, class: bf-road, points: [[4,84],[16,74],[34,68],[50,62],[76,58],[92,56]] }
+      # 皮耶通河（自北向南经库尔塞勒、蒙索汇入马尔谢讷桥附近桑布尔河）
+      - { kind: polyline, class: bf-river, points: [[22,12],[28,24],[32,36],[36,48],[38,61]] }
+      - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 31, y: 34, label: "皮耶通河" }
 
       # ===== 南部与沿河渡口要点（西→东） =====
-      - { kind: circle, class: bf-point, x: 6, y: 76, r: 1.2 }
+      - { kind: circle, class: bf-point, x: 6, y: 76, r: 1.1 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 6, y: 79.5, label: "蒂安" }
 
-      - { kind: circle, class: bf-point, x: 16, y: 70, r: 1.2 }
+      - { kind: circle, class: bf-point, x: 16, y: 70, r: 1.1 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 16, y: 73.5, label: "奥尔讷修道院" }
 
-      - { kind: circle, class: bf-point, x: 34, y: 66, r: 1.1 }
-      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 33, y: 69.5, label: "拉通布营地" }
+      # 【弗勒吕斯新增】朗迪利（左翼退却支撑点）
+      - { kind: circle, class: bf-point, x: 28, y: 63, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 28, y: 66.5, label: "朗迪利" }
 
       - { kind: circle, class: bf-point, x: 38, y: 61, r: 1.3 }
       - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 39, y: 64.5, label: "马尔谢讷桥" }
@@ -1868,48 +1855,94 @@ gosselies_and_lambusart_1794:
       - { kind: circle, class: bf-point, x: 76, y: 56, r: 1.2 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 76, y: 59.5, label: "夏特莱" }
 
-      # 【朗比萨尔新增】塔米讷（东翼南岸渡口要点）
       - { kind: circle, class: bf-point, x: 90, y: 54, r: 1.1 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-b", x: 90, y: 57.5, label: "塔米讷" }
 
-      # ===== 森林地标 =====
-      # 【朗比萨尔新增】朗比萨尔森林
+      # ===== 森林与高地地标 =====
+      # 朗比萨尔森林（勒费弗尔师与博利厄纵队血战区域）
       - { kind: polygon, class: bf-forest, points: [[74,40],[81,38],[85,43],[80,47],[73,45]] }
       - { kind: text, rank: 2, class: "bf-lbl-sm", x: 79, y: 42.5, label: "朗比萨尔森林" }
 
-      # ===== 北岸围城与交战要点（西→东） =====
-      - { kind: circle, class: bf-point, x: 22, y: 42, r: 1.3 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 20, y: 42, label: "方丹莱韦克" }
+      # 【弗勒吕斯新增】朱梅（“进取号”侦察气球升空地 & 儒尔当指挥观察点）
+      - { kind: circle, class: bf-point, x: 46, y: 38, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 44, y: 38, label: "朱梅（气球升空点）" }
 
-      # 【朗比萨尔新增】特拉泽尼（克莱贝尔左翼主阵地）
-      - { kind: circle, class: bf-point, x: 24, y: 26, r: 1.3 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 22, y: 26, label: "特拉泽尼" }
+      # ===== 西翼与左翼防线要点（奥兰治亲王第一纵队 vs 克莱贝尔左翼集群） =====
+      # 【弗勒吕斯新增】安德吕（奥兰治亲王右翼攻势起点）
+      - { kind: circle, class: bf-point, x: 10, y: 38, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 8.5, y: 38, label: "安德吕" }
 
-      - { kind: circle, class: bf-point, x: 47, y: 44, r: 1.1 }
-      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 45, y: 44, label: "洛德兰萨尔" }
+      - { kind: circle, class: bf-point, x: 20, y: 43, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 18.5, y: 43, label: "方丹莱韦克" }
+
+      # 【弗勒吕斯新增】福尔希（第一纵队突破点）
+      - { kind: circle, class: bf-point, x: 24, y: 48, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 24, y: 51.5, label: "福尔希" }
+
+      # 【弗勒吕斯新增】蒙索（蒙泰居师与达里耶师退守反击要点）
+      - { kind: circle, class: bf-point, x: 33, y: 53, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 31.5, y: 53, label: "蒙索" }
+
+      - { kind: circle, class: bf-point, x: 24, y: 27, r: 1.3 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 22.5, y: 27, label: "特拉泽尼" }
+
+      # 【弗勒吕斯新增】库尔塞勒（克莱贝尔左翼枢纽）
+      - { kind: circle, class: bf-point, x: 32, y: 31, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 33.8, y: 31, label: "库尔塞勒" }
+
+      # ===== 北翼与中路防线要点（瓦滕斯莱本/考尼茨纵队 vs 莫洛/尚皮奥内师） =====
+      - { kind: circle, class: bf-point, x: 44, y: 24, r: 1.5 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 21.5, label: "戈斯利" }
+
+      # 【弗勒吕斯新增】梅莱（联军第三纵队集结与出发地）
+      - { kind: circle, class: bf-point, x: 56, y: 11, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 56, y: 8.5, label: "梅莱" }
+
+      - { kind: circle, class: bf-point, x: 56, y: 22, r: 1.4 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 56, y: 19.5, label: "埃皮尼" }
+
+      # 【弗勒吕斯新增】弗拉讷（考尼茨纵队主攻轴线要点）
+      - { kind: circle, class: bf-point, x: 64, y: 16, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 64, y: 13.5, label: "弗拉讷" }
+
+      - { kind: circle, class: bf-point, x: 64, y: 28, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 62.5, y: 28, label: "朗萨尔" }
+
+      - { kind: circle, class: bf-point, x: 48, y: 45, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-l", x: 46.5, y: 45, label: "洛德兰萨尔" }
 
       - { kind: circle, class: bf-point, x: 58, y: 47, r: 1.1 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 60, y: 47.5, label: "吉伊" }
 
-      - { kind: circle, class: bf-point, x: 44, y: 24, r: 1.5 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 44, y: 21.5, label: "戈斯利" }
+      # ===== 东北与东翼防线要点（卡尔大公/博利厄纵队 vs 勒费弗尔/马尔索部） =====
+      # 【弗勒吕斯新增】桑布雷夫（联军左翼总部/卡尔大公出发点）
+      - { kind: circle, class: bf-point, x: 80, y: 12, r: 1.2 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 80, y: 9.5, label: "桑布雷夫" }
 
-      # 【朗比萨尔新增】埃皮尼（莫洛师防线要点）
-      - { kind: circle, class: bf-point, x: 56, y: 22, r: 1.2 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 56, y: 19.5, label: "埃皮尼" }
+      # 【弗勒吕斯新增】通格里讷（联军左翼集结翼侧）
+      - { kind: circle, class: bf-point, x: 88, y: 15, r: 1.1 }
+      - { kind: text, rank: 2, class: "bf-lbl bf-lbl-t", x: 88, y: 12.5, label: "通格里讷" }
 
-      - { kind: circle, class: bf-point, x: 64, y: 28, r: 1.2 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 64, y: 25.5, label: "朗萨尔" }
-
-      - { kind: circle, class: bf-point, x: 76, y: 34, r: 1.5 }
-      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 76, y: 31.5, label: "朗比萨尔" }
-
-      - { kind: circle, class: bf-point, x: 78, y: 24, r: 1.3 }
+      - { kind: circle, class: bf-point, x: 78, y: 24, r: 1.5 }
       - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-t", x: 78, y: 21.5, label: "弗勒吕斯" }
 
-      # 【朗比萨尔新增】旺费尔塞（马尔索右翼端点）
+      # 【弗勒吕斯新增】瓦尼（联军第四纵队攻克并反复拉锯的前哨）
+      - { kind: circle, class: bf-point, x: 71, y: 27, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-l", x: 69.5, y: 27, label: "瓦尼" }
+
+      - { kind: circle, class: bf-point, x: 76, y: 34, r: 1.5 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-b", x: 76, y: 37, label: "朗比萨尔" }
+
+      # 【弗勒吕斯新增】博莱（马尔索右翼防线北段，激战后失守）
+      - { kind: circle, class: bf-point, x: 87, y: 28, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 89, y: 28, label: "博莱" }
+
       - { kind: circle, class: bf-point, x: 88, y: 36, r: 1.2 }
       - { kind: text, rank: 2, class: "bf-lbl bf-lbl-r", x: 90, y: 36, label: "旺费尔塞" }
+
+      # 【弗勒吕斯新增】韦利讷（博利厄第五纵队沿河突击端点，马尔索部由此南撤）
+      - { kind: circle, class: bf-point, x: 93, y: 42, r: 1.2 }
+      - { kind: text, rank: 1, class: "bf-lbl-strong bf-lbl-r", x: 94.8, y: 42, label: "韦利讷" }
 
       # ===== 河岸方位标注 =====
       - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 92, y: 49, label: "桑布尔河北岸" }
@@ -1917,9 +1950,9 @@ gosselies_and_lambusart_1794:
 
   phases:
       # ================= 第一阶段：戈斯利战役（5月26日—6月3日） =================
-      - date: "5月26日—29日"
-        label: 法军第三次强渡桑布尔河 / 攻占拉通布营地与马尔谢讷桥 / 推进至沙勒罗瓦北郊
-        note: "5月26日，蒂安军事会议上国民代表圣茹斯特下令次日强攻。舍雷尔率蒙泰居师与米勒师留守索尔勒桑布尔至奥尔讷修道院一线，沙博尼耶与德雅尔丹指挥约30,000人向沙勒罗瓦推进。马尔索师进攻南岸拉通布营地，弗罗芒坦师进攻受挫，马尔索部士兵因缺粮拒绝出击，但奥军当夜主动撤出拉通布高地退入沙勒罗瓦。29日，法军炮击并攻占马尔谢讷桥，马尔索师与弗罗芒坦师渡过桑布尔河与皮耶通河，推进至沙勒罗瓦北郊。"
+      - date: "戈斯利战役：5月26日—29日"
+        label: 
+        note: 法军第三次强渡桑布尔河 / 攻占拉通布营地与马尔谢讷桥 / 推进至沙勒罗瓦北郊
         shapes:
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 10, y: 66, label: "舍雷尔率两师留守左翼河防" }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 26, y: 56, label: "29日炮击夺取马尔谢讷桥" }
@@ -1933,9 +1966,9 @@ gosselies_and_lambusart_1794:
           - { from: [36,64], to: [39,58], type: attack, label: "② 29日强渡马尔谢讷桥", lx: 43, ly: 67 }
           - { from: [41,56], to: [49,51], type: attack, label: "③ 推进至沙勒罗瓦北郊", lx: 31, ly: 50 }
 
-      - date: "5月30日—6月2日"
-        label: 迈耶师合围炮击沙勒罗瓦 / 法军三师展开外围警戒线 / 奥兰治亲王增援集结
-        note: "5月30日法军完成对沙勒罗瓦的合围，由阿登军团迈耶师（约8,000人）在城北洛德兰萨尔至吉伊一线挖掘壕沟实施炮击围城；马尔索师部署于西翼方丹莱韦克与马尔谢讷桥，弗罗芒坦师部署于北翼戈斯利，韦聚师部署于东北翼朗萨尔至朗比萨尔一线掩护围城。6月1日，联军由奥兰治亲王接替考尼茨指挥并获增援至35,000人，在沙勒罗瓦外围集结准备解围。"
+      - date: "戈斯利战役：5月30日—6月2日"
+        label: 
+        note: 迈耶师合围炮击沙勒罗瓦 / 法军三师展开外围警戒线 / 奥兰治亲王增援集结
         shapes:
           - { kind: polyline, class: bf-ridge, points: [[43,49],[48,45],[56,47],[58,53]] }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 54, y: 42, label: "迈耶师围城壕沟与炮兵阵地" }
@@ -1950,9 +1983,9 @@ gosselies_and_lambusart_1794:
           - { from: [48,46], to: [50,55], type: attack, label: "① 迈耶师挖掘壕沟炮击围城", lx: 63, ly: 52 }
           - { from: [54,10], to: [54,16], type: co, label: "② 联军获增援至3.5万人集结", lx: 69, ly: 12 }
 
-      - date: "6月3日"
-        label: 奥兰治亲王四路向心反攻 / 戈斯利与东北翼溃败 / 马尔索死守马尔谢讷桥断后
-        note: "奥兰治亲王率33,500至35,000名奥荷联军分四路向心反攻：第一路攻西翼方丹莱韦克，第二路自北直攻戈斯利，第三路自东北攻朗萨尔，第四路攻弗勒吕斯与朗比萨尔。第三、第四纵队击溃东北翼韦聚师，第二、第三纵队夹击北翼戈斯利，弗罗芒坦坠马后其师迅速后撤（战后国民代表勒瓦瑟尔与居通误判其酗酒将其革职）。迈耶师在沙勒罗瓦守军与联军突击队夹击下险被切断退路，马尔索师死守马尔谢讷桥击退荷军骑兵，掩护法军各部经马尔谢讷桥及夏特莱退回桑布尔河南岸。法军伤亡及被俘约2,000人、损失火炮1门，联军伤亡约424至444人，第一次沙勒罗瓦围城解除。"
+      - date: "戈斯利战役：6月3日"
+        label: 
+        note: 奥兰治亲王四路向心反攻 / 戈斯利与东北翼溃败 / 马尔索死守马尔谢讷桥断后
         shapes:
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 34, y: 20, label: "弗罗芒坦坠马 · 戈斯利失守" }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 25, y: 63, label: "马尔索死守桥梁击退荷军骑兵" }
@@ -1974,9 +2007,9 @@ gosselies_and_lambusart_1794:
           - { from: [71,38], to: [76,55], type: retreat, label: "⑥ 韦聚师向夏特莱撤退渡河", lx: 83, ly: 46 }
 
       # ================= 第二阶段：朗比萨尔战役（6月12日—6月16日） =================
-      - date: "6月12日—15日"
-        label: 儒尔当率摩泽尔军团汇合 / 第四次强渡桑布尔河 / 第二次围困沙勒罗瓦并展开扇形防线
-        note: "儒尔当率摩泽尔军团4个师抵达桑布尔河战线，与北方军团右翼及阿登军团合并为约70,000人（新组建桑布尔-默兹军团）。6月12日，法军第四次强渡桑布尔河并再次合围沙勒罗瓦：阿特里师（约11,000人）负责围攻沙勒罗瓦要塞，其余主力在城北展开半圆形掩护防线——左翼克莱贝尔指挥蒙泰居师与米勒师守特拉泽尼至皮耶通河一线；中路莫洛师守戈斯利与埃皮尼，尚皮奥内师守朗萨尔；右翼勒费弗尔师守朗比萨尔，阿登军团马尔索部守朗比萨尔森林至旺费尔塞。奥兰治亲王集结约37,600至43,000名奥荷联军，计划分四路向心解围。"
+      - date: "朗比萨尔战役：6月12日—15日"
+        label: 
+        note: 儒尔当率摩泽尔军团汇合 / 第四次强渡桑布尔河 / 第二次围困沙勒罗瓦并展开扇形防线
         shapes:
           - { kind: polyline, class: bf-ridge, points: [[44,53],[50,51],[56,53],[56,59]] }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 50, y: 48, label: "阿特里师第二次围城线" }
@@ -1991,9 +2024,9 @@ gosselies_and_lambusart_1794:
           - { from: [38,63], to: [38,57], type: attack, label: "① 12日法军第四次强渡桑布尔河", lx: 24, ly: 58 }
           - { from: [65,60], to: [65,54], type: attack, label: "② 东路法军经夏特莱北渡", lx: 66, ly: 63 }
           - { from: [50,51], to: [50,56], type: attack, label: "③ 阿特里师合围炮击沙勒罗瓦", lx: 63, ly: 49 }
-      - date: "6月16日上午（至11时）"
-        label: 晨雾掩护联军四路突击 / 克莱贝尔左翼击溃瓦滕斯莱本 / 尚皮奥内中路受挫露缺口
-        note: "清晨战场大雾弥漫，奥兰治亲王分四路纵队向法军发起奇袭：右路瓦滕斯莱本攻特拉泽尼，中右路库奥斯达诺维奇攻戈斯利与埃皮尼，中左路拉图尔攻朗萨尔与朗比萨尔，左路博利厄攻旺费尔塞与朗比萨尔森林。至上午11时，左翼克莱贝尔指挥蒙泰居师与米勒师在特拉泽尼击溃瓦滕斯莱本纵队并向前推进；中路莫洛师在埃皮尼顶住库奥斯达诺维奇攻势，但尚皮奥内师在朗萨尔遭侧翼包抄被迫后撤，法军防线中央出现缺口。"
+      - date: "朗比萨尔战役：6月16日上午（至11时）"
+        label: 
+        note: 晨雾掩护联军四路突击 / 克莱贝尔左翼击溃瓦滕斯莱本 / 尚皮奥内中路受挫露缺口
         shapes:
           - { kind: polygon, class: bf-forest, points: [[20,16],[88,16],[90,34],[20,34]] }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 15, label: "清晨浓雾弥漫 · 联军分四路奇袭" }
@@ -2010,9 +2043,9 @@ gosselies_and_lambusart_1794:
           - { from: [25,28], to: [26,19], type: attack, label: "② 克莱贝尔反推击溃联军右路", lx: 13, ly: 15 }
           - { from: [67,22], to: [64, 28], type: co, label: "③ 拉图尔突破朗萨尔撕开缺口", lx: 69, ly: 16 }
           - { from: [86,26], to: [86,35], type: co, label: "④ 博利厄猛攻旺费尔塞", lx: 91, ly: 30 }
-      - date: "6月16日午后"
-        label: 右翼马尔索与勒费弗尔被击退 / 法军全线被割裂 / 儒尔当有序撤回桑布尔河南岸
-        note: "上午11时后浓雾散去，博利厄纵队迫使马尔索部放弃旺费尔塞与朗比萨尔森林，暴露勒费弗尔师右翼；同时因尚皮奥内师后撤（随后因弹药耗尽继续退却），拉图尔纵队趁势包抄勒费弗尔师左翼。两面受敌的勒费弗尔师被迫退出朗比萨尔向桑布尔河撤退。儒尔当原计划调克莱贝尔左翼向右迂回包抄库奥斯达诺维奇，但因中路与右翼崩溃、全军被割裂为两段且沙勒罗瓦守军获解围，儒尔当下令中止围城并全线有序撤回桑布尔河南岸。此役法军伤亡约3,000人、损失火炮8门，联军伤亡约2,200至3,000人、损失火炮7门。"
+      - date: "朗比萨尔战役：6月16日午后"
+        label: 
+        note: 右翼马尔索与勒费弗尔被击退 / 法军全线被割裂 / 儒尔当有序撤回桑布尔河南岸
         shapes:
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 64, y: 37, label: "法军中路与右翼溃退 · 阵线被割裂" }
           - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 52, y: 65, label: "两日后（6月18日）法军即第五次渡河" }
@@ -2028,7 +2061,119 @@ gosselies_and_lambusart_1794:
           - { from: [31,37], to: [38,60], type: retreat, label: "③ 左翼与中路经马尔谢讷桥有序撤退", lx: 22, ly: 49 }
           - { from: [65,45], to: [75,55], type: retreat, label: "④ 右翼各部退回桑布尔河南岸", lx: 58, ly: 52 }
 
+      # ================= 第一阶段：第五次渡河与沙勒罗瓦投降（6月18日—25日） =================
+      - date: "弗勒吕斯战役：6月18日—25日"
+        label: 
+        note: 儒尔当率军第五次强渡桑布尔河再围沙勒罗瓦 / 25日傍晚奥地利守军投降 / 法军展开半圆形防御弧
+        shapes:
+          - { kind: polyline, class: bf-ridge, points: [[44,49],[48,45],[56,47],[58,53]] }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 50, y: 42, label: "哈特里师围城 · 25日守军投降" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 42, y: 35, label: "“进取号”气球部署至朱梅" }
+        units:
+          - { side: A, x: 50, y: 49, w: 14, label: "哈特里师（11,000人）", sub: "完成围城并于25日受降" }
+          - { side: A, x: 24, y: 44, w: 15, label: "蒙泰居师 + 达里耶师", sub: "西翼方丹莱韦克—特拉泽尼" }
+          - { side: A, x: 43, y: 29, w: 15, label: "克莱贝尔左翼（2个师）", sub: "守备库尔塞勒—戈斯利" }
+          - { side: A, x: 61, y: 28, w: 15, label: "莫洛师 + 尚皮奥内师", sub: "中路埃皮尼—朗萨尔阵地" }
+          - { side: A, x: 80, y: 34, w: 15, label: "勒费弗尔师 + 马尔索部", sub: "右翼朗比萨尔—博莱—韦利讷" }
+          - { side: B, x: 50, y: 56, w: 12, label: "沙勒罗瓦守军", sub: "25日弹尽援绝开城投降" }
+          - { side: B, x: 58, y: 10, w: 17, label: "萨克森-科堡联军（52,000人）", sub: "不知城已失守，分五路集结解围" }
+        arrows:
+          - { from: [36,64], to: [40,56], type: attack, label: "① 18日再渡桑布尔河合围沙勒罗瓦", lx: 31, ly: 57 }
+          - { from: [48,47], to: [50,55], type: attack, label: "② 25日迫使沙勒罗瓦守军投降", lx: 63, ly: 52 }
 
+      # ================= 第二阶段：联军五路总攻与法军两翼受挫（6月26日 03:00—09:00） =================
+      - date: "弗勒吕斯战役：6月26日 03:00—09:00"
+        label: 
+        note: 萨克森-科堡亲王分五路向心突击 / 西翼奥兰治纵队逼近马尔谢讷桥 / 东翼博利厄击溃马尔索部
+        shapes:
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 18, y: 50, label: "西翼蒙泰居师被逐退至蒙索" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-r", x: 91, y: 46, label: "马尔索右翼崩溃被压向渡口" }
+        units:
+          - { side: B, x: 14, y: 38, w: 14, label: "第一纵队（奥兰治）", sub: "攻克安德吕、福尔希直逼南岸" }
+          - { side: B, x: 32, y: 18, w: 14, label: "第二纵队（瓦滕斯莱本）", sub: "攻向特拉泽尼与库尔塞勒" }
+          - { side: B, x: 58, y: 14, w: 14, label: "第三纵队（考尼茨）", sub: "自梅莱主攻戈斯利与埃皮尼" }
+          - { side: B, x: 76, y: 15, w: 14, label: "第四纵队（卡尔大公）", sub: "自桑布雷夫突击弗勒吕斯" }
+          - { side: B, x: 89, y: 20, w: 14, label: "第五纵队（博利厄）", sub: "沿东翼包抄博莱与韦利讷" }
+          - { side: A, x: 30, y: 53, w: 14, label: "蒙泰居师 + 达里耶师", sub: "退守蒙索与马尔谢讷桥北" }
+          - { side: A, x: 85, y: 40, w: 14, label: "马尔索部 + 勒费弗尔师", sub: "博莱失守，退守朗比萨尔森林" }
+        arrows:
+          - { from: [12,40], to: [29,51], type: co, label: "① 第一纵队突破西翼直逼蒙索", lx: 11, ly: 47 }
+          - { from: [30,20], to: [25,26], type: co, label: "② 第二纵队强攻特拉泽尼", lx: 18, ly: 21 }
+          - { from: [57,16], to: [56,21], type: co, label: "③ 第三纵队猛攻埃皮尼防线", lx: 45, ly: 15 }
+          - { from: [78,16], to: [78,23], type: co, label: "④ 第四纵队攻占弗勒吕斯", lx: 69, ly: 18 }
+          - { from: [88,22], to: [92,40], type: co, label: "⑤ 第五纵队沿东翼击溃马尔索部", lx: 89, ly: 32 }
+          - { from: [91,42], to: [82,42], type: retreat, label: "⑥ 马尔索残部退入朗比萨尔森林", lx: 77, ly: 49 }
+
+      # ================= 第三阶段：中路血战、气球升空与朗比萨尔反击（6月26日 09:00—14:00） =================
+      - date: "弗勒吕斯战役：6月26日 09:00—14:00"
+        label: 
+        note: “进取号”气球升空实时侦察 / 埃皮尼与库尔塞勒拉锯战 / 儒尔当投入总预备队夺回朗比萨尔
+        shapes:
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 44, y: 35, label: "“进取号”升空监控联军全局" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 56, y: 17, label: "尚皮奥内三度打退考尼茨冲锋" }
+        units:
+          - { side: A, x: 46, y: 39, w: 14, label: "儒尔当指挥部与气球兵", sub: "朱梅高地空中校射与侦察" }
+          - { side: A, x: 35, y: 31, w: 14, label: "克莱贝尔左翼（2个师）", sub: "在库尔塞勒阻滞瓦滕斯莱本" }
+          - { side: A, x: 56, y: 24, w: 14, label: "莫洛师 + 尚皮奥内师", sub: "死守戈斯利—埃皮尼核心阵地" }
+          - { side: A, x: 73, y: 36, w: 15, label: "哈特里总预备队 + 勒费弗尔", sub: "反击夺回朗比萨尔与森林" }
+          - { side: B, x: 58, y: 17, w: 14, label: "考尼茨纵队", sub: "强攻埃皮尼伤亡惨重受阻" }
+          - { side: B, x: 75, y: 26, w: 14, label: "卡尔大公 + 博利厄部", sub: "攻占瓦尼与朗比萨尔后遭反击" }
+        arrows:
+          - { from: [58,18], to: [56,22], type: co, label: "① 考尼茨纵队反复猛攻埃皮尼", lx: 64, ly: 19 }
+          - { from: [76,25], to: [75,32], type: co, label: "② 卡尔大公突破瓦尼攻入朗比萨尔", lx: 83, ly: 25 }
+          - { from: [52,44], to: [71,37], type: attack, label: "③ 儒尔当调哈特里预备队增援右翼", lx: 56, ly: 43 }
+          - { from: [74,36], to: [76,30], type: attack, label: "④ 哈特里与贝尔纳多特反击收复朗比萨尔", lx: 65, ly: 32 }
+
+      # ================= 第四阶段：法军全线反攻与联军北撤（6月26日 14:00—傍晚） =================
+      - date: "弗勒吕斯战役：6月26日 14:00—傍晚"
+        label: 
+        note: 克莱贝尔左翼全线反推收复失地 / 萨克森-科堡获悉沙勒罗瓦已失 / 联军全线向北撤退
+        shapes:
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-t", x: 35, y: 14, label: "萨克森-科堡获悉城陷下令撤军" }
+          - { kind: text, rank: 3, class: "bf-lbl-sm bf-lbl-l", x: 20, y: 35, label: "克莱贝尔反攻收复特拉泽尼与福尔希" }
+        units:
+          - { side: A, x: 25, y: 38, w: 15, label: "克莱贝尔 + 蒙泰居集群", sub: "反攻迫退奥兰治与瓦滕斯莱本" }
+          - { side: A, x: 52, y: 25, w: 15, label: "莫洛师 + 尚皮奥内师", sub: "稳固中路阵地并压迫梅莱" }
+          - { side: A, x: 76, y: 31, w: 15, label: "勒费弗尔 + 哈特里集群", sub: "重占朗比萨尔并逼近弗勒吕斯" }
+          - { side: B, x: 18, y: 24, w: 14, label: "联军第一、二纵队", sub: "放弃西翼阵地向西北撤退" }
+          - { side: B, x: 60, y: 11, w: 14, label: "联军第三纵队", sub: "经梅莱向布鲁塞尔方向撤退" }
+          - { side: B, x: 84, y: 14, w: 14, label: "联军第四、五纵队", sub: "经桑布雷夫与通格里讷北撤" }
+        arrows:
+          - { from: [31,51], to: [22,45], type: attack, label: "① 左翼反攻收复蒙索与福尔希", lx: 12, ly: 49 }
+          - { from: [32,31], to: [25,27], type: attack, label: "② 克莱贝尔收复特拉泽尼", lx: 33, ly: 23 }
+          - { from: [76,33], to: [78,26], type: attack, label: "③ 右翼反推逼近弗勒吕斯", lx: 66, ly: 29 }
+          - { from: [21,26], to: [14,16], type: retreat, label: "④ 奥兰治与瓦滕斯莱本纵队北撤", lx: 11, ly: 21 }
+          - { from: [58,15], to: [56,8], type: retreat, label: "⑤ 考尼茨纵队经梅莱撤退", lx: 46, ly: 9 }
+          - { from: [81,18], to: [84,9], type: retreat, label: "⑥ 卡尔大公与博利厄部向桑布雷夫撤退", lx: 84, ly: 17 }
+
+      # ================= 第五阶段：战略大追击与会师布鲁塞尔（7月10日—15日，使用边缘相对方向示意点） =================
+      - date: "7月10日—15日"
+        label: 
+        note: 桑布尔-默兹军团与北方军团北上会师布鲁塞尔 / 攻克梅赫伦、鲁汶与那慕尔 / 反法联军分道溃出比利时
+        shapes:
+          # 外围超出地图范围的三大方向相对示意点（位于图幅边缘安全区内）
+          - { kind: circle, class: bf-point, x: 42, y: 6, r: 1.3 }
+          - { kind: text, rank: 2, class: "bf-lbl-strong bf-lbl-t", x: 42, y: 3.5, label: "↖ 往布鲁塞尔 / 梅赫伦方向（北方）" }
+
+          - { kind: circle, class: bf-point, x: 70, y: 6, r: 1.3 }
+          - { kind: text, rank: 2, class: "bf-lbl-strong bf-lbl-t", x: 70, y: 3.5, label: "↗ 往鲁汶方向（东北）" }
+
+          - { kind: circle, class: bf-point, x: 96, y: 46, r: 1.3 }
+          - { kind: text, rank: 2, class: "bf-lbl-strong bf-lbl-r", x: 97.5, y: 46, label: "→ 往那慕尔方向" }
+        units:
+          - { side: A, x: 18, y: 14, w: 15, label: "皮舍格吕北方军团", sub: "自西向东推进会师布鲁塞尔" }
+          - { side: A, x: 42, y: 13, w: 15, label: "克莱贝尔与莫洛纵队", sub: "9—10日北上占领布鲁塞尔" }
+          - { side: A, x: 66, y: 13, w: 15, label: "儒尔当主力（尚皮奥内+勒费弗尔）", sub: "15日前后攻克梅赫伦与鲁汶" }
+          - { side: A, x: 89, y: 44, w: 15, label: "阿特里 + 马尔索右翼", sub: "沿桑布尔河东进克复那慕尔" }
+          - { side: B, x: 42, y: 8, w: 14, label: "约克公爵英荷联军", sub: "弃守布鲁塞尔向荷兰北撤" }
+          - { side: B, x: 82, y: 7, w: 14, label: "萨克森-科堡奥军主力", sub: "弃守鲁汶与那慕尔东撤默兹河" }
+        arrows:
+          - { from: [18,16], to: [39,7], type: attack, label: "① 北方军团自西向东会师布鲁塞尔", lx: 12, ly: 19 }
+          - { from: [44,21], to: [42,9], type: attack, label: "② 克莱贝尔部北进占领布鲁塞尔", lx: 29, ly: 17 }
+          - { from: [65,18], to: [70,8], type: attack, label: "③ 儒尔当主力追击攻克鲁汶", lx: 56, ly: 18 }
+          - { from: [86,43], to: [95,46], type: attack, label: "④ 右翼沿河东进攻占重镇那慕尔", lx: 79, ly: 39 }
+          - { from: [45,6], to: [52,2], type: retreat, label: "⑤ 英荷联军北撤荷兰", lx: 52, ly: 9 }
+          - { from: [74,6], to: [88,4], type: retreat, label: "⑥ 奥军主力向东撤往默兹河", lx: 79, ly: 11 }
 
 siege_of_ypres_1794:
   title: 伊普尔围城战
